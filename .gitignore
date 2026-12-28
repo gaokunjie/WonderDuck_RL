@@ -1,0 +1,3 @@
+# 百度网盘未下载完成的临时文件
+*.downloading
+*.baiduyun*
