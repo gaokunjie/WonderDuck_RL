@@ -1,0 +1,13 @@
+{
+  "gate3_eval_interface_test": {
+    "pass": true,
+    "checks": {
+      "fixed_eval_seeds_0_1_2": true,
+      "trainer_not_imported_or_used_by_evaluator": true,
+      "evaluator_does_not_mutate_training_env": true,
+      "rejects_non_fixed_seed": true,
+      "worker_rejects_non_fixed_seed": true
+    },
+    "note": "Full actual checkpoint evaluation on fixed seeds0/1/2 is run after smoke from a fresh process; evaluator never uses trainer/states and never modifies original 21 checks."
+  }
+}

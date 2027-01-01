@@ -1,0 +1,9 @@
+{
+  "hard_stop": true,
+  "reasons": [
+    "grad_norm_preclip_hard"
+  ],
+  "completed_iterations": 13,
+  "ppo_update_calls": 13,
+  "optimizer_step_calls": 260
+}

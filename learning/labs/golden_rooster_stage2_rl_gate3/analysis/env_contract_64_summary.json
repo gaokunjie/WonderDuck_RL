@@ -1,0 +1,28 @@
+{
+  "gate3_env_contract_64": {
+    "pass": true,
+    "checks": {
+      "num_envs_exactly_64": true,
+      "actor_shape_64x59": true,
+      "critic_shape_64x78": true,
+      "action_dim_14": true,
+      "max_episode_steps_780": true,
+      "obs_finite": true,
+      "initial_phase_init_all": true,
+      "initial_last_residual_zero": true,
+      "step1_shape_finite": true,
+      "step1_no_done_timeout_false": true,
+      "step2_shape_finite": true,
+      "step2_no_done_timeout_false": true,
+      "gpu_allocated_mib_ok": true
+    },
+    "init_time_s": 6.399845838546753,
+    "step_times_s": [
+      0.07790970802307129,
+      0.042197465896606445
+    ],
+    "gpu_peak_allocated_mib": 17.37353515625,
+    "gpu_peak_reserved_mib": 26.0,
+    "note": "2-step 64-env shape/finite/contract pre-test only; no PPO, no training."
+  }
+}

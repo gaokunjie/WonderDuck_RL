@@ -1,0 +1,295 @@
+{
+  "format": "stage1_2_rollout_diagnostics_v1",
+  "iteration": 1,
+  "num_envs": 64,
+  "num_steps": 24,
+  "num_samples": 1536,
+  "created_at": "2026-12-31T12:42:58.998304",
+  "enabled": true,
+  "reward_components": [
+    "load",
+    "peak_single",
+    "peak_roll10",
+    "support_com",
+    "posture",
+    "angvel",
+    "soft_margin",
+    "slip",
+    "torque_sat",
+    "residual_smooth",
+    "return"
+  ],
+  "raw_reward_components_mapping": {
+    "load": "reward_load",
+    "peak_single": "reward_peak_single",
+    "peak_roll10": "reward_peak_roll10",
+    "support_com": "reward_support_com",
+    "posture": "reward_posture",
+    "angvel": "reward_angvel",
+    "soft_margin": "reward_soft_margin",
+    "slip": "reward_slip",
+    "torque_sat": "reward_torque_sat",
+    "residual_smooth": "reward_residual_smooth",
+    "return": "reward_return"
+  },
+  "phase_names": [
+    "init",
+    "A_transfer",
+    "A_hold",
+    "B_transfer",
+    "B_hold",
+    "B_return",
+    "A_hold2",
+    "A_return",
+    "center"
+  ],
+  "npz_filename": "rollout_samples_iter0001.npz",
+  "npz_sha256": "6df52ea638c021ccc706f1e4214f53cd0a363e0b447ff6246194f053c457bbed",
+  "arrays": {
+    "advantage": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "advantage_unnormalized": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "done": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "env_id": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "episode_step": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "global_step": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "phase_id": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "phase_name": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "<U16"
+    },
+    "return_target": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_angvel": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_for_gae": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_load": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_peak_roll10": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_peak_single": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_posture": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_residual_smooth": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_return": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_slip": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_soft_margin": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_support_com": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_torque_sat": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "reward_total": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    },
+    "rollout_step": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "safety_termination": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "timeout": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "int64"
+    },
+    "value_prediction": {
+      "shape": [
+        24,
+        64
+      ],
+      "dtype": "float64"
+    }
+  },
+  "field_timing": {
+    "env_id": "pre_gae",
+    "rollout_step": "pre_gae",
+    "global_step": "pre_gae",
+    "phase_id": "pre_gae",
+    "phase_name": "pre_gae",
+    "reward_total": "pre_gae_raw_env_reward_before_timeout_bootstrap",
+    "value_prediction": "pre_gae_V(s_t)",
+    "done": "pre_gae",
+    "timeout": "pre_gae",
+    "safety_termination": "pre_gae",
+    "episode_step": "pre_gae",
+    "raw_reward_components": "pre_gae_raw_env_reward_components_before_timeout_bootstrap",
+    "reward_load": "pre_gae_raw_env_reward_component",
+    "reward_peak_single": "pre_gae_raw_env_reward_component",
+    "reward_peak_roll10": "pre_gae_raw_env_reward_component",
+    "reward_support_com": "pre_gae_raw_env_reward_component",
+    "reward_posture": "pre_gae_raw_env_reward_component",
+    "reward_angvel": "pre_gae_raw_env_reward_component",
+    "reward_soft_margin": "pre_gae_raw_env_reward_component",
+    "reward_slip": "pre_gae_raw_env_reward_component",
+    "reward_torque_sat": "pre_gae_raw_env_reward_component",
+    "reward_residual_smooth": "pre_gae_raw_env_reward_component",
+    "reward_return": "pre_gae_raw_env_reward_component",
+    "reward_for_gae": "pre_gae_storage.rewards_after_process_env_step_timeout_bootstrap",
+    "advantage": "post_gae_storage.advantages_exact_used_by_PPO",
+    "return_target": "post_gae_storage.returns_exact_used_by_PPO",
+    "advantage_unnormalized": "post_gae_derived_return_minus_value_prediction"
+  },
+  "pre_gae_fields": [
+    "env_id",
+    "rollout_step",
+    "global_step",
+    "phase_id",
+    "phase_name",
+    "reward_total",
+    "value_prediction",
+    "done",
+    "timeout",
+    "safety_termination",
+    "episode_step",
+    "raw_reward_components",
+    "reward_load",
+    "reward_peak_single",
+    "reward_peak_roll10",
+    "reward_support_com",
+    "reward_posture",
+    "reward_angvel",
+    "reward_soft_margin",
+    "reward_slip",
+    "reward_torque_sat",
+    "reward_residual_smooth",
+    "reward_return",
+    "reward_for_gae"
+  ],
+  "post_gae_fields": [
+    "advantage",
+    "return_target",
+    "advantage_unnormalized",
+    "reward_for_gae"
+  ],
+  "unavailable_fields": {},
+  "notes": "reward_total/raw reward components are raw environment rewards from env.last_step_diag before stock PPO.process_env_step timeout bootstrap; reward_for_gae is storage.rewards after that bootstrap. value_prediction is V(s_t) from rollout storage before GAE. advantage/return_target are copied from storage after PPO.compute_returns (advantages are globally normalized when normalize_advantage_per_mini_batch=false); advantage_unnormalized=return_target-value_prediction. Correlation does not imply causation."
+}

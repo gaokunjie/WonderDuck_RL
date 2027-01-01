@@ -1,0 +1,173 @@
+{
+  "stage": "Stage 1.1 - Iteration 13 Critic gradient anomaly offline diagnosis (read-only; NO PPO update, NO simulation, NO training, NO resume)",
+  "date": "2026-12-31",
+  "stage_directory": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_1",
+  "git_branch": "golden-rooster-stage1",
+  "head_commit": "e4e40259331de2623381262ff385626ddfae1520",
+  "git_status_porcelain": "",
+  "stage1_run": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110",
+  "stage1_summary_status": "stopped_or_failed",
+  "stage1_stop_reason": {
+    "hard_stop": true,
+    "reasons": [
+      "grad_norm_preclip_hard"
+    ],
+    "completed_iterations": 13,
+    "ppo_update_calls": 13,
+    "optimizer_step_calls": 260
+  },
+  "iter13_key_facts": {
+    "iter12_value_loss_mean": 3.500264024734497,
+    "iter13_value_loss_mean": 1292.5119323730469,
+    "iter13_value_loss_last_minibatch": 1282.435791015625,
+    "iter12_critic_grad_pre_max": 23.717268785708956,
+    "iter13_critic_grad_pre_max": 447.77040265753806,
+    "iter13_critic_grad_pre_mean": 65.04142099251385,
+    "iter13_actor_grad_pre_max": 2.242024245514501,
+    "iter13_actor_grad_pre_mean": 1.9340688834397768,
+    "iter13_approx_kl_mean": 0.01201097717275843,
+    "iter13_approx_kl_max": 0.07284770905971527,
+    "iter13_b_hold_env_steps": 1408,
+    "iter13_b_hold_fraction": 0.9166666666666666,
+    "iter13_reward_total_mean": 3.638967434565226,
+    "iter12_reward_total_mean": -0.21734601942201456,
+    "iter13_learning_rate_start": 5.062500000000002e-05,
+    "iter13_learning_rate_end": 0.0002562890625000001,
+    "b_hold_load_support_pearson_r": 0.997709854873473,
+    "boundary_step290_291_total_jump": 5.163432776927948,
+    "contact_gate_all_true": true,
+    "terminal_bonus_possible": false,
+    "normalizer_actor_count": 19968.0,
+    "normalizer_critic_count": 19968.0,
+    "normalizer_numeric_anomaly_actor": 0.0,
+    "normalizer_numeric_anomaly_critic": 0.0,
+    "gae_synthetic_max_abs_diff": 4.76837158203125e-07,
+    "timeout_count_iter1_13": 0,
+    "auto_reset_before_hard_stop": false
+  },
+  "adaptive_lr_iter13": {
+    "iteration": 13,
+    "learning_rate_start": 5.062500000000002e-05,
+    "learning_rate_end": 0.0002562890625000001,
+    "ratio_end_over_start": 5.062500000000001,
+    "net_1.5_power": 4.000000000000001,
+    "approx_kl_min": 1.1920928955078125e-06,
+    "approx_kl_mean": 0.01201097717275843,
+    "approx_kl_max": 0.07284770905971527,
+    "minibatch_count": 20.0,
+    "touched_lower_1e-5": false,
+    "touched_upper_1e-2": false,
+    "per_minibatch_lr_sequence_logged": false,
+    "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+  },
+  "checkpoint_audit": {
+    "stage1_model_0": {
+      "sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "iter": 0,
+      "has_explicit_learning_rate_field": false,
+      "has_scheduler_state": false,
+      "has_adaptive_lr_state_field": false,
+      "restore_probe_actor_output_max_abs_diff": 8.149072527885437e-10,
+      "stock_ppo_load_optimizer_param_group_lr": [
+        0.0003
+      ],
+      "stock_ppo_load_alg_learning_rate_scalar": 0.0003,
+      "adaptive_lr_scalar_matches_optimizer_after_load": true,
+      "optimizer_update_calls_during_probe": 0
+    },
+    "gate42c_model_5": {
+      "sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "iter": 5,
+      "has_explicit_learning_rate_field": false,
+      "has_scheduler_state": false,
+      "has_adaptive_lr_state_field": false,
+      "restore_probe_actor_output_max_abs_diff": 3.725290298461914e-08,
+      "stock_ppo_load_optimizer_param_group_lr": [
+        0.00017085937500000009
+      ],
+      "stock_ppo_load_alg_learning_rate_scalar": 0.0003,
+      "adaptive_lr_scalar_matches_optimizer_after_load": false,
+      "optimizer_update_calls_during_probe": 0
+    }
+  },
+  "approved_artifacts_untouched": {
+    "stage1_model_0_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+    "gate42c_model_5_sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+    "stage1_stop_reason_sha256": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+    "stage1_summary_sha256": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e"
+  },
+  "frozen_verification_before": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "head": "c31ad2708eb91558deac855cba0c65d54ae9605b",
+    "git_status_porcelain": ""
+  },
+  "frozen_verification_after": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "head": "e4e40259331de2623381262ff385626ddfae1520",
+    "git_status_porcelain": ""
+  },
+  "tests_passed_total": 84,
+  "tests_passed_by_suite": {
+    "stage1_1": 10,
+    "gate4_1": 33,
+    "gate4_2": 28,
+    "gate4_2c": 7,
+    "stage1": 6
+  },
+  "no_ppo_update_executed": true,
+  "no_simulation_executed": true,
+  "no_training_resume_executed": true,
+  "no_parameters_or_thresholds_modified": true,
+  "stage2_executed": false,
+  "required_deliverables": [
+    "STAGE1_1_CRITIC_DIAGNOSIS.md",
+    "STAGE1_1_PHASE_DISTRIBUTION.csv",
+    "STAGE1_1_RETURN_VALUE_DISTRIBUTION.csv",
+    "STAGE1_1_MINIBATCH_GRADIENTS.csv",
+    "STAGE1_1_REWARD_DISTRIBUTION.csv",
+    "STAGE1_1_ADAPTIVE_LR_AUDIT.md",
+    "STAGE1_1_CHECKPOINT_AUDIT.md",
+    "STAGE1_1_RISK_REGISTER.md"
+  ],
+  "required_deliverables_present": true,
+  "files_sha256": {
+    "STAGE1_1_ADAPTIVE_LR_AUDIT.md": "6bed5770e7996abdc77ab72f3a4e2d3829d31bcde58b317d6997bc0f8d56d213",
+    "STAGE1_1_CHECKPOINT_AUDIT.md": "db0d8fa42dca11bb8a353fdbc4a6dbe51bbed77d930d45cf178899dfde5845f2",
+    "STAGE1_1_CRITIC_DIAGNOSIS.md": "6c97683bc48f2e5a4f09bc1ac69b5f51f91bf9caa1ed39d0cd8c9c25fa8f389a",
+    "STAGE1_1_MINIBATCH_GRADIENTS.csv": "aea14cfeb6a24465eea38285f056609a51b777e551993420f9b4eb7c857ea0d5",
+    "STAGE1_1_PHASE_DISTRIBUTION.csv": "fe4e732743b3550bfc6a40d901ef8c84a048fc1d3f407433e04790ce0a927467",
+    "STAGE1_1_RETURN_VALUE_DISTRIBUTION.csv": "93f532f7306c31c9d3be6cddc137e029eaf1fb7cefcbeb3027ad5eab2674ef1a",
+    "STAGE1_1_REWARD_DISTRIBUTION.csv": "91a92e4d912672d734faf789315598f2b1bcacd35f9c8e94cf2fefc6c7fe8ad1",
+    "STAGE1_1_RISK_REGISTER.md": "975056a72b711074b43eed26acb6a753848b3f6344cab67da0d8e6b10d890f02",
+    "analysis/diagnose_stdout.log": "c5a39861f2912225be0f108f1893bf8f87a9500332eabb39320cea5064590f85",
+    "analysis/stage1_1_diagnosis.json": "320e06c1dc8c3ca609ff28ae7b5e786b91ba753612066e916c75f317c4d60691",
+    "analysis/stage1_1_evidence_after.json": "4af447c00f1c4faf00058741d16195cf40e2d2a421322763bd3c3f2ebf5bd9f5",
+    "analysis/stage1_1_evidence_before.json": "f1bf21de4f6f2c56db5d26245d37e249b1ce956958cfe1a1e6cc581c2db2fb30",
+    "analysis/stage1_1_tests.log": "515a10d526bdca9a74845dfb7444dd2b26ac09ad9521635e4f81fadb42076354",
+    "diagnose_stage1_1.py": "9e08b75d352ec296f16cc9e1cb81a5b61e50e0a70012386563343d47b078eb78",
+    "stage1_1_evidence.py": "44aa801b2e888af7f7629f9b7c0629c65a3fac7168b837557542c781f5148a70",
+    "stage1_1_make_manifest.py": "f0bab2ca8e7cd1541f656a29900a0089a5b922dacc5c23dd1be06efb6541f4a3",
+    "tests/test_stage1_1_diagnosis.py": "be1146bd8ba5836a790f2216a91d76e458fac1f25fad062750a8b09e96b3f8c3"
+  },
+  "files_size_bytes": {
+    "STAGE1_1_ADAPTIVE_LR_AUDIT.md": 10332,
+    "STAGE1_1_CHECKPOINT_AUDIT.md": 6977,
+    "STAGE1_1_CRITIC_DIAGNOSIS.md": 31700,
+    "STAGE1_1_MINIBATCH_GRADIENTS.csv": 20628,
+    "STAGE1_1_PHASE_DISTRIBUTION.csv": 9859,
+    "STAGE1_1_RETURN_VALUE_DISTRIBUTION.csv": 4778,
+    "STAGE1_1_REWARD_DISTRIBUTION.csv": 3979,
+    "STAGE1_1_RISK_REGISTER.md": 9792,
+    "analysis/diagnose_stdout.log": 3095,
+    "analysis/stage1_1_diagnosis.json": 53277,
+    "analysis/stage1_1_evidence_after.json": 7566,
+    "analysis/stage1_1_evidence_before.json": 7566,
+    "analysis/stage1_1_tests.log": 1326,
+    "diagnose_stage1_1.py": 39668,
+    "stage1_1_evidence.py": 7381,
+    "stage1_1_make_manifest.py": 8405,
+    "tests/test_stage1_1_diagnosis.py": 14761
+  }
+}

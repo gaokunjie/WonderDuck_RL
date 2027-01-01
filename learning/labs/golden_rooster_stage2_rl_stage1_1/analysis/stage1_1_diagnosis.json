@@ -1,0 +1,1262 @@
+{
+  "gate": "Stage 1.1 offline diagnosis (no optimizer update, no simulation, no training)",
+  "timestamp": "2026-12-31T12:02:21.176927",
+  "evidence": {
+    "stage1_run": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110",
+    "stage1_summary_sha256": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+    "stage1_stop_reason_sha256": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+    "frozen_verification": {
+      "frozen_assets_all_ok": true,
+      "manifest_file_entries_checked": 542,
+      "manifests": {
+        "gate1": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl/analysis/gate1_manifest.json",
+          "manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+          "expected_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+          "manifest_matches_expected": true,
+          "files_checked": 12,
+          "files_changed": []
+        },
+        "gate2": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate2/gate2_manifest.json",
+          "manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+          "expected_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+          "manifest_matches_expected": true,
+          "files_checked": 35,
+          "files_changed": []
+        },
+        "gate3": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate3_manifest.json",
+          "manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+          "expected_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+          "manifest_matches_expected": true,
+          "files_checked": 42,
+          "files_changed": []
+        },
+        "gate4": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate4_manifest.json",
+          "manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+          "expected_manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+          "manifest_matches_expected": true,
+          "files_checked": 11,
+          "files_changed": []
+        },
+        "gate41": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/gate41_manifest.json",
+          "manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+          "expected_manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+          "manifest_matches_expected": true,
+          "files_checked": 25,
+          "files_changed": []
+        },
+        "gate42": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/gate42_manifest.json",
+          "manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+          "expected_manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+          "manifest_matches_expected": true,
+          "files_checked": 246,
+          "files_changed": []
+        },
+        "gate42c": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/gate42c_manifest.json",
+          "manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+          "expected_manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+          "manifest_matches_expected": true,
+          "files_checked": 92,
+          "files_changed": []
+        },
+        "stage1": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_manifest.json",
+          "manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+          "expected_manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+          "manifest_matches_expected": true,
+          "files_checked": 79,
+          "files_changed": []
+        }
+      },
+      "frozen_baseline": {
+        "controller_robust.py": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/controller_robust.py",
+          "expected": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+          "actual": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+          "ok": true
+        },
+        "target_trimmed_small4_adj6.json": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/target_trimmed_small4_adj6.json",
+          "expected": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+          "actual": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+          "ok": true
+        },
+        "ff_b_trimmed_small4.json": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/ff_b_trimmed_small4.json",
+          "expected": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+          "actual": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+          "ok": true
+        },
+        "wonderduck.json": {
+          "path": "/home/kelly/WonderDuck_RL/wonderduck_rl/src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+          "expected": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+          "actual": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+          "ok": true
+        }
+      },
+      "smoke_artifacts": {
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": {
+          "expected": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+          "actual": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": {
+          "expected": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+          "actual": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/analysis/eval_smoke_model10.json": {
+          "expected": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+          "actual": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt": {
+          "expected": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+          "actual": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt": {
+          "expected": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+          "actual": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/STOP_REASON.json": {
+          "expected": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+          "actual": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+          "ok": true
+        }
+      },
+      "historical_artifacts_present": {
+        "gate3_smoke_run_dir_exists": true,
+        "gate1_original_seed0_trace_exists": true,
+        "lm1b_repro_seed0_exists": true,
+        "gate42_main_run_exists": true,
+        "gate42c_smoke_run_exists": true,
+        "gate42_evals_preserve": true
+      }
+    }
+  },
+  "iteration12": {
+    "reward_total_mean": -0.21734601942201456,
+    "value_loss_mean": 3.500264024734497,
+    "value_loss_last_minibatch": 3.231558322906494,
+    "critic_grad_norm_preclip": 23.717268785708956,
+    "critic_grad_norm_preclip_mean": 5.552047130587132,
+    "actor_grad_norm_preclip": 2.9101776412783327,
+    "actor_grad_norm_preclip_mean": 2.3663924171248327,
+    "approx_kl_min": 3.814697265625e-06,
+    "approx_kl_mean": 0.011224815202876926,
+    "approx_kl_max": 0.035687875002622604,
+    "learning_rate_start": 1e-05,
+    "learning_rate_end": 5.062500000000002e-05,
+    "policy_std_mean": 0.3030780255794525,
+    "entropy_mean": 3.146895682811737,
+    "explained_variance": -0.0026210058599767105,
+    "actor_obs_normalizer_count": 18432.0,
+    "critic_obs_normalizer_count": 18432.0,
+    "actor_obs_normalizer_numeric_anomaly": 0.0,
+    "critic_obs_normalizer_numeric_anomaly": 0.0,
+    "b_hold_env_steps": 0,
+    "episodes_completed": 0,
+    "safety_termination_rate": 0.0,
+    "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+    "hard_stop_reason": ""
+  },
+  "iteration13": {
+    "reward_total_mean": 3.638967434565226,
+    "value_loss_mean": 1292.5119323730469,
+    "value_loss_last_minibatch": 1282.435791015625,
+    "critic_grad_norm_preclip": 447.77040265753806,
+    "critic_grad_norm_preclip_mean": 65.04142099251385,
+    "actor_grad_norm_preclip": 2.242024245514501,
+    "actor_grad_norm_preclip_mean": 1.9340688834397768,
+    "approx_kl_min": 1.1920928955078125e-06,
+    "approx_kl_mean": 0.01201097717275843,
+    "approx_kl_max": 0.07284770905971527,
+    "learning_rate_start": 5.062500000000002e-05,
+    "learning_rate_end": 0.0002562890625000001,
+    "policy_std_mean": 0.3036828637123108,
+    "entropy_mean": 3.161441421508789,
+    "explained_variance": -0.0031205128908644575,
+    "actor_obs_normalizer_count": 19968.0,
+    "critic_obs_normalizer_count": 19968.0,
+    "actor_obs_normalizer_numeric_anomaly": 0.0,
+    "critic_obs_normalizer_numeric_anomaly": 0.0,
+    "b_hold_env_steps": 1408,
+    "episodes_completed": 0,
+    "safety_termination_rate": 0.0,
+    "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+    "hard_stop_reason": "grad_norm_preclip_hard;grad_norm_preclip_hard"
+  },
+  "iteration_summary_all": {
+    "1": {
+      "reward_total_mean": -0.029267185367643833,
+      "value_loss_mean": 0.015359807712957262,
+      "value_loss_last_minibatch": 0.012947877869009972,
+      "critic_grad_norm_preclip": 0.45986541120040364,
+      "critic_grad_norm_preclip_mean": 0.17626742640079565,
+      "actor_grad_norm_preclip": 2.0702651118022537,
+      "actor_grad_norm_preclip_mean": 1.2163089225277468,
+      "approx_kl_min": 0.0,
+      "approx_kl_mean": 0.020042010570432468,
+      "approx_kl_max": 0.25318118929862976,
+      "learning_rate_start": 0.0003,
+      "learning_rate_end": 1e-05,
+      "policy_std_mean": 0.3007596731185913,
+      "entropy_mean": 3.0363616704940797,
+      "explained_variance": -0.04334118460724423,
+      "actor_obs_normalizer_count": 1536.0,
+      "critic_obs_normalizer_count": 1536.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "approx_kl_review;normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "2": {
+      "reward_total_mean": -0.2914004746514062,
+      "value_loss_mean": 7.264285016059875,
+      "value_loss_last_minibatch": 6.772879600524902,
+      "critic_grad_norm_preclip": 8.016683179598104,
+      "critic_grad_norm_preclip_mean": 3.496585089760137,
+      "actor_grad_norm_preclip": 1.472299513551928,
+      "actor_grad_norm_preclip_mean": 1.3170548495136425,
+      "approx_kl_min": 3.9059836126398295e-05,
+      "approx_kl_mean": 0.011379612993914634,
+      "approx_kl_max": 0.1263253092765808,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "policy_std_mean": 0.301163911819458,
+      "entropy_mean": 3.050120306015015,
+      "explained_variance": -0.022836576563437738,
+      "actor_obs_normalizer_count": 3072.0,
+      "critic_obs_normalizer_count": 3072.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "approx_kl_review;normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "3": {
+      "reward_total_mean": -0.16450622212141752,
+      "value_loss_mean": 1.6928055465221405,
+      "value_loss_last_minibatch": 1.6565744876861572,
+      "critic_grad_norm_preclip": 0.5920939676456393,
+      "critic_grad_norm_preclip_mean": 0.2427886139450471,
+      "actor_grad_norm_preclip": 2.120340946203317,
+      "actor_grad_norm_preclip_mean": 1.7622850881354395,
+      "approx_kl_min": 6.842613220214844e-05,
+      "approx_kl_mean": 0.009220738010481,
+      "approx_kl_max": 0.027379948645830154,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "policy_std_mean": 0.3015317916870117,
+      "entropy_mean": 3.070355761051178,
+      "explained_variance": -0.2789656617579346,
+      "actor_obs_normalizer_count": 4608.0,
+      "critic_obs_normalizer_count": 4608.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "4": {
+      "reward_total_mean": -0.10739212358991305,
+      "value_loss_mean": 1.032682514190674,
+      "value_loss_last_minibatch": 1.023876667022705,
+      "critic_grad_norm_preclip": 8.860827564061353,
+      "critic_grad_norm_preclip_mean": 1.1482146059113503,
+      "actor_grad_norm_preclip": 2.1660694678023598,
+      "actor_grad_norm_preclip_mean": 1.7878702118041683,
+      "approx_kl_min": 2.777576446533203e-05,
+      "approx_kl_mean": 0.008710990776307881,
+      "approx_kl_max": 0.03280707448720932,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "policy_std_mean": 0.30147838592529297,
+      "entropy_mean": 3.0807225942611693,
+      "explained_variance": -0.21065341413997807,
+      "actor_obs_normalizer_count": 6144.0,
+      "critic_obs_normalizer_count": 6144.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "5": {
+      "reward_total_mean": -0.31379535670081776,
+      "value_loss_mean": 9.928051853179932,
+      "value_loss_last_minibatch": 9.576061248779297,
+      "critic_grad_norm_preclip": 35.309379021114054,
+      "critic_grad_norm_preclip_mean": 6.408849124054356,
+      "actor_grad_norm_preclip": 2.482261068207424,
+      "actor_grad_norm_preclip_mean": 1.8550812431769543,
+      "approx_kl_min": 3.874301910400391e-06,
+      "approx_kl_mean": 0.011683440773049369,
+      "approx_kl_max": 0.06676436960697174,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 0.00038443359375000017,
+      "policy_std_mean": 0.30149295926094055,
+      "entropy_mean": 3.074393928050995,
+      "explained_variance": -0.4558411608340944,
+      "actor_obs_normalizer_count": 7680.0,
+      "critic_obs_normalizer_count": 7680.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "6": {
+      "reward_total_mean": -0.2727263804214696,
+      "value_loss_mean": 6.818165850639343,
+      "value_loss_last_minibatch": 6.640149116516113,
+      "critic_grad_norm_preclip": 30.016720586478016,
+      "critic_grad_norm_preclip_mean": 2.1202068308629043,
+      "actor_grad_norm_preclip": 2.109435102632486,
+      "actor_grad_norm_preclip_mean": 1.5757181207963673,
+      "approx_kl_min": 1.0728836059570312e-05,
+      "approx_kl_mean": 0.017559752010856754,
+      "approx_kl_max": 0.0846838653087616,
+      "learning_rate_start": 0.00038443359375000017,
+      "learning_rate_end": 1.0000000000000004e-05,
+      "policy_std_mean": 0.3022218346595764,
+      "entropy_mean": 3.097862732410431,
+      "explained_variance": -0.08019653442993846,
+      "actor_obs_normalizer_count": 9216.0,
+      "critic_obs_normalizer_count": 9216.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_actor;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "7": {
+      "reward_total_mean": -0.5066683664917946,
+      "value_loss_mean": 13.807477617263794,
+      "value_loss_last_minibatch": 13.145698547363281,
+      "critic_grad_norm_preclip": 35.45496109116399,
+      "critic_grad_norm_preclip_mean": 17.783542694734827,
+      "actor_grad_norm_preclip": 1.9484158325610925,
+      "actor_grad_norm_preclip_mean": 1.7113293428878111,
+      "approx_kl_min": 6.079673767089844e-06,
+      "approx_kl_mean": 0.008788684220053255,
+      "approx_kl_max": 0.05021430179476738,
+      "learning_rate_start": 1.0000000000000004e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "policy_std_mean": 0.30282509326934814,
+      "entropy_mean": 3.1212817072868346,
+      "explained_variance": 0.04206205649381145,
+      "actor_obs_normalizer_count": 10752.0,
+      "critic_obs_normalizer_count": 10752.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "8": {
+      "reward_total_mean": -0.06503022524217765,
+      "value_loss_mean": 0.2706869959831238,
+      "value_loss_last_minibatch": 0.2519528567790985,
+      "critic_grad_norm_preclip": 1.9114093541454018,
+      "critic_grad_norm_preclip_mean": 0.8133588573759196,
+      "actor_grad_norm_preclip": 2.3909990755485366,
+      "actor_grad_norm_preclip_mean": 2.036557356723546,
+      "approx_kl_min": 0.00014168024063110352,
+      "approx_kl_mean": 0.012500798609107733,
+      "approx_kl_max": 0.07470563799142838,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 0.0002562890625000001,
+      "policy_std_mean": 0.3028535544872284,
+      "entropy_mean": 3.1416387438774107,
+      "explained_variance": -1.3423103661433426,
+      "actor_obs_normalizer_count": 12288.0,
+      "critic_obs_normalizer_count": 12288.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "9": {
+      "reward_total_mean": -0.09879249924172957,
+      "value_loss_mean": 0.4107235252857208,
+      "value_loss_last_minibatch": 0.42615067958831787,
+      "critic_grad_norm_preclip": 6.66232900668468,
+      "critic_grad_norm_preclip_mean": 0.9318067992185289,
+      "actor_grad_norm_preclip": 2.9670875289536824,
+      "actor_grad_norm_preclip_mean": 2.35363022596738,
+      "approx_kl_min": 0.0001232624053955078,
+      "approx_kl_mean": 0.017502157343551518,
+      "approx_kl_max": 0.1233464702963829,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 5.0625000000000024e-05,
+      "policy_std_mean": 0.3029038906097412,
+      "entropy_mean": 3.140596663951874,
+      "explained_variance": 0.25266857829352507,
+      "actor_obs_normalizer_count": 13824.0,
+      "critic_obs_normalizer_count": 13824.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "approx_kl_review;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "10": {
+      "reward_total_mean": -0.11034867074340582,
+      "value_loss_mean": 0.8045931369066238,
+      "value_loss_last_minibatch": 0.8096045255661011,
+      "critic_grad_norm_preclip": 2.2584323071506134,
+      "critic_grad_norm_preclip_mean": 0.43034118718921893,
+      "actor_grad_norm_preclip": 3.942327848882964,
+      "actor_grad_norm_preclip_mean": 3.120056223999664,
+      "approx_kl_min": 5.620718002319336e-05,
+      "approx_kl_mean": 0.022810559812933208,
+      "approx_kl_max": 0.08921416103839874,
+      "learning_rate_start": 5.0625000000000024e-05,
+      "learning_rate_end": 1e-05,
+      "policy_std_mean": 0.3029325604438782,
+      "entropy_mean": 3.142470645904541,
+      "explained_variance": 0.22172745935490268,
+      "actor_obs_normalizer_count": 15360.0,
+      "critic_obs_normalizer_count": 15360.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "11": {
+      "reward_total_mean": -0.12811646579454342,
+      "value_loss_mean": 1.1117302119731902,
+      "value_loss_last_minibatch": 1.1059678792953491,
+      "critic_grad_norm_preclip": 11.164889321698997,
+      "critic_grad_norm_preclip_mean": 3.809841273879093,
+      "actor_grad_norm_preclip": 2.7167621936168205,
+      "actor_grad_norm_preclip_mean": 2.3807309943602766,
+      "approx_kl_min": 9.47713851928711e-06,
+      "approx_kl_mean": 0.006389206484891474,
+      "approx_kl_max": 0.027391334995627403,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 1e-05,
+      "policy_std_mean": 0.30295121669769287,
+      "entropy_mean": 3.1435739398002625,
+      "explained_variance": -0.06518889214206891,
+      "actor_obs_normalizer_count": 16896.0,
+      "critic_obs_normalizer_count": 16896.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "12": {
+      "reward_total_mean": -0.21734601942201456,
+      "value_loss_mean": 3.500264024734497,
+      "value_loss_last_minibatch": 3.231558322906494,
+      "critic_grad_norm_preclip": 23.717268785708956,
+      "critic_grad_norm_preclip_mean": 5.552047130587132,
+      "actor_grad_norm_preclip": 2.9101776412783327,
+      "actor_grad_norm_preclip_mean": 2.3663924171248327,
+      "approx_kl_min": 3.814697265625e-06,
+      "approx_kl_mean": 0.011224815202876926,
+      "approx_kl_max": 0.035687875002622604,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 5.062500000000002e-05,
+      "policy_std_mean": 0.3030780255794525,
+      "entropy_mean": 3.146895682811737,
+      "explained_variance": -0.0026210058599767105,
+      "actor_obs_normalizer_count": 18432.0,
+      "critic_obs_normalizer_count": 18432.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 0,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": ""
+    },
+    "13": {
+      "reward_total_mean": 3.638967434565226,
+      "value_loss_mean": 1292.5119323730469,
+      "value_loss_last_minibatch": 1282.435791015625,
+      "critic_grad_norm_preclip": 447.77040265753806,
+      "critic_grad_norm_preclip_mean": 65.04142099251385,
+      "actor_grad_norm_preclip": 2.242024245514501,
+      "actor_grad_norm_preclip_mean": 1.9340688834397768,
+      "approx_kl_min": 1.1920928955078125e-06,
+      "approx_kl_mean": 0.01201097717275843,
+      "approx_kl_max": 0.07284770905971527,
+      "learning_rate_start": 5.062500000000002e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "policy_std_mean": 0.3036828637123108,
+      "entropy_mean": 3.161441421508789,
+      "explained_variance": -0.0031205128908644575,
+      "actor_obs_normalizer_count": 19968.0,
+      "critic_obs_normalizer_count": 19968.0,
+      "actor_obs_normalizer_numeric_anomaly": 0.0,
+      "critic_obs_normalizer_numeric_anomaly": 0.0,
+      "b_hold_env_steps": 1408,
+      "episodes_completed": 0,
+      "safety_termination_rate": 0.0,
+      "review_flags": "grad_norm_preclip_review;normalizer_min_std_nonphase_critic",
+      "hard_stop_reason": "grad_norm_preclip_hard;grad_norm_preclip_hard"
+    }
+  },
+  "phase_map_exact_without_reset": true,
+  "iteration13_phase_env_steps": {
+    "B_transfer": 128,
+    "B_hold": 1408,
+    "total": 1536,
+    "B_hold_fraction": 0.9166666666666666
+  },
+  "iteration13_phase_step_bounds": {
+    "B_transfer_global_steps": [
+      289,
+      290
+    ],
+    "B_hold_global_steps": [
+      291,
+      312
+    ],
+    "episode_len_range": [
+      289,
+      312
+    ],
+    "timeouts": 0,
+    "safety_terminations": 0
+  },
+  "iteration13_reward_summary": {
+    "all_phase_total_mean": 3.638967434565226,
+    "iter12_total_mean": -0.21734601942201456,
+    "delta_total": 3.856313453987241,
+    "b_hold_env_step_weighted_components": {
+      "iteration": "13",
+      "reward_total_mean": "3.638967434565226",
+      "reward_load_mean": "2.402668376763662",
+      "reward_peak_single_mean": "-0.06773160518302272",
+      "reward_peak_roll10_mean": "-0.5419458001852036",
+      "reward_support_com_mean": "2.119705935319265",
+      "reward_posture_mean": "-0.010620347204773376",
+      "reward_angvel_mean": "-1.0119300895894412e-05",
+      "reward_soft_margin_mean": "-0.054149032259980835",
+      "reward_slip_mean": "-0.19014076640208563",
+      "reward_torque_sat_mean": "0.0",
+      "reward_residual_smooth_mean": "-0.018809229135513306",
+      "reward_return_mean": "0.0",
+      "b_hold_env_steps": "1408",
+      "b_hold_reward_total_mean": "3.994149392301386",
+      "b_hold_reward_load_mean": "2.6210927854884756",
+      "b_hold_reward_peak_single_mean": "-0.07336516271937978",
+      "b_hold_reward_peak_roll10_mean": "-0.5912136056206443",
+      "b_hold_reward_support_com_mean": "2.3124064857309516",
+      "b_hold_reward_posture_mean": "-0.008013856935907494",
+      "b_hold_reward_angvel_mean": "-8.651788717047152e-06",
+      "b_hold_reward_soft_margin_mean": "-0.05414825305342674",
+      "b_hold_reward_slip_mean": "-0.19389131665229797",
+      "b_hold_reward_torque_sat_mean": "0.0",
+      "b_hold_reward_residual_smooth_mean": "-0.018708977340297264",
+      "b_hold_reward_return_mean": "0.0"
+    },
+    "b_hold_step_reward_total_stats": {
+      "n": 22,
+      "mean": 3.9941494573246348,
+      "std": 0.6194007990797356,
+      "min": 3.173468828201294,
+      "max": 4.893061637878418
+    },
+    "b_hold_step_load_stats": {
+      "n": 22,
+      "mean": 2.621092774651267,
+      "std": 0.10754967048631946,
+      "min": 2.4092917442321777,
+      "max": 2.872126817703247
+    },
+    "b_hold_step_support_stats": {
+      "n": 22,
+      "mean": 2.312406474893743,
+      "std": 0.0021204260093997955,
+      "min": 2.3080039024353027,
+      "max": 2.3171896934509277
+    },
+    "b_hold_load_support_step_mean_pearson_r": 0.997709854873473,
+    "boundary_step290_to291": {
+      "step290_phase": "B_transfer",
+      "step291_phase": "B_hold",
+      "step290_total": -0.27037113904953003,
+      "step291_total": 4.893061637878418,
+      "total_jump": 5.163432776927948,
+      "step290_load": 0.0,
+      "step291_load": 2.872126817703247,
+      "step290_support": 0.0,
+      "step291_support": 2.3171896934509277
+    },
+    "contact_gate_true_all_iter13_steps": true,
+    "slot_valid_all_iter13_steps": true,
+    "slot_invalid_all_iter13_steps": true,
+    "terminal_bonus_possible": false,
+    "terminal_bonus_note": "No episode completed (episode_length 289-312<780; timeout=0; safety=0; no A_return/center), reward_return_mean=0 every step; terminal bonus not triggered.",
+    "load_support_note": "Both load band and support_com are positive B_hold shaping terms and both increase when right load is lower / left support higher; iter13 step means support nearly saturated 2.308-2.317 while load varies 2.409-2.872; Pearson r computed across 22 B_hold step env-means; sum before penalties ~4.9."
+  },
+  "iteration13_minibatch_partial": {
+    "critic_grad_pre_max": 447.77040265753806,
+    "critic_grad_pre_mean": 65.04142099251385,
+    "actor_grad_pre_max": 2.242024245514501,
+    "actor_grad_pre_mean": 1.9340688834397768,
+    "value_loss_mean": 1292.5119323730469,
+    "value_loss_last_minibatch": 1282.435791015625,
+    "approx_kl_min/mean/max": [
+      1.1920928955078125e-06,
+      0.01201097717275843,
+      0.07284770905971527
+    ],
+    "minibatch_count": 20,
+    "per_minibatch_data_available": false,
+    "multi_minibatch_note": "critic pre-clip grad mean=65.04 vs max=447.77 across 20 minibatches (sum of 20 norms=1300.83; max alone447.77 leaves 853.06 across other 19); not solely one outlier; exact per-minibatch/epoch sequence not logged; last minibatch value_loss=1282.44 (close to mean1292.51) indicates anomaly persisted to final minibatch (epoch5 minibatch4)."
+  },
+  "normalizer_iter13": {
+    "count_actor": 19968.0,
+    "count_critic": 19968.0,
+    "expected_count": 19968,
+    "phase_mean_sum_actor": 1.0000001043081284,
+    "phase_mean_sum_critic": 1.0000001043081284,
+    "phase_stats": {
+      "actor": {
+        "init": {
+          "mean": 0.07692310959100723,
+          "std": 0.2664693593978882,
+          "phase_unvisited": false
+        },
+        "A_transfer": {
+          "mean": 0.3205128610134125,
+          "std": 0.46667376160621643,
+          "phase_unvisited": false
+        },
+        "A_hold": {
+          "mean": 0.04807693511247635,
+          "std": 0.21392877399921417,
+          "phase_unvisited": false
+        },
+        "B_transfer": {
+          "mean": 0.48076924681663513,
+          "std": 0.49963003396987915,
+          "phase_unvisited": false
+        },
+        "B_hold": {
+          "mean": 0.07371795177459717,
+          "std": 0.2613113224506378,
+          "phase_unvisited": false
+        },
+        "B_return": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "A_hold2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "A_return": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "center": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        }
+      },
+      "critic": {
+        "init": {
+          "mean": 0.07692310959100723,
+          "std": 0.2664693593978882,
+          "phase_unvisited": false
+        },
+        "A_transfer": {
+          "mean": 0.3205128610134125,
+          "std": 0.46667376160621643,
+          "phase_unvisited": false
+        },
+        "A_hold": {
+          "mean": 0.04807693511247635,
+          "std": 0.21392877399921417,
+          "phase_unvisited": false
+        },
+        "B_transfer": {
+          "mean": 0.48076924681663513,
+          "std": 0.49963003396987915,
+          "phase_unvisited": false
+        },
+        "B_hold": {
+          "mean": 0.07371795177459717,
+          "std": 0.2613113224506378,
+          "phase_unvisited": false
+        },
+        "B_return": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "A_hold2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "A_return": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        },
+        "center": {
+          "mean": 0.0,
+          "std": 0.0,
+          "phase_unvisited": true
+        }
+      }
+    },
+    "nonfinite_dims_actor": [],
+    "nonfinite_dims_critic": [],
+    "critic_zero_std_nonphase_dims": [
+      "other_contact_count",
+      "self_collision_found"
+    ],
+    "phase_note": "Cumulative normalizer means of 9 phase one-hot dims sum to 1.0; phases B_return/A_hold2/A_return/center never observed -> mean0/std0/phase_unvisited=1 (not numeric anomaly); phase one-hot observations are from next control step due env.step→obs ordering, so B_hold normalizer mean fraction 0.073718 corresponds 23×64 next-obs samples while rollout reward phase sample count is22×64=1408."
+  },
+  "checkpoint_audit": {
+    "stage1_model_0": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt",
+      "sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "keys": [
+        "actor_state_dict",
+        "checkpoint_format_version",
+        "config",
+        "critic_state_dict",
+        "env_metadata",
+        "iter",
+        "optimizer_state_dict",
+        "probe_actor_output",
+        "probe_obs",
+        "rng_state",
+        "tag",
+        "timestamp",
+        "update_counts"
+      ],
+      "has_actor_state_dict": true,
+      "has_critic_state_dict": true,
+      "has_optimizer_state_dict": true,
+      "has_rng_state": true,
+      "rng_state_keys": [
+        "numpy_random",
+        "python_random",
+        "torch_cpu",
+        "torch_cuda"
+      ],
+      "iter": 0,
+      "tag": "initial_before_update",
+      "checkpoint_format_version": "gate42c_v1",
+      "update_counts": {
+        "ppo_update_calls": 0,
+        "optimizer_step_calls": 0
+      },
+      "config_algorithm": {
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "learning_rate": 0.0003,
+        "schedule": "adaptive",
+        "desired_kl": 0.01,
+        "gamma": 0.995,
+        "lam": 0.95,
+        "clip_param": 0.2,
+        "entropy_coef": 0.01,
+        "value_loss_coef": 1.0,
+        "use_clipped_value_loss": true,
+        "max_grad_norm": 1.0,
+        "normalize_advantage_per_mini_batch": false,
+        "optimizer": "adam"
+      },
+      "actor_normalizer_keys": [
+        "obs_normalizer._mean",
+        "obs_normalizer._std",
+        "obs_normalizer._var",
+        "obs_normalizer.count"
+      ],
+      "critic_normalizer_keys": [
+        "obs_normalizer._mean",
+        "obs_normalizer._std",
+        "obs_normalizer._var",
+        "obs_normalizer.count"
+      ],
+      "actor_normalizer_count": 0,
+      "critic_normalizer_count": 0,
+      "optimizer_param_groups": 1,
+      "optimizer_lr_param_group": [
+        0.0003
+      ],
+      "adam_step_values": [],
+      "has_explicit_learning_rate_field": false,
+      "has_scheduler_state": false,
+      "has_adaptive_lr_state_field": false,
+      "probe_obs_keys": [
+        "actor",
+        "critic"
+      ],
+      "probe_actor_output_shape": [
+        64,
+        14
+      ],
+      "restore_probe_actor_output_max_abs_diff": 8.149072527885437e-10,
+      "restore_probe_actor_output_exact": true,
+      "restore_probe_actor_normalizer_count": 0,
+      "restore_probe_critic_normalizer_count": 0,
+      "stock_ppo_load_optimizer_param_group_lr": [
+        0.0003
+      ],
+      "stock_ppo_load_alg_learning_rate_scalar": 0.0003,
+      "adaptive_lr_scalar_matches_optimizer_after_load": true,
+      "optimizer_update_calls_during_probe": 0,
+      "note": "Read-only load/forward probe; no optimizer.step/backward/update executed; no files modified."
+    },
+    "gate42c_model_5": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+      "sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "keys": [
+        "actor_state_dict",
+        "checkpoint_format_version",
+        "config",
+        "critic_state_dict",
+        "env_metadata",
+        "iter",
+        "optimizer_state_dict",
+        "probe_actor_output",
+        "probe_obs",
+        "rng_state",
+        "tag",
+        "timestamp",
+        "update_counts"
+      ],
+      "has_actor_state_dict": true,
+      "has_critic_state_dict": true,
+      "has_optimizer_state_dict": true,
+      "has_rng_state": true,
+      "rng_state_keys": [
+        "numpy_random",
+        "python_random",
+        "torch_cpu",
+        "torch_cuda"
+      ],
+      "iter": 5,
+      "tag": "iter_5",
+      "checkpoint_format_version": "gate42c_v1",
+      "update_counts": {
+        "ppo_update_calls": 5,
+        "optimizer_step_calls": 100
+      },
+      "config_algorithm": {
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "learning_rate": 0.0003,
+        "schedule": "adaptive",
+        "desired_kl": 0.01,
+        "gamma": 0.995,
+        "lam": 0.95,
+        "clip_param": 0.2,
+        "entropy_coef": 0.01,
+        "value_loss_coef": 1.0,
+        "use_clipped_value_loss": true,
+        "max_grad_norm": 1.0,
+        "normalize_advantage_per_mini_batch": false,
+        "optimizer": "adam"
+      },
+      "actor_normalizer_keys": [
+        "obs_normalizer._mean",
+        "obs_normalizer._std",
+        "obs_normalizer._var",
+        "obs_normalizer.count"
+      ],
+      "critic_normalizer_keys": [
+        "obs_normalizer._mean",
+        "obs_normalizer._std",
+        "obs_normalizer._var",
+        "obs_normalizer.count"
+      ],
+      "actor_normalizer_count": 7680,
+      "critic_normalizer_count": 7680,
+      "optimizer_param_groups": 1,
+      "optimizer_lr_param_group": [
+        0.00017085937500000009
+      ],
+      "adam_step_values": [
+        100
+      ],
+      "has_explicit_learning_rate_field": false,
+      "has_scheduler_state": false,
+      "has_adaptive_lr_state_field": false,
+      "probe_obs_keys": [
+        "actor",
+        "critic"
+      ],
+      "probe_actor_output_shape": [
+        64,
+        14
+      ],
+      "restore_probe_actor_output_max_abs_diff": 3.725290298461914e-08,
+      "restore_probe_actor_output_exact": true,
+      "restore_probe_actor_normalizer_count": 7680,
+      "restore_probe_critic_normalizer_count": 7680,
+      "stock_ppo_load_optimizer_param_group_lr": [
+        0.00017085937500000009
+      ],
+      "stock_ppo_load_alg_learning_rate_scalar": 0.0003,
+      "adaptive_lr_scalar_matches_optimizer_after_load": false,
+      "optimizer_update_calls_during_probe": 0,
+      "note": "Read-only load/forward probe; no optimizer.step/backward/update executed; no files modified."
+    }
+  },
+  "adaptive_lr_table": [
+    {
+      "iteration": 1,
+      "learning_rate_start": 0.0003,
+      "learning_rate_end": 1e-05,
+      "ratio_end_over_start": 0.03333333333333334,
+      "net_1.5_power": -8.388384878619027,
+      "approx_kl_min": 0.0,
+      "approx_kl_mean": 0.020042010570432468,
+      "approx_kl_max": 0.25318118929862976,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": true,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 2,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "ratio_end_over_start": 7.593750000000003,
+      "net_1.5_power": 5.000000000000001,
+      "approx_kl_min": 3.9059836126398295e-05,
+      "approx_kl_mean": 0.011379612993914634,
+      "approx_kl_max": 0.1263253092765808,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 3,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "ratio_end_over_start": 1.0,
+      "net_1.5_power": 0.0,
+      "approx_kl_min": 6.842613220214844e-05,
+      "approx_kl_mean": 0.009220738010481,
+      "approx_kl_max": 0.027379948645830154,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 4,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "ratio_end_over_start": 1.0,
+      "net_1.5_power": 0.0,
+      "approx_kl_min": 2.777576446533203e-05,
+      "approx_kl_mean": 0.008710990776307881,
+      "approx_kl_max": 0.03280707448720932,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 5,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 0.00038443359375000017,
+      "ratio_end_over_start": 5.0625,
+      "net_1.5_power": 4.0,
+      "approx_kl_min": 3.874301910400391e-06,
+      "approx_kl_mean": 0.011683440773049369,
+      "approx_kl_max": 0.06676436960697174,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 6,
+      "learning_rate_start": 0.00038443359375000017,
+      "learning_rate_end": 1.0000000000000004e-05,
+      "ratio_end_over_start": 0.02601229487374892,
+      "net_1.5_power": -9.0,
+      "approx_kl_min": 1.0728836059570312e-05,
+      "approx_kl_mean": 0.017559752010856754,
+      "approx_kl_max": 0.0846838653087616,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": true,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 7,
+      "learning_rate_start": 1.0000000000000004e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "ratio_end_over_start": 25.62890625,
+      "net_1.5_power": 8.0,
+      "approx_kl_min": 6.079673767089844e-06,
+      "approx_kl_mean": 0.008788684220053255,
+      "approx_kl_max": 0.05021430179476738,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 8,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 0.0002562890625000001,
+      "ratio_end_over_start": 1.0,
+      "net_1.5_power": 0.0,
+      "approx_kl_min": 0.00014168024063110352,
+      "approx_kl_mean": 0.012500798609107733,
+      "approx_kl_max": 0.07470563799142838,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 9,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 5.0625000000000024e-05,
+      "ratio_end_over_start": 0.19753086419753088,
+      "net_1.5_power": -4.0,
+      "approx_kl_min": 0.0001232624053955078,
+      "approx_kl_mean": 0.017502157343551518,
+      "approx_kl_max": 0.1233464702963829,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 10,
+      "learning_rate_start": 5.0625000000000024e-05,
+      "learning_rate_end": 1e-05,
+      "ratio_end_over_start": 0.1975308641975308,
+      "net_1.5_power": -4.000000000000001,
+      "approx_kl_min": 5.620718002319336e-05,
+      "approx_kl_mean": 0.022810559812933208,
+      "approx_kl_max": 0.08921416103839874,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": true,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 11,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 1e-05,
+      "ratio_end_over_start": 1.0,
+      "net_1.5_power": 0.0,
+      "approx_kl_min": 9.47713851928711e-06,
+      "approx_kl_mean": 0.006389206484891474,
+      "approx_kl_max": 0.027391334995627403,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": true,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 12,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 5.062500000000002e-05,
+      "ratio_end_over_start": 5.062500000000002,
+      "net_1.5_power": 4.000000000000001,
+      "approx_kl_min": 3.814697265625e-06,
+      "approx_kl_mean": 0.011224815202876926,
+      "approx_kl_max": 0.035687875002622604,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    },
+    {
+      "iteration": 13,
+      "learning_rate_start": 5.062500000000002e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "ratio_end_over_start": 5.062500000000001,
+      "net_1.5_power": 4.000000000000001,
+      "approx_kl_min": 1.1920928955078125e-06,
+      "approx_kl_mean": 0.01201097717275843,
+      "approx_kl_max": 0.07284770905971527,
+      "minibatch_count": 20.0,
+      "touched_lower_1e-5": false,
+      "touched_upper_1e-2": false,
+      "per_minibatch_lr_sequence_logged": false,
+      "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+    }
+  ],
+  "iteration13_adaptive_lr": {
+    "iteration": 13,
+    "learning_rate_start": 5.062500000000002e-05,
+    "learning_rate_end": 0.0002562890625000001,
+    "ratio_end_over_start": 5.062500000000001,
+    "net_1.5_power": 4.000000000000001,
+    "approx_kl_min": 1.1920928955078125e-06,
+    "approx_kl_mean": 0.01201097717275843,
+    "approx_kl_max": 0.07284770905971527,
+    "minibatch_count": 20.0,
+    "touched_lower_1e-5": false,
+    "touched_upper_1e-2": false,
+    "per_minibatch_lr_sequence_logged": false,
+    "per_minibatch_trigger_count": "UNAVAILABLE_NOT_LOGGED"
+  },
+  "gae_audit": {
+    "config_gamma": 0.995,
+    "config_lam": 0.95,
+    "config_learning_rate": 0.0003,
+    "schedule": "adaptive",
+    "desired_kl": 0.01,
+    "epochs": 5,
+    "minibatches": 4,
+    "max_grad_norm": 1.0,
+    "advantage_normalization": "normalize_advantage_per_mini_batch=false => global rollout advantage normalization mean0/std1 (std+1e-8) in stock compute_returns; critic loss uses raw returns, not normalized advantages",
+    "value_clipping": "use_clipped_value_loss=true, clip_param=0.2; stock PPO computes value_clipped=batch.values+clamp(values-batch.values,-0.2,0.2) and max of clipped/unclipped squared errors; executed by stock code; per-minibatch values/returns not logged",
+    "timeout_count_iterations1_13": 0,
+    "safety_termination_count_iterations1_13": 0,
+    "completed_episodes_iterations1_13": 0,
+    "episode_step_at_iter13_end": 312,
+    "auto_reset_triggered_before_hard_stop": false,
+    "phase_transition_B_transfer_to_B_hold": "deterministic schedule at global step291; no reset/termination; phase one-hot reward phase_ids exact",
+    "actual_returns_values_advantages_logged": false,
+    "actual_rollout_storage_dumped": false,
+    "synthetic_code_check": {
+      "executed_stock_ppo_compute_returns_on_synthetic_storage": true,
+      "optimizer_updates_executed": 0,
+      "gamma": 0.995,
+      "lam": 0.95,
+      "synthetic_dones": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "returns_max_abs_diff_vs_hand_gae": 4.76837158203125e-07,
+      "advantages_max_abs_diff_vs_hand_gae": 4.76837158203125e-07,
+      "matches_hand_gae": true,
+      "timeout_bootstrap_source_uses_transition_values_times_time_outs": true,
+      "timeout_bootstrap_note": "stock rsl_rl adds gamma * transition.values (V(s_t)) * time_outs to reward; with dones/timeout done mask, next_is_not_terminal=0 at that step; no timeout events occurred in Stage1 iterations1-13 (episode_step<=312<780), so this path did not affect Iteration13.",
+      "advantage_normalization_note": "normalize_advantage_per_mini_batch=false => stock compute_returns normalizes all rollout advantages to mean0/std1 with std+1e-8; actor loss uses normalized advantage; critic loss uses raw returns."
+    },
+    "note": "GAE/return targets/values/advantages for iter13 cannot be recomputed from actual rollout because storage tensors were not saved and no model_13 checkpoint exists; must be labeled C/unavailable. Reward-only scale + exact code check give hypotheses only."
+  },
+  "reward_v1_audit": {
+    "reward_module": "frozen Gate4.1 reward_v1.py (SHA 95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03)",
+    "components_iter13_b_hold": {
+      "iteration": "13",
+      "reward_total_mean": "3.638967434565226",
+      "reward_load_mean": "2.402668376763662",
+      "reward_peak_single_mean": "-0.06773160518302272",
+      "reward_peak_roll10_mean": "-0.5419458001852036",
+      "reward_support_com_mean": "2.119705935319265",
+      "reward_posture_mean": "-0.010620347204773376",
+      "reward_angvel_mean": "-1.0119300895894412e-05",
+      "reward_soft_margin_mean": "-0.054149032259980835",
+      "reward_slip_mean": "-0.19014076640208563",
+      "reward_torque_sat_mean": "0.0",
+      "reward_residual_smooth_mean": "-0.018809229135513306",
+      "reward_return_mean": "0.0",
+      "b_hold_env_steps": "1408",
+      "b_hold_reward_total_mean": "3.994149392301386",
+      "b_hold_reward_load_mean": "2.6210927854884756",
+      "b_hold_reward_peak_single_mean": "-0.07336516271937978",
+      "b_hold_reward_peak_roll10_mean": "-0.5912136056206443",
+      "b_hold_reward_support_com_mean": "2.3124064857309516",
+      "b_hold_reward_posture_mean": "-0.008013856935907494",
+      "b_hold_reward_angvel_mean": "-8.651788717047152e-06",
+      "b_hold_reward_soft_margin_mean": "-0.05414825305342674",
+      "b_hold_reward_slip_mean": "-0.19389131665229797",
+      "b_hold_reward_torque_sat_mean": "0.0",
+      "b_hold_reward_residual_smooth_mean": "-0.018708977340297264",
+      "b_hold_reward_return_mean": "0.0"
+    },
+    "load_support_correlation_B_hold_step_means": 0.997709854873473,
+    "boundary_discontinuity": {
+      "step290_phase": "B_transfer",
+      "step291_phase": "B_hold",
+      "step290_total": -0.27037113904953003,
+      "step291_total": 4.893061637878418,
+      "total_jump": 5.163432776927948,
+      "step290_load": 0.0,
+      "step291_load": 2.872126817703247,
+      "step290_support": 0.0,
+      "step291_support": 2.3171896934509277
+    },
+    "illegal_or_extreme_reward_found": false,
+    "all_reward_components_finite": true,
+    "contact_gate_blocked_steps": 0,
+    "terminal_bonus_triggered": false,
+    "scale_finding": "First B_hold rollout creates abrupt positive reward level: step290→291 total -0.2704→+4.8931 (+5.1635); B_hold env-step weighted total 3.9941 (load2.6211+support2.3124+positives before negative terms); prior iter1-12 total mean -0.0293..-0.5067; all rewards finite/expected; load+support both positive in B_hold and support near max 2.3475."
+  },
+  "summary_status": "stopped_or_failed",
+  "stop_reason": {
+    "hard_stop": true,
+    "reasons": [
+      "grad_norm_preclip_hard"
+    ],
+    "completed_iterations": 13,
+    "ppo_update_calls": 13,
+    "optimizer_step_calls": 260
+  },
+  "preflight_all_passed": true,
+  "limitations": [
+    "Stage1 telemetry did not save rollout storage (per-transition obs/values/returns/advantages/dones), per-minibatch metric sequence/epoch, per-phase obs/reward-per-env distributions, or model_0..13 checkpoint at hard stop; only model_0 (initial) and iteration logs/CSV exist.",
+    "Therefore questions requiring exact iter13 return/value/advantage distributions, first abnormal minibatch/epoch, per-minibatch phase correlation cannot be answered from observed data; marked unavailable/C rather than fabricated."
+  ]
+}

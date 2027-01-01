@@ -1,0 +1,56 @@
+# E0 controlled observability reproduction config.
+# Base: golden_rooster_stage2_rl_stage1/stage1_config.yaml (read-only).
+# Only authorized E0 changes: max_iterations 250 -> 13, checkpoint_interval 50 -> 1,
+# eval_interval 50 -> 0 (no evaluation), gate/stage labels, and Stage1.2 diagnostic switches.
+gate: e0_13it_observability_repro
+stage: e0_approved_13it_observability
+num_envs: 64
+training_seed: 2001
+seed: 2001
+eval_seeds: [0, 1, 2]
+max_iterations: 13
+max_episode_steps: 780
+num_steps_per_env: 24
+save_interval: 50
+checkpoint_interval: 1
+eval_interval: 0
+device: cuda:0
+residual_scale_rad: 0.01
+action_clip: 1.0
+reward_version: gate41_reward_v1
+telemetry_enabled: true
+ppo_implementation: rsl_rl_5.0.1
+actor:
+  hidden_dims: [512, 256, 128]
+  activation: elu
+  obs_normalization: true
+  distribution_cfg:
+    class_name: GaussianDistribution
+    init_std: 0.3
+    std_type: scalar
+actor_output_init_gain: 0.01
+critic:
+  hidden_dims: [512, 256, 128]
+  activation: elu
+  obs_normalization: true
+algorithm:
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.0003
+  schedule: adaptive
+  desired_kl: 0.01
+  gamma: 0.995
+  lam: 0.95
+  clip_param: 0.2
+  entropy_coef: 0.01
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  max_grad_norm: 1.0
+  normalize_advantage_per_mini_batch: false
+  optimizer: adam
+diagnostic_rollout_enabled: true
+diagnostic_minibatch_enabled: true
+source_stage1_config: /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_config.yaml
+source_stage1_run_dir: /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110
+source_stage1_telemetry_csv: /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv
+historical_comparison_guard_tolerance: 1.0e-6

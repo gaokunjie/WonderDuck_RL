@@ -1,0 +1,237 @@
+{
+  "seed": 0,
+  "checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+  "checkpoint_sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+  "steps": 780,
+  "complete_780": true,
+  "terminated_safety": false,
+  "termination_reasons": [
+    "time_out_780"
+  ],
+  "actions_clipped_entries": 0,
+  "initial_com_xy_mm": [
+    -9.39470250159502,
+    -0.012442060324246995
+  ],
+  "rows_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/eval/seed0/rows.csv",
+  "evaluator_independent": true,
+  "trainer_modules_loaded": [],
+  "official_21": {
+    "hold_right_load_lt_50pct_bw": true,
+    "hold_left_is_primary_support_gt_50pct": true,
+    "hold_right_foot_in_contact_light": true,
+    "hold_com_margin_mean_ge_1p0mm": true,
+    "hold_com_margin_min_ge_0mm": true,
+    "left_hip_roll_soft_margin_ge_0p03rad": true,
+    "all_joint_soft_margin_ge_0p03rad": true,
+    "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+    "max_torque_ratio_le_0p30": true,
+    "max_slip_le_5mm": true,
+    "no_other_body_ground_contact": true,
+    "no_self_collision_sensor": true,
+    "no_nan_or_nonfinite": true,
+    "max_tilt_le_35deg": true,
+    "no_actuator_saturation_99": true,
+    "min_physical_margin_gt_0": true,
+    "return_center_y_residual_le_2mm": true,
+    "return_center_x_residual_le_2mm": true,
+    "return_center_roll_le_3deg": true,
+    "return_center_pitch_le_3deg": true,
+    "return_center_both_feet_contact": true
+  },
+  "pass_21_checks": true,
+  "T15_mean": 20.12433513266439,
+  "right_load_BW": {
+    "mean": 20.12433513266439,
+    "min": 16.77322432354636,
+    "median": 18.77640951271625,
+    "p95": 25.60785678143965,
+    "max": 28.90818833172872,
+    "single_step_peak": 28.90818833172872,
+    "peak_step": 330,
+    "rolling10_peak": 22.934031301590757,
+    "rolling10_window_count": 66,
+    "steps_gt10": 75,
+    "steps_gt12": 75,
+    "steps_gt15": 75,
+    "steps_gt20": 25,
+    "aux_right_share_feet_mean": 20.108287766430696,
+    "aux_right_share_feet_peak": 30.016117868669365
+  },
+  "single_step_peak": 28.90818833172872,
+  "rolling_10step_peak": 22.934031301590757,
+  "steps_gt15": 75,
+  "contact_loss": {
+    "right_missing_steps_whole": 0,
+    "left_missing_steps_whole": 0,
+    "right_missing_steps_hold": 0,
+    "left_missing_steps_hold": 0,
+    "any_loss_whole": false
+  },
+  "hover": {
+    "right_hover_steps_z_gt_2mm_whole": 0,
+    "left_hover_steps_z_gt_2mm_whole": 0,
+    "right_hover_steps_hold": 0,
+    "left_hover_steps_hold": 0,
+    "max_right_z_mm": -0.231204554438591,
+    "max_left_z_mm": -0.8245110511779785
+  },
+  "reimpact": {
+    "count_whole": 0,
+    "steps_whole": [],
+    "count_hold": 0,
+    "steps_hold": []
+  },
+  "com_margin": {
+    "hold_mean_mm": 1.9106803226470948,
+    "hold_min_mm": 1.8086535930633545,
+    "hold_max_mm": 2.043872594833374,
+    "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+  },
+  "slip": {
+    "left_max_mm": 1.8148565292358398,
+    "right_max_mm": 4.349332332611084,
+    "official_threshold_mm": 5.0
+  },
+  "soft_margin": {
+    "hold_min_rad": 0.0357893705368042,
+    "whole_min_rad": 0.03508381545543671,
+    "hold_left_hip_roll_min_rad": 0.047141969203948975,
+    "official_threshold_rad": 0.03,
+    "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+  },
+  "torque_ratio": {
+    "max_torque_ratio": 0.1763480305671692,
+    "max_sat99_count": 0.0,
+    "sat99_steps": 0,
+    "threshold_ratio": 0.3
+  },
+  "return_error": {
+    "end_com_x_mm": -9.193960577249527,
+    "end_com_y_mm": -0.6327047594822943,
+    "x_residual_mm": 0.20074192434549332,
+    "y_residual_mm": -0.6202626991580473,
+    "end_roll_deg": 0.3997617709064587,
+    "end_pitch_deg": 0.5254379913594197,
+    "end_left_fn_n": 3.8238677978515625,
+    "end_right_fn_n": 3.839215040206909,
+    "end_left_cnt": 4.0,
+    "end_right_cnt": 4.0,
+    "initial_com_xy_mm": [
+      -9.39470250159502,
+      -0.012442060324246995
+    ]
+  },
+  "evaluator_full": {
+    "step_count": 780,
+    "expected_steps": 780,
+    "step_count_matches_expected": true,
+    "official_21": {
+      "hold_right_load_lt_50pct_bw": true,
+      "hold_left_is_primary_support_gt_50pct": true,
+      "hold_right_foot_in_contact_light": true,
+      "hold_com_margin_mean_ge_1p0mm": true,
+      "hold_com_margin_min_ge_0mm": true,
+      "left_hip_roll_soft_margin_ge_0p03rad": true,
+      "all_joint_soft_margin_ge_0p03rad": true,
+      "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+      "max_torque_ratio_le_0p30": true,
+      "max_slip_le_5mm": true,
+      "no_other_body_ground_contact": true,
+      "no_self_collision_sensor": true,
+      "no_nan_or_nonfinite": true,
+      "max_tilt_le_35deg": true,
+      "no_actuator_saturation_99": true,
+      "min_physical_margin_gt_0": true,
+      "return_center_y_residual_le_2mm": true,
+      "return_center_x_residual_le_2mm": true,
+      "return_center_roll_le_3deg": true,
+      "return_center_pitch_le_3deg": true,
+      "return_center_both_feet_contact": true
+    },
+    "pass_21": true,
+    "original_check_note": "hold_right_load_lt_50pct_bw kept original feet-share implementation; formal target uses right_load_BW below.",
+    "right_load_bw": {
+      "mean": 20.12433513266439,
+      "min": 16.77322432354636,
+      "median": 18.77640951271625,
+      "p95": 25.60785678143965,
+      "max": 28.90818833172872,
+      "single_step_peak": 28.90818833172872,
+      "peak_step": 330,
+      "rolling10_peak": 22.934031301590757,
+      "rolling10_window_count": 66,
+      "steps_gt10": 75,
+      "steps_gt12": 75,
+      "steps_gt15": 75,
+      "steps_gt20": 25,
+      "aux_right_share_feet_mean": 20.108287766430696,
+      "aux_right_share_feet_peak": 30.016117868669365
+    },
+    "contact_loss": {
+      "right_missing_steps_whole": 0,
+      "left_missing_steps_whole": 0,
+      "right_missing_steps_hold": 0,
+      "left_missing_steps_hold": 0,
+      "any_loss_whole": false
+    },
+    "hover": {
+      "right_hover_steps_z_gt_2mm_whole": 0,
+      "left_hover_steps_z_gt_2mm_whole": 0,
+      "right_hover_steps_hold": 0,
+      "left_hover_steps_hold": 0,
+      "max_right_z_mm": -0.231204554438591,
+      "max_left_z_mm": -0.8245110511779785
+    },
+    "reimpact": {
+      "count_whole": 0,
+      "steps_whole": [],
+      "count_hold": 0,
+      "steps_hold": []
+    },
+    "com_margin": {
+      "hold_mean_mm": 1.9106803226470948,
+      "hold_min_mm": 1.8086535930633545,
+      "hold_max_mm": 2.043872594833374,
+      "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+    },
+    "slip": {
+      "left_max_mm": 1.8148565292358398,
+      "right_max_mm": 4.349332332611084,
+      "official_threshold_mm": 5.0
+    },
+    "soft_margin": {
+      "hold_min_rad": 0.0357893705368042,
+      "whole_min_rad": 0.03508381545543671,
+      "hold_left_hip_roll_min_rad": 0.047141969203948975,
+      "official_threshold_rad": 0.03,
+      "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+    },
+    "torque_and_saturation": {
+      "max_torque_ratio": 0.1763480305671692,
+      "max_sat99_count": 0.0,
+      "sat99_steps": 0,
+      "threshold_ratio": 0.3
+    },
+    "return_error": {
+      "end_com_x_mm": -9.193960577249527,
+      "end_com_y_mm": -0.6327047594822943,
+      "x_residual_mm": 0.20074192434549332,
+      "y_residual_mm": -0.6202626991580473,
+      "end_roll_deg": 0.3997617709064587,
+      "end_pitch_deg": 0.5254379913594197,
+      "end_left_fn_n": 3.8238677978515625,
+      "end_right_fn_n": 3.839215040206909,
+      "end_left_cnt": 4.0,
+      "end_right_cnt": 4.0,
+      "initial_com_xy_mm": [
+        -9.39470250159502,
+        -0.012442060324246995
+      ]
+    }
+  },
+  "config": {
+    "residual_scale_rad": 0.01,
+    "action_clip": 1.0
+  }
+}

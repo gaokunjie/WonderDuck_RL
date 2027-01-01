@@ -1,0 +1,606 @@
+{
+  "timestamp": "2026-12-31T12:33:50.395684",
+  "gate": "Stage 1.2 read-only historical/checkpoint audit",
+  "branch": "golden-rooster-stage1",
+  "head": "e4e40259331de2623381262ff385626ddfae1520",
+  "git_status_porcelain": "",
+  "stage1_run": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110",
+  "stage1_summary_status": "stopped_or_failed",
+  "stage1_stop_reason": {
+    "hard_stop": true,
+    "reasons": [
+      "grad_norm_preclip_hard"
+    ],
+    "completed_iterations": 13,
+    "ppo_update_calls": 13,
+    "optimizer_step_calls": 260
+  },
+  "stage1_summary_sha256": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+  "stage1_stop_reason_sha256": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+  "iteration13_telemetry": {
+    "iteration": 13,
+    "learning_rate_start": 5.062500000000002e-05,
+    "learning_rate_end": 0.0002562890625000001,
+    "approx_kl_mean": 0.01201097717275843,
+    "approx_kl_max": 0.07284770905971527,
+    "value_loss_mean": 1292.5119323730469,
+    "critic_grad_norm_preclip_max": 447.77040265753806,
+    "critic_grad_norm_preclip_mean": 65.04142099251385,
+    "actor_grad_norm_preclip_max": 2.242024245514501,
+    "actor_grad_norm_preclip_mean": 1.9340688834397768,
+    "policy_std_mean": 0.3036828637123108,
+    "learning_rate_changed": true
+  },
+  "iteration13_reward_components": {
+    "reward_total_mean": 3.638967434565226,
+    "reward_load_mean": 2.402668376763662,
+    "reward_peak_single_mean": -0.06773160518302272,
+    "reward_peak_roll10_mean": -0.5419458001852036,
+    "reward_support_com_mean": 2.119705935319265,
+    "reward_posture_mean": -0.010620347204773376,
+    "reward_angvel_mean": -1.0119300895894412e-05,
+    "reward_soft_margin_mean": -0.054149032259980835,
+    "reward_slip_mean": -0.19014076640208563,
+    "reward_torque_sat_mean": 0.0,
+    "reward_residual_smooth_mean": -0.018809229135513306,
+    "reward_return_mean": 0.0,
+    "b_hold_env_steps": 1408.0,
+    "b_hold_reward_total_mean": 3.994149392301386,
+    "b_hold_reward_load_mean": 2.6210927854884756,
+    "b_hold_reward_peak_single_mean": -0.07336516271937978,
+    "b_hold_reward_peak_roll10_mean": -0.5912136056206443,
+    "b_hold_reward_support_com_mean": 2.3124064857309516,
+    "b_hold_reward_posture_mean": -0.008013856935907494,
+    "b_hold_reward_angvel_mean": -8.651788717047152e-06,
+    "b_hold_reward_soft_margin_mean": -0.05414825305342674,
+    "b_hold_reward_slip_mean": -0.19389131665229797,
+    "b_hold_reward_torque_sat_mean": 0.0,
+    "b_hold_reward_residual_smooth_mean": -0.018708977340297264,
+    "b_hold_reward_return_mean": 0.0
+  },
+  "adaptive_lr_table_iter1_13": [
+    {
+      "iteration": 1,
+      "learning_rate_start": 0.0003,
+      "learning_rate_end": 1e-05,
+      "approx_kl_mean": 0.020042010570432468,
+      "approx_kl_max": 0.25318118929862976,
+      "value_loss_mean": 0.015359807712957262,
+      "critic_grad_norm_preclip_max": 0.45986541120040364,
+      "critic_grad_norm_preclip_mean": 0.17626742640079565,
+      "actor_grad_norm_preclip_max": 2.0702651118022537,
+      "actor_grad_norm_preclip_mean": 1.2163089225277468,
+      "policy_std_mean": 0.3007596731185913,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 2,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "approx_kl_mean": 0.011379612993914634,
+      "approx_kl_max": 0.1263253092765808,
+      "value_loss_mean": 7.264285016059875,
+      "critic_grad_norm_preclip_max": 8.016683179598104,
+      "critic_grad_norm_preclip_mean": 3.496585089760137,
+      "actor_grad_norm_preclip_max": 1.472299513551928,
+      "actor_grad_norm_preclip_mean": 1.3170548495136425,
+      "policy_std_mean": 0.301163911819458,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 3,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "approx_kl_mean": 0.009220738010481,
+      "approx_kl_max": 0.027379948645830154,
+      "value_loss_mean": 1.6928055465221405,
+      "critic_grad_norm_preclip_max": 0.5920939676456393,
+      "critic_grad_norm_preclip_mean": 0.2427886139450471,
+      "actor_grad_norm_preclip_max": 2.120340946203317,
+      "actor_grad_norm_preclip_mean": 1.7622850881354395,
+      "policy_std_mean": 0.3015317916870117,
+      "learning_rate_changed": false
+    },
+    {
+      "iteration": 4,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 7.593750000000004e-05,
+      "approx_kl_mean": 0.008710990776307881,
+      "approx_kl_max": 0.03280707448720932,
+      "value_loss_mean": 1.032682514190674,
+      "critic_grad_norm_preclip_max": 8.860827564061353,
+      "critic_grad_norm_preclip_mean": 1.1482146059113503,
+      "actor_grad_norm_preclip_max": 2.1660694678023598,
+      "actor_grad_norm_preclip_mean": 1.7878702118041683,
+      "policy_std_mean": 0.30147838592529297,
+      "learning_rate_changed": false
+    },
+    {
+      "iteration": 5,
+      "learning_rate_start": 7.593750000000004e-05,
+      "learning_rate_end": 0.00038443359375000017,
+      "approx_kl_mean": 0.011683440773049369,
+      "approx_kl_max": 0.06676436960697174,
+      "value_loss_mean": 9.928051853179932,
+      "critic_grad_norm_preclip_max": 35.309379021114054,
+      "critic_grad_norm_preclip_mean": 6.408849124054356,
+      "actor_grad_norm_preclip_max": 2.482261068207424,
+      "actor_grad_norm_preclip_mean": 1.8550812431769543,
+      "policy_std_mean": 0.30149295926094055,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 6,
+      "learning_rate_start": 0.00038443359375000017,
+      "learning_rate_end": 1.0000000000000004e-05,
+      "approx_kl_mean": 0.017559752010856754,
+      "approx_kl_max": 0.0846838653087616,
+      "value_loss_mean": 6.818165850639343,
+      "critic_grad_norm_preclip_max": 30.016720586478016,
+      "critic_grad_norm_preclip_mean": 2.1202068308629043,
+      "actor_grad_norm_preclip_max": 2.109435102632486,
+      "actor_grad_norm_preclip_mean": 1.5757181207963673,
+      "policy_std_mean": 0.3022218346595764,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 7,
+      "learning_rate_start": 1.0000000000000004e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "approx_kl_mean": 0.008788684220053255,
+      "approx_kl_max": 0.05021430179476738,
+      "value_loss_mean": 13.807477617263794,
+      "critic_grad_norm_preclip_max": 35.45496109116399,
+      "critic_grad_norm_preclip_mean": 17.783542694734827,
+      "actor_grad_norm_preclip_max": 1.9484158325610925,
+      "actor_grad_norm_preclip_mean": 1.7113293428878111,
+      "policy_std_mean": 0.30282509326934814,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 8,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 0.0002562890625000001,
+      "approx_kl_mean": 0.012500798609107733,
+      "approx_kl_max": 0.07470563799142838,
+      "value_loss_mean": 0.2706869959831238,
+      "critic_grad_norm_preclip_max": 1.9114093541454018,
+      "critic_grad_norm_preclip_mean": 0.8133588573759196,
+      "actor_grad_norm_preclip_max": 2.3909990755485366,
+      "actor_grad_norm_preclip_mean": 2.036557356723546,
+      "policy_std_mean": 0.3028535544872284,
+      "learning_rate_changed": false
+    },
+    {
+      "iteration": 9,
+      "learning_rate_start": 0.0002562890625000001,
+      "learning_rate_end": 5.0625000000000024e-05,
+      "approx_kl_mean": 0.017502157343551518,
+      "approx_kl_max": 0.1233464702963829,
+      "value_loss_mean": 0.4107235252857208,
+      "critic_grad_norm_preclip_max": 6.66232900668468,
+      "critic_grad_norm_preclip_mean": 0.9318067992185289,
+      "actor_grad_norm_preclip_max": 2.9670875289536824,
+      "actor_grad_norm_preclip_mean": 2.35363022596738,
+      "policy_std_mean": 0.3029038906097412,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 10,
+      "learning_rate_start": 5.0625000000000024e-05,
+      "learning_rate_end": 1e-05,
+      "approx_kl_mean": 0.022810559812933208,
+      "approx_kl_max": 0.08921416103839874,
+      "value_loss_mean": 0.8045931369066238,
+      "critic_grad_norm_preclip_max": 2.2584323071506134,
+      "critic_grad_norm_preclip_mean": 0.43034118718921893,
+      "actor_grad_norm_preclip_max": 3.942327848882964,
+      "actor_grad_norm_preclip_mean": 3.120056223999664,
+      "policy_std_mean": 0.3029325604438782,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 11,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 1e-05,
+      "approx_kl_mean": 0.006389206484891474,
+      "approx_kl_max": 0.027391334995627403,
+      "value_loss_mean": 1.1117302119731902,
+      "critic_grad_norm_preclip_max": 11.164889321698997,
+      "critic_grad_norm_preclip_mean": 3.809841273879093,
+      "actor_grad_norm_preclip_max": 2.7167621936168205,
+      "actor_grad_norm_preclip_mean": 2.3807309943602766,
+      "policy_std_mean": 0.30295121669769287,
+      "learning_rate_changed": false
+    },
+    {
+      "iteration": 12,
+      "learning_rate_start": 1e-05,
+      "learning_rate_end": 5.062500000000002e-05,
+      "approx_kl_mean": 0.011224815202876926,
+      "approx_kl_max": 0.035687875002622604,
+      "value_loss_mean": 3.500264024734497,
+      "critic_grad_norm_preclip_max": 23.717268785708956,
+      "critic_grad_norm_preclip_mean": 5.552047130587132,
+      "actor_grad_norm_preclip_max": 2.9101776412783327,
+      "actor_grad_norm_preclip_mean": 2.3663924171248327,
+      "policy_std_mean": 0.3030780255794525,
+      "learning_rate_changed": true
+    },
+    {
+      "iteration": 13,
+      "learning_rate_start": 5.062500000000002e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "approx_kl_mean": 0.01201097717275843,
+      "approx_kl_max": 0.07284770905971527,
+      "value_loss_mean": 1292.5119323730469,
+      "critic_grad_norm_preclip_max": 447.77040265753806,
+      "critic_grad_norm_preclip_mean": 65.04142099251385,
+      "actor_grad_norm_preclip_max": 2.242024245514501,
+      "actor_grad_norm_preclip_mean": 1.9340688834397768,
+      "policy_std_mean": 0.3036828637123108,
+      "learning_rate_changed": true
+    }
+  ],
+  "adaptive_lr_iter_per_iteration_note": "Per-minibatch adaptive LR transitions were not logged in Stage1; only per-iteration learning_rate_start/end exist. Per-minibatch history is UNAVAILABLE for legacy runs.",
+  "historical_checkpoints": {
+    "stage1_model_0": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt",
+      "sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "size_bytes": 1673801,
+      "keys": [
+        "actor_state_dict",
+        "critic_state_dict",
+        "optimizer_state_dict",
+        "iter",
+        "tag",
+        "timestamp",
+        "config",
+        "env_metadata",
+        "update_counts",
+        "rng_state",
+        "probe_obs",
+        "probe_actor_output",
+        "checkpoint_format_version"
+      ],
+      "checkpoint_format_version": "gate42c_v1",
+      "iter": 0,
+      "tag": "initial_before_update",
+      "timestamp": "2026-12-31T11:51:47.388036",
+      "hardstop": false,
+      "hardstop_reasons": [],
+      "components": {
+        "actor_state_dict": true,
+        "critic_state_dict": true,
+        "optimizer_state_dict": true,
+        "scheduler_or_adaptive_lr": false,
+        "adaptive_lr_state": false,
+        "explicit_learning_rate_field": false,
+        "scheduler_state": false,
+        "observation_normalizer": true,
+        "observation_normalizer_keys_actor": [
+          "obs_normalizer._mean",
+          "obs_normalizer._std",
+          "obs_normalizer._var",
+          "obs_normalizer.count"
+        ],
+        "observation_normalizer_keys_critic": [
+          "obs_normalizer._mean",
+          "obs_normalizer._std",
+          "obs_normalizer._var",
+          "obs_normalizer.count"
+        ],
+        "observation_normalizer_count_actor": 0,
+        "observation_normalizer_count_critic": 0,
+        "rollout_training_iteration": true,
+        "rng_states": true,
+        "rng_state_keys": [
+          "numpy_random",
+          "python_random",
+          "torch_cpu",
+          "torch_cuda"
+        ],
+        "ppo_state": false,
+        "probe_obs_and_output": true,
+        "rollout_state_saved": false,
+        "rollout_state_metadata": "UNAVAILABLE",
+        "update_counts": {
+          "ppo_update_calls": 0,
+          "optimizer_step_calls": 0
+        }
+      },
+      "optimizer": {
+        "param_group_count": 1,
+        "param_group_lrs": [
+          0.0003
+        ],
+        "state_nonempty_param_count": 0,
+        "state_dict_present": true
+      },
+      "config_initial_learning_rate": 0.0003,
+      "optimizer_lr_differs_from_config_initial_lr": false,
+      "adaptive_lr_state_summary": "UNAVAILABLE",
+      "ppo_state_summary": "UNAVAILABLE",
+      "missing_for_full_resume": [
+        "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+        "exact_environment_physics_state (not saved)",
+        "explicit adaptive_lr_state (legacy checkpoint lacks it)"
+      ]
+    },
+    "gate42c_model_5": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+      "sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "size_bytes": 4900208,
+      "keys": [
+        "actor_state_dict",
+        "critic_state_dict",
+        "optimizer_state_dict",
+        "iter",
+        "tag",
+        "timestamp",
+        "config",
+        "env_metadata",
+        "update_counts",
+        "rng_state",
+        "probe_obs",
+        "probe_actor_output",
+        "checkpoint_format_version"
+      ],
+      "checkpoint_format_version": "gate42c_v1",
+      "iter": 5,
+      "tag": "iter_5",
+      "timestamp": "2026-12-31T11:38:55.012624",
+      "hardstop": false,
+      "hardstop_reasons": [],
+      "components": {
+        "actor_state_dict": true,
+        "critic_state_dict": true,
+        "optimizer_state_dict": true,
+        "scheduler_or_adaptive_lr": false,
+        "adaptive_lr_state": false,
+        "explicit_learning_rate_field": false,
+        "scheduler_state": false,
+        "observation_normalizer": true,
+        "observation_normalizer_keys_actor": [
+          "obs_normalizer._mean",
+          "obs_normalizer._std",
+          "obs_normalizer._var",
+          "obs_normalizer.count"
+        ],
+        "observation_normalizer_keys_critic": [
+          "obs_normalizer._mean",
+          "obs_normalizer._std",
+          "obs_normalizer._var",
+          "obs_normalizer.count"
+        ],
+        "observation_normalizer_count_actor": 7680,
+        "observation_normalizer_count_critic": 7680,
+        "rollout_training_iteration": true,
+        "rng_states": true,
+        "rng_state_keys": [
+          "numpy_random",
+          "python_random",
+          "torch_cpu",
+          "torch_cuda"
+        ],
+        "ppo_state": false,
+        "probe_obs_and_output": true,
+        "rollout_state_saved": false,
+        "rollout_state_metadata": "UNAVAILABLE",
+        "update_counts": {
+          "ppo_update_calls": 5,
+          "optimizer_step_calls": 100
+        }
+      },
+      "optimizer": {
+        "param_group_count": 1,
+        "param_group_lrs": [
+          0.00017085937500000009
+        ],
+        "state_nonempty_param_count": 17,
+        "state_dict_present": true
+      },
+      "config_initial_learning_rate": 0.0003,
+      "optimizer_lr_differs_from_config_initial_lr": true,
+      "adaptive_lr_state_summary": "UNAVAILABLE",
+      "ppo_state_summary": "UNAVAILABLE",
+      "missing_for_full_resume": [
+        "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+        "exact_environment_physics_state (not saved)",
+        "explicit adaptive_lr_state (legacy checkpoint lacks it)"
+      ]
+    }
+  },
+  "legacy_checkpoint_gaps": {
+    "stage1_model_0": {
+      "missing_explicit_adaptive_lr_state": true,
+      "missing_ppo_state": true,
+      "missing_scheduler_state": true,
+      "rollout_storage_saved": false,
+      "note": "iter=0 initial checkpoint; no training history; suitable only as fresh-start weights/normalizer baseline, not iter13 resume."
+    },
+    "gate42c_model_5": {
+      "missing_explicit_adaptive_lr_state": true,
+      "missing_ppo_state": true,
+      "missing_scheduler_state": true,
+      "optimizer_param_group_lrs": [
+        0.00017085937500000009
+      ],
+      "config_initial_learning_rate": 0.0003,
+      "stock_ppo_load_scalar_mismatch_demonstrated_in_stage1_1": true,
+      "note": "optimizer param_groups carry adaptive lr after updates, but checkpoint lacks explicit alg.learning_rate/adaptive_lr_state; Stage1.2 loader fixes restore explicitly."
+    }
+  },
+  "new_format_fields": {
+    "format_version": "stage1_2_v1",
+    "adaptive_lr_state_saved": true,
+    "ppo_state_saved": true,
+    "rollout_state_saved": false,
+    "rollout_state_status": "UNAVAILABLE",
+    "rng_state_keys_saved": "python_random,numpy_random,torch_cpu,torch_cuda(if cuda available)",
+    "normalizer_storage": "inside actor_state_dict/critic_state_dict obs_normalizer._mean/_var/_std/count"
+  },
+  "phase_analysis": {
+    "summary": {
+      "source_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/logs/metrics_step.csv",
+      "iteration": 13,
+      "steps_in_iteration": 24,
+      "phase_step_counts": {
+        "init": 0,
+        "A_transfer": 0,
+        "A_hold": 0,
+        "B_transfer": 2,
+        "B_hold": 22,
+        "B_return": 0,
+        "A_hold2": 0,
+        "A_return": 0,
+        "center": 0
+      },
+      "phase_map_exact_without_reset": true,
+      "phase_map_notes": [],
+      "sample_count_kind": "step_level_env_mean_rows_not_env_samples",
+      "value_return_advantage": "UNAVAILABLE:rollout_storage_not_saved_in_stage1",
+      "correlation_caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other.",
+      "phase_step_bounds_1based": [
+        {
+          "low": 1,
+          "high": 25,
+          "phase": "init"
+        },
+        {
+          "low": 26,
+          "high": 125,
+          "phase": "A_transfer"
+        },
+        {
+          "low": 126,
+          "high": 140,
+          "phase": "A_hold"
+        },
+        {
+          "low": 141,
+          "high": 290,
+          "phase": "B_transfer"
+        },
+        {
+          "low": 291,
+          "high": 365,
+          "phase": "B_hold"
+        },
+        {
+          "low": 366,
+          "high": 565,
+          "phase": "B_return"
+        },
+        {
+          "low": 566,
+          "high": 580,
+          "phase": "A_hold2"
+        },
+        {
+          "low": 581,
+          "high": 730,
+          "phase": "A_return"
+        },
+        {
+          "low": 731,
+          "high": 780,
+          "phase": "center"
+        }
+      ]
+    },
+    "correlations_by_phase": {
+      "init": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "A_transfer": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "A_hold": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "B_transfer": {
+        "availability": "UNAVAILABLE:zero_variance",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "2",
+        "n_env_steps_represented": "128",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "B_hold": {
+        "availability": "AVAILABLE",
+        "pearson_r_step_env_means": "0.997709854873473",
+        "n_steps": "22",
+        "n_env_steps_represented": "1408",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "B_return": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "A_hold2": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "A_return": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "center": {
+        "availability": "UNAVAILABLE:no_samples",
+        "pearson_r_step_env_means": "UNAVAILABLE",
+        "n_steps": "0",
+        "n_env_steps_represented": "0",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      },
+      "ALL": {
+        "availability": "AVAILABLE",
+        "pearson_r_step_env_means": "0.9904896002520013",
+        "n_steps": "24",
+        "n_env_steps_represented": "1536",
+        "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+      }
+    }
+  },
+  "frozen_verification_summary": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "stage1_1_preserved_ok": true,
+    "original_21_checks_files": {
+      "evaluator.py": {
+        "manifest": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "actual": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "ok": true
+      },
+      "terminations.py": {
+        "manifest": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "actual": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "ok": true
+      }
+    }
+  },
+  "no_simulation_executed": true,
+  "no_training_executed": true,
+  "no_optimizer_update_executed": true,
+  "optimizer_steps_during_audit": 0
+}

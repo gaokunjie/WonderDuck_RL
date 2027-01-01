@@ -1,0 +1,96 @@
+{
+  "baseline": "L-M1a adj6",
+  "repo_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "repo_branch": "golden-rooster-stage1",
+  "frozen_script": "baseline_freeze/controller_robust.py",
+  "frozen_target": "baseline_freeze/target_trimmed_small4_adj6.json",
+  "frozen_ff_b": "baseline_freeze/ff_b_trimmed_small4.json",
+  "sha256_originals": {
+    "controller_robust_orig": "71667bfb2c415ea3e9e55c0c482eef8e333fcc97db8e808ad3883d0bc435f90b",
+    "controller_fullpose_fix": "1c020e4017b1d2a3a2e9378d72ddad464f4b5cd9a067a9638f75369c10d2cf3a",
+    "target_adj6_orig": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+    "ff_b_orig": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+    "calibration_json": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d"
+  },
+  "frozen_sha256": {
+    "controller_robust.py": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+    "ff_b_trimmed_small4.json": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+    "target_trimmed_small4_adj6.json": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29"
+  },
+  "baseline_runs_original": {
+    "nominal": [
+      "../golden_rooster_stage2_robustness/runs/adj6_nom0/summary.json",
+      "../golden_rooster_stage2_robustness/runs/adj6_nom1/summary.json",
+      "../golden_rooster_stage2_robustness/runs/adj6_nom2/summary.json"
+    ],
+    "combo_worst": [
+      "../golden_rooster_stage2_robustness/runs/adj6_combo_harsh_seed1/summary.json",
+      "../golden_rooster_stage2_robustness/runs/adj6_combo_harsh_seed2/summary.json",
+      "../golden_rooster_stage2_robustness/runs/adj6_combo_harsh/summary.json"
+    ]
+  },
+  "frozen_args": {
+    "common": [
+      "--scheme",
+      "C4",
+      "--path-style",
+      "direct",
+      "--z-arc",
+      "0.008",
+      "--return-b-s",
+      "4.0",
+      "--kp-lat-y",
+      "0",
+      "--kp-lat-roll",
+      "0",
+      "--kd-lat-vy",
+      "0",
+      "--sag-a-return",
+      "1",
+      "--sag-a-gain",
+      "0.5",
+      "--kp-joint",
+      "1.53929",
+      "--ki-joint",
+      "0.70059",
+      "--support-ki-scale",
+      "2.0254",
+      "--ff-lhr",
+      "0",
+      "--center-sagittal",
+      "1",
+      "--int-leak",
+      "0.5",
+      "--a-lhr-bias",
+      "-0.02"
+    ],
+    "nominal": {
+      "friction": 1.0,
+      "vin_range": [
+        6.5,
+        8.2
+      ],
+      "delay": [
+        3,
+        6
+      ]
+    },
+    "combo_worst": {
+      "friction": 1.2,
+      "vin_range": [
+        6.2,
+        6.2
+      ],
+      "delay": [
+        6,
+        10
+      ]
+    }
+  },
+  "frozen_file_modes": {
+    "controller_robust.py": "0o444",
+    "ff_b_trimmed_small4.json": "0o444",
+    "target_trimmed_small4_adj6.json": "0o444"
+  },
+  "freeze_copy_note": "controller_robust.py copy changed only ROOT path lookup parents[2]->parents[3] because the frozen copy is nested one directory deeper; all control logic identical; original file untouched."
+}

@@ -1,0 +1,225 @@
+{
+  "components": {
+    "load": {
+      "mean_all": 0.20489453107882769,
+      "min_all": -3.8504772186279297,
+      "max_all": 4.0,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": 2.130903123219808,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 4800
+    },
+    "peak_single": {
+      "mean_all": -0.17366526840194096,
+      "min_all": -8.420162200927734,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": -0.34761998942893724,
+        "B_return": -0.474432059424363,
+        "B_transfer": -0.09667332174314024,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 14866
+    },
+    "peak_roll10": {
+      "mean_all": -0.17088740892344131,
+      "min_all": -9.604410171508789,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": -1.7772290528037895,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 4224
+    },
+    "support_com": {
+      "mean_all": 0.22140877581655216,
+      "min_all": 0.0,
+      "max_all": 2.3523707389831543,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": 2.3026512684921423,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 4800
+    },
+    "posture": {
+      "mean_all": -0.03562465312263492,
+      "min_all": -0.36892369389533997,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": -0.0009191059648671285,
+        "A_hold2": -0.0002371941889359815,
+        "A_return": 0.0,
+        "A_transfer": -0.19611526310510385,
+        "B_hold": -0.005663989105254162,
+        "B_return": -0.014363176323931838,
+        "B_transfer": -0.03240616116771586,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 35520
+    },
+    "angvel": {
+      "mean_all": -0.003406900667837061,
+      "min_all": -0.24826054275035858,
+      "max_all": -1.2355219625170832e-10,
+      "mean_by_phase": {
+        "A_hold": -5.468179869131765e-05,
+        "A_hold2": -2.5873252296205555e-05,
+        "A_return": -0.00585945870442622,
+        "A_transfer": -0.011857096517639496,
+        "B_hold": -1.2549006453353163e-05,
+        "B_return": -0.0007247010004420548,
+        "B_transfer": -0.001548826848560451,
+        "center": -1.3062579983067618e-05,
+        "init": -0.008507488234583147
+      },
+      "nonzero_sample_count": 49920
+    },
+    "soft_margin": {
+      "mean_all": -0.01630518364464522,
+      "min_all": -0.06477967649698257,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": -0.01173438051676688,
+        "A_hold2": -0.002294959578891091,
+        "A_return": -0.0009309804822466889,
+        "A_transfer": -0.0009394737579621593,
+        "B_hold": -0.051938808089277394,
+        "B_return": -0.021003162058267574,
+        "B_transfer": -0.027853104499372422,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 32199
+    },
+    "slip": {
+      "mean_all": -0.07633383481556148,
+      "min_all": -1.1376136541366577,
+      "max_all": -0.00039571707020513713,
+      "mean_by_phase": {
+        "A_hold": -0.0008882493809627098,
+        "A_hold2": -0.008889681891499397,
+        "A_return": -0.007755864172674288,
+        "A_transfer": -0.0020886760320809115,
+        "B_hold": -0.24484465800380956,
+        "B_return": -0.17506947450172447,
+        "B_transfer": -0.02951693561883076,
+        "center": -0.003611232363837189,
+        "init": -0.001445149851788301
+      },
+      "nonzero_sample_count": 49920
+    },
+    "torque_sat": {
+      "mean_all": 0.0,
+      "min_all": -0.0,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": 0.0,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 0
+    },
+    "residual_smooth": {
+      "mean_all": 0.0,
+      "min_all": -0.0,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.0,
+        "A_transfer": 0.0,
+        "B_hold": 0.0,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 0.0,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 0
+    },
+    "return": {
+      "mean_all": 0.16062348180183014,
+      "min_all": 0.0,
+      "max_all": 6.830964088439941,
+      "mean_by_phase": {
+        "A_hold": 0.0,
+        "A_hold2": 0.0,
+        "A_return": 0.19511900338753915,
+        "A_transfer": 0.0,
+        "B_hold": 0.0,
+        "B_return": 0.0,
+        "B_transfer": 0.0,
+        "center": 1.9203693059459328,
+        "init": 0.0
+      },
+      "nonzero_sample_count": 7357
+    },
+    "total": {
+      "mean_all": 0.11070353897137536,
+      "min_all": -17.24073600769043,
+      "max_all": 6.827330112457275,
+      "mean_by_phase": {
+        "A_hold": -0.013596417652540065,
+        "A_hold2": -0.011447708900474633,
+        "A_return": 0.18057270006174803,
+        "A_transfer": -0.2110005092684878,
+        "B_hold": 2.0062453447918718,
+        "B_return": -0.6855925740480597,
+        "B_transfer": -0.1879983498119206,
+        "center": 1.916745011769235,
+        "init": -0.009952638115901209
+      },
+      "nonzero_sample_count": 49920
+    }
+  },
+  "all_finite": true,
+  "component_names": [
+    "load",
+    "peak_single",
+    "peak_roll10",
+    "support_com",
+    "posture",
+    "angvel",
+    "soft_margin",
+    "slip",
+    "torque_sat",
+    "residual_smooth",
+    "return",
+    "total"
+  ],
+  "diagnostics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_110923_seed1001_env64/reward_diagnostics_per_env_step.csv",
+  "diagnostics_rows": 49920
+}

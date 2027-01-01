@@ -1,0 +1,265 @@
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/entity/entity.py:149: UserWarning: Actuator config matched 14 joint(s) but the same expressions also match 4 site(s): imu, left_foot, mouth_tip, right_foot. Add a separate config with transmission_type=TransmissionType.SITE if those should be actuated too.
+  self._add_actuators()
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:65: UserWarning: Entity 'robot' has non-default <option> fields (integrator, timestep) that will not be propagated by MjSpec.attach(). Use MujocoCfg instead.
+  self._add_entities()
+WARNING: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:71: UserWarning: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+  return self._spec.compile()
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+stage-B IK path diag rfz_mm [0.67, 1.49, 2.31, 3.12, 3.92, 4.69, 5.43, 6.13, 6.78, 7.35, 7.83, 8.12, 8.32, 8.44, 8.46, 8.39, 8.24, 7.99, 7.67, 7.28, 6.82, 6.29, 5.71, 5.08, 4.4, 3.69, 2.94, 2.18, 1.39, 0.59, -0.21]
+Setting seed: 0
+Warp 1.12.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "CPU"
+     "cuda:0"   : "NVIDIA RTX A4000" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/kelly/.cache/warp/1.12.0
+Warp DeprecationWarning: The symbol `warp.context.runtime` will soon be removed from the public API. It can still be accessed from `warp._src.context.runtime` but might be changed or removed without notice.
+Module mujoco_warp._src.smooth 95a0b8b load on device 'cuda:0' took 2.39 ms  (cached)
+Module mujoco_warp._src.collision_driver 88f7770 load on device 'cuda:0' took 0.28 ms  (cached)
+Module _nxn_broadphase__locals__kernel_e73b1315 e73b131 load on device 'cuda:0' took 0.32 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_079dfa94 079dfa9 load on device 'cuda:0' took 1.59 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_b282a07a b282a07 load on device 'cuda:0' took 0.64 ms  (cached)
+Module mujoco_warp._src.constraint 27c5750 load on device 'cuda:0' took 1.57 ms  (cached)
+Module _efc_contact_init__locals__kernel_fda71e14 fda71e1 load on device 'cuda:0' took 0.33 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_7974b597 cc0fc30 load on device 'cuda:0' took 0.39 ms  (cached)
+Module _efc_contact_update__locals__kernel_90315d53 90315d5 load on device 'cuda:0' took 0.37 ms  (cached)
+Module mujoco_warp._src.sensor 7fc0378 load on device 'cuda:0' took 1.79 ms  (cached)
+Module mujoco_warp._src.forward f60f76d load on device 'cuda:0' took 0.96 ms  (cached)
+Module mujoco_warp._src.passive 1a5e55c load on device 'cuda:0' took 0.71 ms  (cached)
+Module mujoco_warp._src.forward 8ebfcb1 load on device 'cuda:0' took 1.03 ms  (cached)
+Module mujoco_warp._src.support dd3f924 load on device 'cuda:0' took 0.33 ms  (cached)
+Module _tile_cholesky_factorize_solve__locals__cholesky_factorize_solve_b16bf393 b7e5d5f load on device 'cuda:0' took 22.75 ms  (cached)
+Module mujoco_warp._src.solver b116efb load on device 'cuda:0' took 1.21 ms  (cached)
+Module solve_init_jaref__locals__kernel_5208712d 5208712 load on device 'cuda:0' took 0.31 ms  (cached)
+Module mul_m_dense__locals___mul_m_dense_b66df345 b66df34 load on device 'cuda:0' took 0.31 ms  (cached)
+Module update_constraint_efc__locals__kernel_32935e9d 32935e9 load on device 'cuda:0' took 0.36 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_baf8e129 baf8e12 load on device 'cuda:0' took 0.32 ms  (cached)
+Module update_gradient_JTDAJ_dense_tiled__locals__kernel_9404d42c b63011f load on device 'cuda:0' took 0.55 ms  (cached)
+Module update_gradient_cholesky__locals__kernel_5ee47d83 324a2ff load on device 'cuda:0' took 22.75 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_7bf09094 7bf0909 load on device 'cuda:0' took 0.34 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_97347d38 97347d3 load on device 'cuda:0' took 0.33 ms  (cached)
+Module update_constraint_efc__locals__kernel_3c1a9816 3c1a981 load on device 'cuda:0' took 0.37 ms  (cached)
+Module _contact_sort__locals__contact_sort_53bebbc3 2b12f7b load on device 'cuda:0' took 0.35 ms  (cached)
+Module mujoco_warp._src.derivative d0e2fd7 load on device 'cuda:0' took 0.64 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_e7898c5c e7898c5 load on device 'cuda:0' took 0.34 ms  (cached)
+Module reset_data__locals__reset_qM_10d3c793 10d3c79 load on device 'cuda:0' took 0.25 ms  (cached)
+Module reset_data__locals__reset_mocap_ff71f630 ff71f63 load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_contact_df686d47 df686d4 load on device 'cuda:0' took 0.25 ms  (cached)
+Module reset_data__locals__reset_nworld_6e0d904e 6e0d904 load on device 'cuda:0' took 0.29 ms  (cached)
+[BamActuator] model='m6' joints=14 kt=0.3787 R=2.6939 vin=range=(6.5, 8.2) drop_gain_range=(0.0, 0.2) force_limit=±1.15Nm friction_base=0.0114 friction_viscous=0.0017 envs=1 device=cuda:0
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 1      |
+| Environment device     | cuda:0 |
+| Environment seed       | 0      |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 1 active terms.
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-------+-------------------------------+
+| Index | Name                          |
++-------+-------------------------------+
+|   0   | foot_friction                 |
+|   1   | encoder_bias                  |
+|   2   | expand_bam_friction_fields    |
++-------+-------------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | dof_frictionloss    |
+|   2   | dof_damping         |
++-------+---------------------+
+
+[INFO] <CommandManager> contains 3 active terms.
++------------------------------------------------+
+|              Active Command Terms              |
++-------+-----------+----------------------------+
+| Index | Name      |            Type            |
++-------+-----------+----------------------------+
+|   0   | twist     | VelocityCommandCommandOnly |
+|   1   | head_pose |     UniformPoseCommand     |
+|   2   | body_pose |     UniformPoseCommand     |
++-------+-----------+----------------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 14) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          14 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (61,)) |
++-----------+----------------------------------+------------+
+|   Index   | Name                             |   Shape    |
++-----------+----------------------------------+------------+
+|     0     | base_ang_vel                     |    (3,)    |
+|     1     | projected_gravity                |    (3,)    |
+|     2     | joint_pos                        |   (14,)    |
+|     3     | joint_vel                        |   (14,)    |
+|     4     | actions                          |   (14,)    |
+|     5     | command                          |    (3,)    |
+|     6     | head_command                     |    (4,)    |
+|     7     | body_command                     |    (6,)    |
++-----------+----------------------------------+------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (74,)) |
++----------+------------------------------------+------------+
+|  Index   | Name                               |   Shape    |
++----------+------------------------------------+------------+
+|    0     | base_lin_vel                       |    (3,)    |
+|    1     | base_ang_vel                       |    (3,)    |
+|    2     | projected_gravity                  |    (3,)    |
+|    3     | joint_pos                          |   (14,)    |
+|    4     | joint_vel                          |   (14,)    |
+|    5     | actions                            |   (14,)    |
+|    6     | command                            |    (3,)    |
+|    7     | foot_air_time                      |    (2,)    |
+|    8     | foot_contact                       |    (2,)    |
+|    9     | foot_contact_forces                |    (6,)    |
+|    10    | head_command                       |    (4,)    |
+|    11    | body_command                       |    (6,)    |
++----------+------------------------------------+------------+
+/home/kelly/WonderDuck_RL/learning/labs/stage6_stance_left_feasibility/stance_feasibility.py:880: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  left_site_pos = torch.as_tensor(
+
+[INFO] <TerminationManager> contains 0 active terms.
++--------------------------+
+| Active Termination Terms |
++-------+------+-----------+
+| Index | Name |  Time Out |
++-------+------+-----------+
++-------+------+-----------+
+
+[INFO] <RewardManager> contains 22 active terms.
++------------------------------------------------------+
+|                 Active Reward Terms                  |
++-------+-------------------------------------+--------+
+| Index | Name                                | Weight |
++-------+-------------------------------------+--------+
+|   0   | body_ang_vel                        |  -0.05 |
+|   1   | angular_momentum                    |  -0.02 |
+|   2   | dof_pos_limits                      |   -1.0 |
+|   3   | action_rate_l2                      |   -0.1 |
+|   4   | pose_stand_legs                     |    2.0 |
+|   5   | head_pose_tracking                  |   0.75 |
+|   6   | head_pose_bias                      |    0.0 |
+|   7   | pose_stand_l1                       |   1.25 |
+|   8   | height_stand                        |    1.0 |
+|   9   | height_stand_sharp                  |    1.0 |
+|   10  | height_stand_l1                     |    7.5 |
+|   11  | com_upward_velocity                 |   0.75 |
+|   12  | gentle_rise                         |  0.005 |
+|   13  | arrival_damping                     |    0.0 |
+|   14  | upright_linear                      |    1.5 |
+|   15  | upright_sharp                       |    1.5 |
+|   16  | standing_composite                  |   3.75 |
+|   17  | body_pose_tracking                  |    0.0 |
+|   18  | joint_torque_rate_l2                |    0.0 |
+|   19  | self_collisions                     |   -1.0 |
+|   20  | head_impact_and_frontal_first_touch |    0.0 |
+|   21  | prone_trunk_impact                  |  -10.0 |
++-------+-------------------------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 15 active terms.
++-----------------------------------------------+
+|              Active Metrics Terms             |
++-------+---------------------------------------+
+| Index | Name                                  |
++-------+---------------------------------------+
+|   0   | mean_action_acc                       |
+|   1   | head_protection_samples               |
+|   2   | head_protection_head_cost_s           |
+|   3   | head_protection_head_impulse_ns       |
+|   4   | head_protection_head_peak_n           |
+|   5   | head_protection_frontal_impulse_ns    |
+|   6   | head_protection_frontal_peak_n        |
+|   7   | head_protection_first_touches         |
+|   8   | head_protection_frontal_first_touches |
+|   9   | head_protection_sensor_overflow       |
+|   10  | head_protection_falls                 |
+|   11  | head_protection_active_s              |
+|   12  | head_protection_recovery_ends         |
+|   13  | prone_recovery_scope                  |
+|   14  | prone_trunk_impact_samples            |
++-------+---------------------------------------+
+
+[INFO] <NullRecorderManager> (inactive)
+Setting seed: 0
+START scheme=C4 seed=0 com=(-9.39,-0.01,141.61) rpy=[0. 0. 0.] softmin=0.267
+total steps 780
+  20 init       sA=0.00 sB=0.00 y= -0.42 x= -9.15 m=-24.89 roll=  0.16 fn=3.84/3.80 (49.7%) c=3/4 rz=-0.97 soft=0.267 lhr=0.468 rat=0.06 oth=0.0 sl=0.41/0.36 qerr=0.03 lat=0.000 rleg_err=[0.0, -0.002, -0.005, -0.019, 0.001]
+  26 A_transfer sA=0.00 sB=0.00 y= -0.44 x= -8.96 m=-24.92 roll=  0.17 fn=3.96/3.87 (49.4%) c=3/3 rz=-0.99 soft=0.267 lhr=0.468 rat=0.06 oth=0.0 sl=0.40/0.35 qerr=0.03 lat=0.000 rleg_err=[0.0, -0.002, -0.005, -0.019, 0.002]
+  40 A_transfer sA=0.03 sB=0.00 y= -0.42 x= -8.65 m=-24.92 roll=  0.14 fn=3.92/3.79 (49.1%) c=4/3 rz=-0.98 soft=0.267 lhr=0.467 rat=0.06 oth=0.0 sl=0.39/0.34 qerr=0.03 lat=0.000 rleg_err=[0.0, -0.013, -0.01, -0.028, -0.0]
+  60 A_transfer sA=0.24 sB=0.00 y=  3.47 x= -9.15 m=-21.01 roll= -4.65 fn=4.57/2.84 (38.3%) c=4/3 rz=-0.93 soft=0.267 lhr=0.375 rat=0.07 oth=0.0 sl=0.46/0.55 qerr=0.04 lat=0.000 rleg_err=[0.001, -0.01, -0.019, -0.039, -0.009]
+  80 A_transfer sA=0.59 sB=0.00 y= 12.84 x=-10.24 m=-11.59 roll=-13.85 fn=5.15/2.54 (33.0%) c=4/3 rz=-0.80 soft=0.221 lhr=0.221 rat=0.06 oth=0.0 sl=0.51/0.64 qerr=0.03 lat=0.000 rleg_err=[0.002, -0.006, -0.01, -0.024, -0.009]
+ 100 A_transfer sA=0.90 sB=0.00 y= 21.59 x= -9.29 m=-2.91 roll=-22.15 fn=5.92/1.77 (23.0%) c=4/3 rz=-0.58 soft=0.086 lhr=0.086 rat=0.06 oth=0.0 sl=0.56/0.61 qerr=0.02 lat=0.000 rleg_err=[0.004, -0.0, 0.002, -0.006, 0.005]
+ 120 A_transfer sA=1.00 sB=0.00 y= 24.16 x= -9.72 m=-0.32 roll=-24.72 fn=5.98/1.66 (21.8%) c=4/4 rz=-0.57 soft=0.044 lhr=0.044 rat=0.06 oth=0.0 sl=0.52/0.50 qerr=0.02 lat=0.000 rleg_err=[0.005, -0.0, 0.007, 0.006, 0.009]
+ 126 A_hold     sA=1.00 sB=0.00 y= 24.14 x= -9.86 m=-0.32 roll=-24.75 fn=5.95/1.73 (22.5%) c=4/4 rz=-0.58 soft=0.043 lhr=0.043 rat=0.06 oth=0.0 sl=0.48/0.45 qerr=0.02 lat=0.000 rleg_err=[0.004, 0.0, 0.007, 0.006, 0.007]
+ 140 A_hold     sA=1.00 sB=0.00 y= 24.15 x= -9.81 m=-0.32 roll=-24.79 fn=5.94/1.74 (22.6%) c=4/4 rz=-0.58 soft=0.043 lhr=0.043 rat=0.07 oth=0.0 sl=0.43/0.39 qerr=0.02 lat=0.000 rleg_err=[0.004, 0.002, 0.007, 0.005, 0.006]
+ 141 B_transfer sA=1.00 sB=0.00 y= 24.15 x= -9.80 m=-0.32 roll=-24.79 fn=5.94/1.74 (22.6%) c=4/4 rz=-0.58 soft=0.043 lhr=0.043 rat=0.07 oth=0.0 sl=0.43/0.39 qerr=0.02 lat=0.000 rleg_err=[0.004, 0.002, 0.007, 0.005, 0.006]
+ 160 B_transfer sA=1.00 sB=0.02 y= 24.70 x= -9.34 m= 0.21 roll=-25.07 fn=6.70/0.95 (12.4%) c=4/4 rz=-0.45 soft=0.041 lhr=0.041 rat=0.08 oth=0.0 sl=0.52/0.45 qerr=0.04 lat=0.000 rleg_err=[0.004, 0.003, 0.016, 0.004, 0.011]
+ 180 B_transfer sA=1.00 sB=0.12 y= 19.36 x= -9.30 m=-5.13 roll=-22.70 fn=6.26/1.22 (16.3%) c=4/3 rz=-0.40 soft=0.041 lhr=0.041 rat=0.10 oth=0.0 sl=0.58/0.44 qerr=0.04 lat=0.000 rleg_err=[0.001, 0.001, 0.02, 0.004, 0.016]
+ 200 B_transfer sA=1.00 sB=0.32 y= 12.65 x=-10.04 m=-11.79 roll=-19.52 fn=6.41/1.26 (16.4%) c=4/4 rz=-0.50 soft=0.041 lhr=0.041 rat=0.12 oth=0.0 sl=0.70/0.45 qerr=0.05 lat=0.000 rleg_err=[-0.011, -0.019, 0.02, 0.001, 0.016]
+ 220 B_transfer sA=1.00 sB=0.56 y=  9.87 x=-10.09 m=-14.57 roll=-17.78 fn=6.00/1.67 (21.7%) c=4/4 rz=-0.55 soft=0.042 lhr=0.042 rat=0.15 oth=0.0 sl=1.11/1.49 qerr=0.07 lat=0.000 rleg_err=[-0.008, -0.057, 0.03, -0.015, 0.025]
+ 240 B_transfer sA=1.00 sB=0.79 y= 13.22 x= -8.45 m=-11.30 roll=-18.97 fn=6.26/1.40 (18.2%) c=4/4 rz=-0.48 soft=0.043 lhr=0.043 rat=0.16 oth=0.0 sl=1.65/2.91 qerr=0.09 lat=0.000 rleg_err=[0.001, -0.074, 0.013, -0.073, 0.003]
+ 260 B_transfer sA=1.00 sB=0.94 y= 23.80 x= -6.78 m=-0.83 roll=-23.87 fn=6.67/0.82 (10.9%) c=4/3 rz=-0.06 soft=0.044 lhr=0.044 rat=0.16 oth=0.0 sl=2.33/4.36 qerr=0.09 lat=0.000 rleg_err=[0.004, -0.058, 0.004, -0.043, -0.002]
+ 280 B_transfer sA=1.00 sB=1.00 y= 26.04 x= -6.58 m= 1.40 roll=-25.12 fn=6.36/1.32 (17.1%) c=4/4 rz=-0.41 soft=0.045 lhr=0.045 rat=0.17 oth=0.0 sl=2.85/6.27 qerr=0.09 lat=0.000 rleg_err=[0.005, -0.03, 0.001, -0.043, -0.0]
+ 291 B_hold     sA=1.00 sB=1.00 y= 25.98 x= -6.56 m= 1.34 roll=-25.17 fn=6.04/1.64 (21.3%) c=4/4 rz=-0.54 soft=0.046 lhr=0.046 rat=0.18 oth=0.0 sl=3.04/6.68 qerr=0.09 lat=0.000 rleg_err=[0.005, -0.024, 0.001, -0.041, 0.003]
+ 300 B_hold     sA=1.00 sB=1.00 y= 25.82 x= -6.73 m= 1.19 roll=-25.12 fn=5.93/1.67 (22.0%) c=4/4 rz=-0.58 soft=0.046 lhr=0.046 rat=0.18 oth=0.0 sl=3.14/6.85 qerr=0.09 lat=0.000 rleg_err=[0.005, -0.021, 0.001, -0.041, 0.002]
+ 320 B_hold     sA=1.00 sB=1.00 y= 25.70 x= -6.71 m= 1.06 roll=-25.08 fn=5.83/1.80 (23.6%) c=4/4 rz=-0.61 soft=0.047 lhr=0.047 rat=0.18 oth=0.0 sl=3.26/7.01 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.019, 0.002, -0.039, 0.004]
+ 340 B_hold     sA=1.00 sB=1.00 y= 25.61 x= -6.82 m= 0.98 roll=-25.04 fn=5.81/1.82 (23.8%) c=4/4 rz=-0.61 soft=0.049 lhr=0.049 rat=0.19 oth=0.0 sl=3.34/7.08 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.018, 0.002, -0.038, 0.003]
+ 360 B_hold     sA=1.00 sB=1.00 y= 25.51 x= -6.92 m= 0.89 roll=-24.99 fn=5.80/1.84 (24.1%) c=4/4 rz=-0.62 soft=0.050 lhr=0.050 rat=0.20 oth=0.0 sl=3.43/7.15 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.018, 0.002, -0.037, 0.003]
+ 366 B_return   sA=1.00 sB=1.00 y= 25.46 x= -7.02 m= 0.84 roll=-24.97 fn=6.08/1.67 (21.6%) c=4/4 rz=-0.61 soft=0.050 lhr=0.050 rat=0.20 oth=0.0 sl=3.45/7.17 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.018, 0.001, -0.036, 0.001]
+ 380 B_return   sA=1.00 sB=1.00 y= 25.40 x= -6.98 m= 0.78 roll=-24.93 fn=5.73/1.87 (24.6%) c=4/4 rz=-0.61 soft=0.051 lhr=0.051 rat=0.20 oth=0.0 sl=3.50/7.22 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.017, 0.005, -0.031, 0.007]
+ 400 B_return   sA=1.00 sB=0.96 y= 25.24 x= -7.21 m= 0.64 roll=-24.86 fn=6.01/1.72 (22.2%) c=4/4 rz=-0.60 soft=0.052 lhr=0.052 rat=0.20 oth=0.0 sl=3.58/7.29 qerr=0.08 lat=0.000 rleg_err=[0.006, -0.018, 0.026, 0.012, 0.024]
+ 420 B_return   sA=1.00 sB=0.87 y= 23.98 x= -6.68 m=-0.65 roll=-24.22 fn=6.89/0.75 ( 9.8%) c=4/4 rz=-0.31 soft=0.060 lhr=0.060 rat=0.18 oth=0.0 sl=3.94/7.88 qerr=0.07 lat=0.000 rleg_err=[0.009, -0.014, 0.028, 0.022, 0.018]
+ 440 B_return   sA=1.00 sB=0.72 y= 19.49 x= -7.14 m=-5.11 roll=-22.05 fn=7.15/0.72 ( 9.2%) c=4/4 rz=-0.37 soft=0.074 lhr=0.074 rat=0.15 oth=0.0 sl=4.41/8.73 qerr=0.07 lat=0.000 rleg_err=[0.017, 0.002, 0.015, 0.02, 0.012]
+ 460 B_return   sA=1.00 sB=0.55 y= 16.06 x= -7.60 m=-8.51 roll=-20.79 fn=6.99/0.70 ( 9.1%) c=4/4 rz=-0.34 soft=0.081 lhr=0.083 rat=0.14 oth=0.0 sl=4.67/8.13 qerr=0.05 lat=0.000 rleg_err=[0.016, 0.029, -0.003, 0.013, -0.0]
+ 480 B_return   sA=1.00 sB=0.36 y= 14.33 x= -8.96 m=-10.17 roll=-20.04 fn=6.37/1.32 (17.1%) c=4/4 rz=-0.48 soft=0.093 lhr=0.097 rat=0.13 oth=0.0 sl=4.47/7.02 qerr=0.05 lat=0.000 rleg_err=[0.01, 0.049, -0.018, -0.02, -0.016]
+ 500 B_return   sA=1.00 sB=0.20 y= 16.94 x=-11.46 m=-7.43 roll=-21.15 fn=6.46/1.14 (15.0%) c=4/4 rz=-0.45 soft=0.098 lhr=0.098 rat=0.13 oth=0.0 sl=3.75/5.57 qerr=0.05 lat=0.000 rleg_err=[0.01, 0.046, -0.012, -0.009, -0.013]
+ 520 B_return   sA=1.00 sB=0.08 y= 19.95 x=-10.14 m=-4.50 roll=-22.54 fn=5.81/1.93 (24.9%) c=4/4 rz=-0.59 soft=0.088 lhr=0.088 rat=0.13 oth=0.0 sl=2.97/4.06 qerr=0.03 lat=0.000 rleg_err=[0.009, 0.034, -0.011, -0.024, -0.006]
+ 540 B_return   sA=1.00 sB=0.02 y= 21.31 x=-10.29 m=-3.13 roll=-23.28 fn=5.27/2.36 (30.9%) c=4/4 rz=-0.67 soft=0.075 lhr=0.075 rat=0.12 oth=0.0 sl=2.37/3.03 qerr=0.03 lat=0.000 rleg_err=[0.006, 0.026, -0.009, -0.027, -0.006]
+ 560 B_return   sA=1.00 sB=0.00 y= 21.72 x=-10.21 m=-2.73 roll=-23.53 fn=4.98/2.75 (35.6%) c=4/4 rz=-0.77 soft=0.070 lhr=0.070 rat=0.12 oth=0.0 sl=2.21/2.78 qerr=0.03 lat=0.000 rleg_err=[0.005, 0.025, -0.007, -0.025, -0.0]
+ 566 A_hold2    sA=1.00 sB=0.00 y= 21.77 x=-10.24 m=-2.67 roll=-23.56 fn=5.19/2.42 (31.9%) c=4/3 rz=-0.79 soft=0.070 lhr=0.070 rat=0.12 oth=0.0 sl=2.19/2.74 qerr=0.03 lat=0.000 rleg_err=[0.005, 0.025, -0.008, -0.022, -0.002]
+ 580 A_hold2    sA=1.00 sB=0.00 y= 21.83 x=-10.37 m=-2.60 roll=-23.60 fn=5.37/2.35 (30.5%) c=4/3 rz=-0.77 soft=0.069 lhr=0.069 rat=0.12 oth=0.0 sl=2.16/2.64 qerr=0.02 lat=0.000 rleg_err=[0.004, 0.024, -0.005, -0.018, -0.0]
+ 581 A_return   sA=1.00 sB=0.00 y= 21.85 x=-10.39 m=-2.58 roll=-23.61 fn=5.12/2.57 (33.4%) c=4/4 rz=-0.76 soft=0.069 lhr=0.069 rat=0.12 oth=0.0 sl=2.15/2.63 qerr=0.02 lat=0.000 rleg_err=[0.004, 0.024, -0.005, -0.018, -0.0]
+ 600 A_return   sA=0.98 sB=0.00 y= 21.94 x=-10.50 m=-2.49 roll=-23.66 fn=5.77/1.91 (24.9%) c=4/3 rz=-0.73 soft=0.068 lhr=0.068 rat=0.13 oth=0.0 sl=2.11/2.51 qerr=0.03 lat=0.000 rleg_err=[0.003, 0.03, -0.005, -0.017, -0.001]
+ 620 A_return   sA=0.88 sB=0.00 y= 22.04 x=-10.36 m=-2.40 roll=-23.35 fn=5.74/1.97 (25.5%) c=4/4 rz=-0.69 soft=0.074 lhr=0.074 rat=0.14 oth=0.0 sl=1.84/1.85 qerr=0.07 lat=0.000 rleg_err=[0.002, 0.052, -0.005, -0.019, -0.002]
+ 640 A_return   sA=0.68 sB=0.00 y= 17.14 x= -9.71 m=-7.33 roll=-17.68 fn=5.28/2.41 (31.4%) c=4/3 rz=-0.69 soft=0.172 lhr=0.172 rat=0.12 oth=0.0 sl=1.59/1.32 qerr=0.05 lat=0.000 rleg_err=[0.0, 0.025, -0.003, -0.02, -0.003]
+ 660 A_return   sA=0.44 sB=0.00 y= 10.02 x=-10.51 m=-14.39 roll=-10.60 fn=4.70/2.91 (38.2%) c=4/4 rz=-0.80 soft=0.266 lhr=0.290 rat=0.10 oth=0.0 sl=1.64/1.24 qerr=0.01 lat=0.000 rleg_err=[-0.001, 0.008, 0.002, -0.004, 0.0]
+ 680 A_return   sA=0.21 sB=0.00 y=  3.55 x=-12.01 m=-20.78 roll= -4.36 fn=4.38/3.17 (42.0%) c=4/3 rz=-0.88 soft=0.265 lhr=0.395 rat=0.08 oth=0.0 sl=1.67/1.24 qerr=0.04 lat=0.000 rleg_err=[-0.002, 0.0, -0.009, 0.028, -0.001]
+ 700 A_return   sA=0.06 sB=0.00 y= -0.42 x=-12.06 m=-24.74 roll= -0.34 fn=3.99/3.66 (47.9%) c=4/4 rz=-0.89 soft=0.263 lhr=0.466 rat=0.08 oth=0.0 sl=1.80/1.32 qerr=0.06 lat=0.000 rleg_err=[-0.003, -0.004, -0.01, 0.025, -0.003]
+ 720 A_return   sA=0.00 sB=0.00 y= -1.87 x=-12.10 m=-26.18 roll=  1.12 fn=3.95/3.71 (48.5%) c=4/4 rz=-0.88 soft=0.262 lhr=0.490 rat=0.08 oth=0.0 sl=1.87/1.32 qerr=0.07 lat=0.000 rleg_err=[-0.004, -0.005, -0.011, 0.023, -0.005]
+ 731 center     sA=0.00 sB=0.00 y= -2.05 x=-12.04 m=-26.36 roll=  1.28 fn=4.13/3.43 (45.4%) c=4/4 rz=-0.85 soft=0.262 lhr=0.493 rat=0.06 oth=0.0 sl=1.88/1.32 qerr=0.07 lat=0.000 rleg_err=[-0.004, -0.006, -0.011, 0.022, -0.006]
+ 740 center     sA=0.00 sB=0.00 y= -0.80 x=-11.62 m=-25.14 roll=  0.54 fn=3.23/4.42 (57.8%) c=4/4 rz=-1.08 soft=0.262 lhr=0.483 rat=0.03 oth=0.0 sl=1.76/1.10 qerr=0.01 lat=0.000 rleg_err=[-0.004, -0.004, -0.011, -0.015, -0.002]
+ 760 center     sA=0.00 sB=0.00 y= -0.01 x= -9.67 m=-24.45 roll= -0.11 fn=3.78/3.92 (50.9%) c=3/4 rz=-0.98 soft=0.264 lhr=0.470 rat=0.05 oth=0.0 sl=1.58/1.02 qerr=0.03 lat=0.000 rleg_err=[-0.004, 0.003, -0.006, -0.02, 0.006]
+ 780 center     sA=0.00 sB=0.00 y= -0.02 x= -9.67 m=-24.47 roll= -0.11 fn=3.82/3.93 (50.7%) c=3/4 rz=-0.98 soft=0.264 lhr=0.469 rat=0.06 oth=0.0 sl=1.57/1.02 qerr=0.03 lat=0.000 rleg_err=[-0.003, 0.002, -0.005, -0.02, 0.006]
+HOLD stats: {"n_steps": 75, "com_y_mm": {"mean": 25.67, "min": 25.47, "max": 25.98}, "com_x_mm": {"mean": -6.789, "min": -6.98, "max": -6.56}, "com_margin_left_mm": {"mean": 1.042, "min": 0.852, "max": 1.342}, "right_share_pct": {"mean": 22.874, "min": 20.51, "max": 24.84}, "left_fn": {"mean": 5.907, "min": 5.738, "max": 6.125}, "right_fn": {"mean": 1.752, "min": 1.572, "max": 1.896}, "right_z_mm": {"mean": -0.607, "min": -0.62, "max": -0.54}, "right_cnt_min": 4.0, "left_cnt_min": 4.0, "roll_deg": {"mean": -25.065, "min": -25.17, "max": -24.97}, "pitch_deg": {"mean": 0.901, "min": 0.8, "max": 1.05}, "left_hip_roll_soft": {"mean": 0.048, "min": 0.046, "max": 0.05}, "soft_min": {"mean": 0.048, "min": 0.046, "max": 0.05}, "max_ratio": {"mean": 0.187, "min": 0.177, "max": 0.196}, "max_slip": 7.17}
+RETURN: {"end_com_y_mm": -0.019999999552965164, "end_com_x_mm": -9.670000076293945, "y_residual_mm": -0.00800000037997961, "x_residual_mm": -0.2750000059604645, "end_roll_deg": -0.11, "end_pitch_deg": 0.76, "end_yaw_deg": 0.29, "end_left_fn_n": 3.821, "end_right_fn_n": 3.933, "end_left_cnt": 3.0, "end_right_cnt": 4.0}
+OVERALL: {"n_steps": 780, "max_slip_left_mm": 4.74, "max_slip_right_mm": 8.84, "min_soft_margin_rad": 0.0409, "min_left_hip_roll_soft_margin_rad": 0.0409, "min_physical_margin_rad": 0.0985, "max_torque_ratio": 0.199, "max_other_contact_count": 0.0, "max_self_collision_found": 0.0, "max_tilt_deg": 25.24, "min_left_fn_n": 2.688, "min_right_fn_n": 0.577, "weight_n": 7.6551, "right_contact_absent_steps": 0, "right_hover_steps_z_gt_2mm": 0, "max_right_z_mm": -0.04}
+CHECKS: {"hold_right_load_lt_50pct_bw": true, "hold_left_is_primary_support_gt_50pct": true, "hold_right_foot_in_contact_light": true, "hold_com_margin_mean_ge_1p0mm": true, "hold_com_margin_min_ge_0mm": true, "left_hip_roll_soft_margin_ge_0p03rad": true, "all_joint_soft_margin_ge_0p03rad": true, "all_joint_soft_margin_ge_0p03rad_whole_run": true, "max_torque_ratio_le_0p30": true, "max_slip_le_5mm": false, "no_other_body_ground_contact": true, "no_self_collision_sensor": true, "no_nan_or_nonfinite": true, "max_tilt_le_35deg": true, "no_actuator_saturation_99": true, "min_physical_margin_gt_0": true, "return_center_y_residual_le_2mm": true, "return_center_x_residual_le_2mm": true, "return_center_roll_le_3deg": true, "return_center_pitch_le_3deg": true, "return_center_both_feet_contact": true}
+PASS_LM1A False

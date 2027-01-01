@@ -1,0 +1,161 @@
+{
+  "stage": "Stage 1 Residual PPO (250 iterations, 64 env, seed 2001)",
+  "gate": "Stage 1 authorized training",
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110",
+  "status": "stopped_or_failed",
+  "hard_stop": true,
+  "hard_stop_reasons": [
+    "grad_norm_preclip_hard"
+  ],
+  "completed_iterations": 13,
+  "max_iterations": 250,
+  "ppo_update_calls": 13,
+  "optimizer_step_calls": 260,
+  "expected_optimizer_step_calls_at_max": 5000,
+  "actor_params_changed": true,
+  "critic_params_changed": true,
+  "optimizer_state_changed": true,
+  "actor_state_sha256_initial": "ade87deec8e13ee8c13b4b61c39caef121548916f6d362085f24c6b1de306840",
+  "actor_state_sha256_final": "7ac0ba7a9fed0329c5737024846a3d673c6a87797d3230248ed11249b4c95548",
+  "critic_state_sha256_initial": "0655c91a219ea5428bbb8e93aed7224347b322a81bb18aed63f3c1af2b833e07",
+  "critic_state_sha256_final": "15f0e895e0ac060de4c75fc3d6d54053fb1c192b0b366037a50b1dc058d1bcc6",
+  "optimizer_state_sha256_initial": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_final": "14ce4a23a7379c280e9493571111d145aad0102e3a324b258f846bce324ec1ff",
+  "checkpoints": [
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt",
+      "sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "iter": 0,
+      "tag": "initial_before_update",
+      "ppo_update_calls": 0,
+      "optimizer_step_calls": 0
+    }
+  ],
+  "final_checkpoint": null,
+  "final_checkpoint_sha256": null,
+  "eval_history": [],
+  "review_flags_history": [
+    {
+      "iteration": 1,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 2,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 3,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 4,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 5,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 6,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 7,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 8,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 9,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 10,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 11,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 12,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 13,
+      "hard": [
+        "grad_norm_preclip_hard"
+      ],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    }
+  ],
+  "training_metrics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/training_metrics.csv",
+  "reward_components_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/reward_components.csv",
+  "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv",
+  "normalizer_dims_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/normalizer_dims.csv",
+  "total_time_s": 14.684077978134155,
+  "cpu_process_peak_rss_mb": 8133.84375,
+  "gpu_peak_allocated_mib": 33.8017578125,
+  "gpu_peak_reserved_mib": 60.0,
+  "eval_seeds": [
+    0,
+    1,
+    2
+  ],
+  "training_seed": 2001
+}

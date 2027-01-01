@@ -1,0 +1,238 @@
+{
+  "audit_date": "2026-12-30",
+  "scope": "read-only RL feasibility audit; no PPO/training/new simulation launched; no frozen baseline or threshold modified",
+  "repo": "/home/kelly/WonderDuck_RL/wonderduck_rl",
+  "branch": "golden-rooster-stage1",
+  "commit_at_audit_start": "b4f6816",
+  "runtime_versions": {
+    "python": "3.12.16",
+    "mjlab": "1.3.0",
+    "mujoco_warp": "3.8.1",
+    "mujoco": "3.10.0",
+    "warp_lang": "1.12.0",
+    "rsl_rl_distribution": "rsl-rl-lib",
+    "rsl_rl_version": "5.0.1",
+    "rsl_rl_import_name": "rsl_rl",
+    "torch": "2.9.1",
+    "better_actuator_models_distribution": "better-actuator-models",
+    "better_actuator_models_version": "1.0.1",
+    "bam_import_name": "bam",
+    "bam_source": "pyproject.toml git Rhoban/bam branch mjlab_frictionloss"
+  },
+  "training_entry": {
+    "console_script": "train = mjlab_microduck.train_cli:main",
+    "cli_wrapper": "src/mjlab_microduck/train_cli.py",
+    "underlying_entry": "mjlab.scripts.train.main",
+    "task_entry_points": {
+      "microduck": "mjlab_microduck.tasks",
+      "wonderduck": "mjlab_microduck.wonderduck.tasks"
+    },
+    "runner": "WonderduckOnPolicyRunner (src/mjlab_microduck/wonderduck/runner.py) extending MjlabOnPolicyRunner",
+    "registered_wonderduck_tasks": [
+      "Mjlab-StandUp-Flat-Wonderduck",
+      "Mjlab-Velocity-Flat-Wonderduck",
+      "Mjlab-SitStand-Flat-Wonderduck",
+      "Mjlab-VelStand-Rough-Wonderduck",
+      "Mjlab-GroundPick-Flat-Wonderduck",
+      "Mjlab-BallKick-Left-Flat-Wonderduck",
+      "Mjlab-BallKick-Right-Flat-Wonderduck"
+    ],
+    "auto_env_sizing_16GiB_velocity_formula": 10752,
+    "auto_env_sizing_note": "calibrated for Velocity on 6GiB RTX3060; do not rely on it for stand/BAM contact stack; pin --env.scene.num-envs explicitly."
+  },
+  "audited_tasks": {
+    "Mjlab-StandUp-Flat-Wonderduck": {
+      "config_builder": "src/mjlab_microduck/wonderduck/tasks/wonderduck_standup_env_cfg.py:make_stand_config(play=True)",
+      "also_used_by_classical_controller_via": "learning/labs/stage6_stance_left_feasibility/stance_feasibility.py:build_smoke_cfg",
+      "physics_dt_s": 0.005,
+      "decimation": 4,
+      "control_dt_s": 0.02,
+      "physics_hz": 200,
+      "control_hz": 50,
+      "episode_length_s": 6.0,
+      "nq_nv_nu": [21, 20, 14],
+      "action_dim": 14,
+      "actor_obs_dim": 61,
+      "critic_obs_dim": 74,
+      "actuator": {
+        "class": "FittedBamActuatorCfg",
+        "calibration_path": "src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+        "calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "schema": "m6",
+        "law": "servo_p pure P",
+        "kp_fw": 15.0,
+        "effective_vin_range": [6.5, 8.2],
+        "delay_min_lag_physics_steps": 3,
+        "delay_max_lag_physics_steps": 6,
+        "action_latency_ms": [15.0, 30.0],
+        "delay_update_period": 0,
+        "delay_hold_prob": 0.0,
+        "delay_per_env_phase": true,
+        "soft_joint_pos_limit_factor": 0.9,
+        "kt": 0.37865889463616276,
+        "R": 2.693919963478532,
+        "bam_extra_notes": "runtime printed drop_gain_range=(0.0,0.2), force_limit approx +/-1.15Nm"
+      },
+      "actor_obs_terms": [
+        {"name": "base_ang_vel", "dim": 3, "noise": [-0.03, 0.03], "delay_control_steps": [0, 1], "update_period": 64, "func": "base_ang_vel_imu_misaligned", "params": {"max_angle_deg": 6.0}},
+        {"name": "projected_gravity", "dim": 3, "noise": [-0.01, 0.01], "delay_control_steps": [0, 1], "update_period": 64, "func": "projected_gravity_imu_misaligned", "params": {"max_angle_deg": 6.0}},
+        {"name": "joint_pos", "dim": 14, "noise": [-0.01, 0.01], "delay_control_steps": [0, 0], "func": "joint_pos_rel", "params": {"biased": true}},
+        {"name": "joint_vel", "dim": 14, "noise": [-0.25, 0.25], "delay_control_steps": [1, 1], "func": "joint_vel_rel"},
+        {"name": "actions", "dim": 14, "noise": null, "delay_control_steps": [0, 0], "func": "last_action"},
+        {"name": "command", "dim": 3, "noise": null, "delay_control_steps": [0, 0], "func": "generated_commands", "command": "twist"},
+        {"name": "head_command", "dim": 4, "noise": null, "delay_control_steps": [0, 0], "func": "generated_commands", "command": "head_pose"},
+        {"name": "body_command", "dim": 6, "noise": null, "delay_control_steps": [0, 0], "func": "generated_commands", "command": "body_pose"}
+      ],
+      "critic_obs_dim_breakdown": "base_lin_vel3 + base_ang_vel3 + projected_gravity3 + joint_pos14 + joint_vel14 + actions14 + command3 + foot_air_time2 + foot_contact2 + foot_contact_forces6 + head_command4 + body_command6 = 74",
+      "action": {
+        "term": "joint_pos",
+        "cfg_class": "JointPositionActionCfg",
+        "scale": 1.0,
+        "use_default_offset": true,
+        "offset_semantics": "default_joint_pos = HOME (14 joints)",
+        "mapping": "processed = raw_action*1.0 + offset; applied_target = processed - encoder_bias",
+        "units": "rad relative to HOME absolute target offset",
+        "joint_order": ["left_hip_yaw", "left_hip_roll", "left_hip_pitch", "left_knee", "left_ankle", "neck_pitch", "head_pitch", "head_yaw", "head_roll", "right_hip_yaw", "right_hip_roll", "right_hip_pitch", "right_knee", "right_ankle"],
+        "target_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+      },
+      "dr_events_observed": {
+        "foot_friction_startup_ranges": [0.4, 1.5],
+        "encoder_bias_startup_range": [-0.015, 0.015],
+        "randomize_joint_friction_reset_scale": [0.9, 1.1],
+        "randomize_com_reset_m": [-0.003, 0.003],
+        "randomize_head_com_reset_m": [-0.003, 0.003],
+        "randomize_mass_inertia_startup_alpha": [-0.02564664719377529, 0.024395082084716024],
+        "randomize_armature_reset_scale": [0.9, 1.1],
+        "push_robot_interval": {"x": [-0.3, 0.3], "y": [-0.3, 0.3]},
+        "note": "play/test config still lists events; classical build_smoke_cfg deliberately keeps only startup foot_friction/encoder_bias/expand_bam_friction_fields. RL env must configure DR explicitly."
+      },
+      "official_ppo_agent": {
+        "actor": "MLP (512,256,128), ELU, obs_normalization=True",
+        "critic": "MLP (512,256,128), ELU, obs_normalization=True",
+        "algorithm": "PPO",
+        "learning_rate": 0.001,
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "gamma": 0.99,
+        "lam": 0.95,
+        "entropy_coef": 0.01,
+        "num_steps_per_env": 24,
+        "save_interval": 250,
+        "logger": "tensorboard",
+        "upload_model": false
+      }
+    },
+    "Mjlab-VelStand-Rough-Wonderduck": {
+      "config_builder": "src/mjlab_microduck/wonderduck/tasks/wonderduck_velstand_env_cfg.py:make_velstand_config(play=True)",
+      "physics_dt_s": 0.005,
+      "decimation": 4,
+      "control_dt_s": 0.02,
+      "physics_hz": 200,
+      "control_hz": 50,
+      "episode_length_s": 20.0,
+      "nq_nv_nu": [21, 20, 14],
+      "action_dim": 14,
+      "actor_obs_dim": 61,
+      "critic_obs_dim": 76,
+      "actuator": {
+        "class": "FittedBamActuatorCfg",
+        "calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "kp_fw": 15.0,
+        "effective_vin_range": [6.5, 8.2],
+        "delay_min_lag_physics_steps": 3,
+        "delay_max_lag_physics_steps": 6,
+        "delay_update_period": 0,
+        "delay_hold_prob": 0.0,
+        "delay_per_env_phase": true,
+        "soft_joint_pos_limit_factor": 0.9
+      },
+      "actor_obs_terms": [
+        {"name": "base_ang_vel", "dim": 3, "noise": [-0.06, 0.06], "delay_control_steps": [0, 1]},
+        {"name": "projected_gravity", "dim": 3, "noise": [-0.03, 0.03], "delay_control_steps": [0, 1]},
+        {"name": "joint_pos", "dim": 14, "noise": [-0.01, 0.01], "delay_control_steps": [0, 0], "biased": true},
+        {"name": "joint_vel", "dim": 14, "noise": [-0.25, 0.25], "delay_control_steps": [1, 1]},
+        {"name": "actions", "dim": 14},
+        {"name": "command", "dim": 3},
+        {"name": "head_command", "dim": 4},
+        {"name": "body_command", "dim": 6}
+      ],
+      "critic_obs_dim_breakdown": "61-core + base_lin_vel3 + foot_height2 + foot_air_time2 + foot_contact2 + foot_contact_forces6 = 76",
+      "action": {
+        "term": "joint_pos",
+        "cfg_class": "JointPositionActionCfg",
+        "scale": 1.0,
+        "use_default_offset": true,
+        "joint_order_same_as_standup": true
+      },
+      "official_ppo_agent": {
+        "actor": "MLP (512,256,128), ELU, obs_normalization=True",
+        "critic": "MLP (512,256,128), ELU, obs_normalization=True",
+        "algorithm": "PpoWithExpertBc (rsl_rl PPO + teacher BC extension)",
+        "learning_rate": 0.001,
+        "gamma": 0.99,
+        "lam": 0.95,
+        "num_steps_per_env": 24,
+        "save_interval": 250,
+        "logger": "tensorboard",
+        "upload_model": false
+      }
+    }
+  },
+  "audit_method": {
+    "read_only_config_and_env_instantiation": true,
+    "instantiated_play_configs_num_envs": 1,
+    "device": "cuda:0",
+    "observed_via": "env.observation_manager.group_obs_dim/group_obs_term_dim and env.action_manager.get_term('joint_pos')",
+    "no_training_run": true,
+    "no_ppo_run": true,
+    "no_new_experiment_simulation_run": true
+  },
+  "observed_contradictions_and_notes": [
+    "wonderduck_constants.py _ACTUATORS declares vin_range=(6.4,8.4), but both instantiated official WonderDuck tasks have effective runtime actuator vin_range=(6.5,8.2); current frozen baseline docs use 6.5-8.2. RL env must assert runtime effective values, not comments, and must not modify calibration/config files.",
+    "Official StandUp and VelStand actor noise differ (StandUp ang_vel +/-0.03, gravity +/-0.01; VelStand +/-0.06, +/-0.03); joint_pos +/-0.01 and joint_vel +/-0.25 match.",
+    "Observation delay_min_lag/delay_max_lag are in control-step history units (50Hz; 0-1 lag = 0-20ms, joint_vel 1 lag = 20ms) per mjlab observation_manager docstring; actuator command delay is 3-6 physics steps (200Hz; 15-30ms).",
+    "StandUp/Twist-head-body command ranges are tiny stability-task ranges; residual RL task must define its own phase command block and metadata instead of reusing official semantics.",
+    "Official task entry points are statically registered; independent residual RL should use a standalone lab trainer/env wrapper and must not modify official task registry or frozen baseline files.",
+    "Current frozen adj6 controller is scalar Python single-env code with per-phase anchors/integrator/rate limiter; vectorized batch implementation and zero-residual equivalence are mandatory before PPO."
+  ],
+  "baseline_phase_reference": {
+    "source": "learning/labs/golden_rooster_stage2_lm1b/runs/repro_nominal_seed{0,1,2}/metrics.csv (780 steps each)",
+    "step_ranges": {
+      "init": [1, 25],
+      "A_transfer": [26, 125],
+      "A_hold": [126, 140],
+      "B_transfer": [141, 290],
+      "B_hold": [291, 365],
+      "B_return": [366, 565],
+      "A_hold2": [566, 580],
+      "A_return": [581, 730],
+      "center": [731, 780]
+    },
+    "b_hold_baseline_3seed_stats": {
+      "roll_deg_mean_min_max": [-25.11, -25.30, -24.78],
+      "com_x_mm_mean_min_max": [-6.55, -7.27, -6.07],
+      "com_y_mm_mean_min_max": [26.346, 25.89, 26.664],
+      "com_margin_left_mm_mean_min_max": [1.704, 1.289, 1.972],
+      "soft_min_rad_mean_min_max": [0.037, 0.036, 0.038],
+      "right_load_bw_pct_mean_min_max": [20.163, 16.473, 31.848]
+    },
+    "notes": [
+      "Baseline B_hold torso roll is about -25 deg by design; reward posture references must be phase-specific, not absolute zero roll.",
+      "Baseline init/A phases have negative left-only support margin (COM is centered between both feet); termination/reward must not apply B_hold left-foot margin globally."
+    ]
+  },
+  "feasibility": {
+    "muJoCoWarp_mjlab_BAM_rsl_rl_PPO": "feasible (already used by official WonderDuck tasks)",
+    "independent_rl_task_without_modifying_official_tasks": "feasible via standalone lab trainer/env builder; static task registry not modified",
+    "recommended_architecture": "frozen adj6 residual PPO with 61D deployable actor obs (phase-conditioned command block), 14D normalized residual action scaled 0.01 rad, injected before frozen soft/physical clip and 0.04 rad/step rate limit",
+    "first_rl_pilot_ready_now": false,
+    "blocking_items_before_first_pilot": [
+      "balanced batch frozen adj6 controller adapter with zero-residual 3-seed step-wise equivalence test",
+      "independent residual env/action injection/observation contract/reset-state cleanup",
+      "reward and termination implementation plus unit/gating tests",
+      "standalone PPO trainer and independent evaluator reusing original 21 checks and L-M1b T15/T12/T10 metrics",
+      "64-env 5-20 iteration smoke test, VRAM/throughput measurement, checkpoint/ONNX contract audit",
+      "user approval of pilot configuration"
+    ]
+  }
+}

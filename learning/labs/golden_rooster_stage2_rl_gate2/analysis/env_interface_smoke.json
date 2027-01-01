@@ -1,0 +1,17 @@
+{
+  "gate2_env_interface_smoke": {
+    "pass": true,
+    "checks": {
+      "actor_shape_59": true,
+      "critic_shape_78": true,
+      "actor_finite": true,
+      "critic_finite": true,
+      "phase_init_one_hot": true,
+      "last_residual_initial_zero": true,
+      "last_residual_after_nonzero": true,
+      "three_steps_actions_finite": true,
+      "three_steps_no_safety_or_timeout": true
+    },
+    "note": "Single env, 3 control steps composition smoke only; no PPO, no training, no 64-env smoke."
+  }
+}

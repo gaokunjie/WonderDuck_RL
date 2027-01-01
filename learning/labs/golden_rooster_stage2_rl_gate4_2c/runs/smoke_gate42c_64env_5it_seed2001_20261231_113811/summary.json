@@ -1,0 +1,148 @@
+{
+  "gate": "Gate 4.2C real PPO smoke",
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811",
+  "status": "completed",
+  "hard_stop": false,
+  "hard_stop_reasons": [],
+  "completed_iterations": 5,
+  "max_iterations": 5,
+  "ppo_update_calls": 5,
+  "optimizer_step_calls": 100,
+  "expected_optimizer_step_calls_at_max": 100,
+  "actor_params_changed": true,
+  "critic_params_changed": true,
+  "optimizer_state_changed": true,
+  "actor_state_sha256_initial": "ade87deec8e13ee8c13b4b61c39caef121548916f6d362085f24c6b1de306840",
+  "actor_state_sha256_final": "3952a0eecc8fb06b52f08419e62511452b1cdc7cf0930b7efbeffc3cfbffa4fb",
+  "critic_state_sha256_initial": "0655c91a219ea5428bbb8e93aed7224347b322a81bb18aed63f3c1af2b833e07",
+  "critic_state_sha256_final": "638556d211b19df7f844fe0d4d54f4387e29f8b9e73bc230e690ba4afccf9369",
+  "optimizer_state_sha256_initial": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_final": "872f383cd26c29b7120dc0f08d11b594ea86f081f14e3f6ac8cb81de8270a613",
+  "checkpoints": [
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_0.pt",
+      "sha256": "e8b0901c2b0a4e0c200480101a92ce431dd3fd4b30c362ad94d71143db2c7ae1",
+      "iter": 0,
+      "tag": "initial_before_update",
+      "ppo_update_calls": 0,
+      "optimizer_step_calls": 0
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_1.pt",
+      "sha256": "cc487d32d798c65b2c4f11abe84119f3666518aaebcc78b95ad11b0efa73faa8",
+      "iter": 1,
+      "tag": "iter_1",
+      "ppo_update_calls": 1,
+      "optimizer_step_calls": 20
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_2.pt",
+      "sha256": "93239772130a4a81d46e07e2dc3758c225a9ce5cefb312de3444b7bafbf9a06a",
+      "iter": 2,
+      "tag": "iter_2",
+      "ppo_update_calls": 2,
+      "optimizer_step_calls": 40
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_3.pt",
+      "sha256": "95f8f2dac700e4277b6465ad018a7070a69af80183da15772a97e830bf165a8b",
+      "iter": 3,
+      "tag": "iter_3",
+      "ppo_update_calls": 3,
+      "optimizer_step_calls": 60
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_4.pt",
+      "sha256": "fbf44a2d9238750af566b3424c1142a51d3d0a1548d6fcc5ecebe481011bbe49",
+      "iter": 4,
+      "tag": "iter_4",
+      "ppo_update_calls": 4,
+      "optimizer_step_calls": 80
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+      "sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "iter": 5,
+      "tag": "iter_5",
+      "ppo_update_calls": 5,
+      "optimizer_step_calls": 100
+    }
+  ],
+  "final_checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+  "final_checkpoint_sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+  "review_flags_history": [
+    {
+      "iteration": 1,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 2,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 3,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 4,
+      "hard": [],
+      "review": [
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    },
+    {
+      "iteration": 5,
+      "hard": [],
+      "review": [
+        "grad_norm_preclip_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ]
+    }
+  ],
+  "training_metrics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/training_metrics.csv",
+  "reward_components_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/reward_components.csv",
+  "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/telemetry/metrics_telemetry_iteration.csv",
+  "normalizer_dims_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/telemetry/normalizer_dims.csv",
+  "total_time_s": 5.769861698150635,
+  "cpu_process_peak_rss_mb": 8340.85546875,
+  "gpu_peak_allocated_mib": 33.802734375,
+  "gpu_peak_reserved_mib": 60.0,
+  "eval_seeds": [
+    0,
+    1,
+    2
+  ],
+  "training_seed": 2001,
+  "telemetry_required_fields": [
+    "approx_kl_mean",
+    "approx_kl_max",
+    "actor_grad_norm_preclip",
+    "critic_grad_norm_preclip",
+    "actor_grad_norm_postclip",
+    "critic_grad_norm_postclip",
+    "policy_std_mean",
+    "entropy_mean",
+    "value_loss_mean",
+    "surrogate_loss_mean",
+    "learning_rate",
+    "explained_variance",
+    "actor_obs_normalizer_count",
+    "critic_obs_normalizer_count"
+  ]
+}

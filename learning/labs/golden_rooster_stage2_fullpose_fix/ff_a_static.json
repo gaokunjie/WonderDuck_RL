@@ -1,0 +1,12 @@
+{
+ "left_hip_yaw": 0.0085,
+ "left_hip_roll": -0.1018,
+ "left_hip_pitch": -0.0343,
+ "left_knee": -0.1366,
+ "left_ankle": 0.0082,
+ "right_hip_yaw": -0.0194,
+ "right_hip_roll": 0.0079,
+ "right_hip_pitch": -0.0099,
+ "right_knee": 0.0138,
+ "right_ankle": -0.0257
+}

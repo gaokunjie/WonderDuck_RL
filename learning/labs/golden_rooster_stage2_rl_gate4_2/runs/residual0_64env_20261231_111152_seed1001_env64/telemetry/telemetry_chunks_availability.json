@@ -1,0 +1,37 @@
+[
+  {
+    "iteration": 1,
+    "chunk_steps": 5,
+    "available": [
+      "policy_std_mean/min/max",
+      "entropy_mean",
+      "learning_rate",
+      "normalizer_readonly_snapshot",
+      "termination_reason",
+      "safety_termination_rate"
+    ],
+    "unavailable": {
+      "approx_kl_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_min": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_preclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_postclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_ema": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_rolling20_median": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "surrogate_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "policy_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "explained_variance": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "normalizer_update": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update"
+    },
+    "optimizer_step_calls": 0,
+    "ppo_update_calls": 0,
+    "actor_params_unchanged": true,
+    "critic_params_unchanged": true,
+    "optimizer_state_unchanged": true
+  }
+]

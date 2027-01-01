@@ -1,0 +1,2829 @@
+{
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240",
+  "summary": {
+    "status": "hard_stopped",
+    "stop_category": "diagnostic_abort",
+    "completed_iterations": 1,
+    "max_iterations": 13,
+    "hard_stop": true,
+    "original_hard_stop": false,
+    "diagnostic_abort": true,
+    "hard_stop_reasons": [
+      "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+    ],
+    "ppo_update_calls": 1,
+    "optimizer_step_calls": 20,
+    "total_time_s": 1.274886131286621,
+    "cpu_process_peak_rss_mb": 8301.19140625,
+    "gpu_peak_allocated_mib": 31.412109375,
+    "gpu_peak_reserved_mib": 60.0,
+    "historical_comparison_all_within_tolerance_iter1_12": false
+  },
+  "preflight": {
+    "timestamp": "2026-12-31T12:41:51.699955",
+    "preflight_ok": true,
+    "config_parity": {
+      "allowed_top_level_differences": [
+        "checkpoint_interval",
+        "diagnostic_minibatch_enabled",
+        "diagnostic_rollout_enabled",
+        "eval_interval",
+        "gate",
+        "historical_comparison_guard_tolerance",
+        "max_iterations",
+        "source_stage1_config",
+        "source_stage1_run_dir",
+        "source_stage1_telemetry_csv",
+        "stage"
+      ],
+      "unexpected_differences": {},
+      "e0_matches_stage1_expected_values": true,
+      "stage1_matches_expected_values": true,
+      "e0_config_sha256": "81dfca052b477bd74e1b7c5186455cd9e7b17807298a492c94c5507a17eeb5c4",
+      "stage1_config_sha256": "0c577d40b6263798bcb3b392c5e4c0316d7ecb0cc6d3ebd67cf3ab4cb87db5f2"
+    },
+    "historical_references": {
+      "stage1_model0": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt",
+      "stage1_model0_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "stage1_model0_expected_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+      "stage1_telemetry": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv",
+      "stage1_telemetry_sha256": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+      "stage1_telemetry_expected_sha256": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216"
+    },
+    "frozen_verification": {
+      "frozen_assets_all_ok": true,
+      "manifest_file_entries_checked": 542,
+      "manifests": {
+        "gate1": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl/analysis/gate1_manifest.json",
+          "manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+          "expected_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+          "manifest_matches_expected": true,
+          "files_checked": 12,
+          "files_changed": []
+        },
+        "gate2": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate2/gate2_manifest.json",
+          "manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+          "expected_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+          "manifest_matches_expected": true,
+          "files_checked": 35,
+          "files_changed": []
+        },
+        "gate3": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate3_manifest.json",
+          "manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+          "expected_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+          "manifest_matches_expected": true,
+          "files_checked": 42,
+          "files_changed": []
+        },
+        "gate4": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate4_manifest.json",
+          "manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+          "expected_manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+          "manifest_matches_expected": true,
+          "files_checked": 11,
+          "files_changed": []
+        },
+        "gate41": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/gate41_manifest.json",
+          "manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+          "expected_manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+          "manifest_matches_expected": true,
+          "files_checked": 25,
+          "files_changed": []
+        },
+        "gate42": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/gate42_manifest.json",
+          "manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+          "expected_manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+          "manifest_matches_expected": true,
+          "files_checked": 246,
+          "files_changed": []
+        },
+        "gate42c": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/gate42c_manifest.json",
+          "manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+          "expected_manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+          "manifest_matches_expected": true,
+          "files_checked": 92,
+          "files_changed": []
+        },
+        "stage1": {
+          "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_manifest.json",
+          "manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+          "expected_manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+          "manifest_matches_expected": true,
+          "files_checked": 79,
+          "files_changed": []
+        }
+      },
+      "frozen_baseline": {
+        "controller_robust.py": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/controller_robust.py",
+          "expected": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+          "actual": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+          "ok": true
+        },
+        "target_trimmed_small4_adj6.json": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/target_trimmed_small4_adj6.json",
+          "expected": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+          "actual": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+          "ok": true
+        },
+        "ff_b_trimmed_small4.json": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/ff_b_trimmed_small4.json",
+          "expected": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+          "actual": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+          "ok": true
+        },
+        "wonderduck.json": {
+          "path": "/home/kelly/WonderDuck_RL/wonderduck_rl/src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+          "expected": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+          "actual": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+          "ok": true
+        }
+      },
+      "smoke_artifacts": {
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": {
+          "expected": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+          "actual": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": {
+          "expected": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+          "actual": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/analysis/eval_smoke_model10.json": {
+          "expected": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+          "actual": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt": {
+          "expected": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+          "actual": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt": {
+          "expected": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+          "actual": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+          "ok": true
+        },
+        "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/STOP_REASON.json": {
+          "expected": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+          "actual": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+          "ok": true
+        }
+      },
+      "stage1_1_preserved": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_1/stage1_1_manifest.json",
+        "exists": true,
+        "sha256": "26e22f69179170117b3cf56c8882eacbe53a29b01fd19cd3f1c4d45507d4ad80",
+        "expected_sha256": "26e22f69179170117b3cf56c8882eacbe53a29b01fd19cd3f1c4d45507d4ad80",
+        "ok": true,
+        "files_checked": 17,
+        "files_changed": []
+      },
+      "stage1_historical_run_artifacts": {
+        "summary.json": {
+          "expected": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+          "actual": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+          "ok": true
+        },
+        "STAGE1_TRAINING_METRICS.csv": {
+          "expected": "c04d1afdf0fcc0cefa4279b2a362bc615f62df45e43cf149eaf03d21f425882a",
+          "actual": "c04d1afdf0fcc0cefa4279b2a362bc615f62df45e43cf149eaf03d21f425882a",
+          "ok": true
+        },
+        "STAGE1_REWARD_COMPONENTS.csv": {
+          "expected": "e649cfb8410b9183d633ddf064c8a208798d522ccffdd595e8a34486e632559e",
+          "actual": "e649cfb8410b9183d633ddf064c8a208798d522ccffdd595e8a34486e632559e",
+          "ok": true
+        },
+        "STAGE1_T15_PROGRESS.csv": {
+          "expected": "ceaa294f000a6e62cb674e17525a85c6a924764ea999e22a909fb048a36233c3",
+          "actual": "ceaa294f000a6e62cb674e17525a85c6a924764ea999e22a909fb048a36233c3",
+          "ok": true
+        },
+        "STAGE1_TRAINING_REPORT.md": {
+          "expected": "ff253878f09732a5496b102505a44b3c8438a455779228dee83df22ec34d881c",
+          "actual": "ff253878f09732a5496b102505a44b3c8438a455779228dee83df22ec34d881c",
+          "ok": true
+        },
+        "STAGE1_EVALUATION_REPORT.md": {
+          "expected": "303161adede2d7584094880830b2be10173095a9df56a999555f8d936dc99cfe",
+          "actual": "303161adede2d7584094880830b2be10173095a9df56a999555f8d936dc99cfe",
+          "ok": true
+        },
+        "STAGE1_RISK_REGISTER.md": {
+          "expected": "02d0f9c6c9d87cf14d0a280b91b29644375dfbf62720caf85be05a17ee06b979",
+          "actual": "02d0f9c6c9d87cf14d0a280b91b29644375dfbf62720caf85be05a17ee06b979",
+          "ok": true
+        },
+        "telemetry/metrics_telemetry_iteration.csv": {
+          "expected": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+          "actual": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+          "ok": true
+        },
+        "telemetry/normalizer_dims.csv": {
+          "expected": "c2a2aa594246937f549cba24f4d95b017074693e54995c3de26d9c5913707043",
+          "actual": "c2a2aa594246937f549cba24f4d95b017074693e54995c3de26d9c5913707043",
+          "ok": true
+        },
+        "logs/metrics_step.csv": {
+          "expected": "e2be55ad0ef351cc23b31e5acb70a347179b691ea2a960e644106260c117a954",
+          "actual": "e2be55ad0ef351cc23b31e5acb70a347179b691ea2a960e644106260c117a954",
+          "ok": true
+        }
+      },
+      "original_21_checks_files": {
+        "evaluator.py": {
+          "manifest": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+          "actual": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+          "ok": true
+        },
+        "terminations.py": {
+          "manifest": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+          "actual": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+          "ok": true
+        }
+      },
+      "historical_artifacts_present": {
+        "gate3_smoke_run_dir_exists": true,
+        "gate1_original_seed0_trace_exists": true,
+        "lm1b_repro_seed0_exists": true,
+        "gate42_main_run_exists": true,
+        "gate42c_smoke_run_exists": true,
+        "stage1_run_exists": true,
+        "stage11_dir_exists": true
+      }
+    },
+    "process_scan_matches": [],
+    "note": "Read-only preflight; does not construct env/model or start training."
+  },
+  "evidence_before_after": {
+    "before_sha256": "fb637643e79ea9858edd7b86cf84e0106caabe9f9370bbe218debf1cb28bbcc6",
+    "after_sha256": "545c717d93229f82ec5c632aae26f38f5ceb80b9a2c57c46a6ee332a8bd4b44b",
+    "before_frozen_ok": true,
+    "after_frozen_ok": true,
+    "entries_checked_before": 542,
+    "entries_checked_after": 542,
+    "head_before": "e4e40259331de2623381262ff385626ddfae1520",
+    "head_after": "e4e40259331de2623381262ff385626ddfae1520",
+    "git_status_before": "",
+    "git_status_after": "",
+    "process_scan_after": {
+      "matches": []
+    }
+  },
+  "initial_state_comparison": {
+    "e0_vs_stage1": {
+      "actor_state_equal": true,
+      "critic_state_equal": true,
+      "optimizer_state_equal": true,
+      "probe_obs_actor_equal": true,
+      "probe_obs_critic_equal": true,
+      "probe_actor_output_max_abs_diff": 0.0,
+      "rng_state_equal": true
+    },
+    "gate42c_vs_stage1": {
+      "actor_state_equal": true,
+      "critic_state_equal": true,
+      "optimizer_state_equal": true,
+      "probe_obs_actor_equal": true,
+      "probe_obs_critic_equal": true,
+      "probe_actor_output_max_abs_diff": 0.0,
+      "rng_state_equal": true
+    },
+    "e0_vs_gate42c": {
+      "actor_state_equal": true,
+      "critic_state_equal": true,
+      "optimizer_state_equal": true,
+      "probe_obs_actor_equal": true,
+      "probe_obs_critic_equal": true,
+      "probe_actor_output_max_abs_diff": 0.0,
+      "rng_state_equal": true
+    }
+  },
+  "telemetry_iter1": {
+    "stage1": {
+      "reward_total_mean": -0.029267185367643833,
+      "critic_value_loss": 0.015359807712957262,
+      "value_loss_mean": 0.015359807712957262,
+      "value_loss_last_minibatch": 0.012947877869009972,
+      "approx_kl_mean": 0.020042010570432468,
+      "approx_kl_max": 0.25318118929862976,
+      "actor_grad_norm_preclip": 2.0702651118022537,
+      "critic_grad_norm_preclip": 0.45986541120040364,
+      "actor_grad_norm_preclip_mean": 1.2163089225277468,
+      "critic_grad_norm_preclip_mean": 0.17626742640079565,
+      "policy_std_mean": 0.3007596731185913,
+      "entropy_mean": 3.0363616704940797,
+      "surrogate_loss_mean": -0.03493257399313734,
+      "explained_variance": -0.04334118460724423,
+      "learning_rate": 1e-05,
+      "learning_rate_start": 0.0003,
+      "actor_obs_normalizer_count": 1536.0,
+      "critic_obs_normalizer_count": 1536.0,
+      "reward_load_mean": 0.0,
+      "reward_support_com_mean": 0.0,
+      "reward_angvel_mean": -0.010082281375995686,
+      "reward_slip_mean": -0.0014973480040983607,
+      "reward_residual_smooth_mean": -0.017687556566670537,
+      "b_hold_env_steps_this_iter": 0.0,
+      "collect_time_s": 1.0866084098815918,
+      "update_time_s": 0.11402511596679688,
+      "actor_state_sha256": null,
+      "critic_state_sha256": null,
+      "optimizer_state_sha256": null
+    },
+    "gate42c": {
+      "reward_total_mean": -0.029269462761779625,
+      "critic_value_loss": 0.015467412443831563,
+      "value_loss_mean": 0.015467412443831563,
+      "value_loss_last_minibatch": 0.012922322377562523,
+      "approx_kl_mean": 0.021085484621289653,
+      "approx_kl_max": 0.23655711114406586,
+      "actor_grad_norm_preclip": 1.858427528865875,
+      "critic_grad_norm_preclip": 0.4584147210473583,
+      "actor_grad_norm_preclip_mean": 1.2214892755300388,
+      "critic_grad_norm_preclip_mean": 0.1783537211839603,
+      "policy_std_mean": 0.30093589425086975,
+      "entropy_mean": 3.0422799587249756,
+      "surrogate_loss_mean": -0.03563251136802137,
+      "explained_variance": -0.04057134587634437,
+      "learning_rate": 1e-05,
+      "learning_rate_start": 0.0003,
+      "actor_obs_normalizer_count": 1536.0,
+      "critic_obs_normalizer_count": 1536.0,
+      "reward_load_mean": 0.0,
+      "reward_support_com_mean": 0.0,
+      "reward_angvel_mean": -0.010082282322514402,
+      "reward_slip_mean": -0.0014996702763407181,
+      "reward_residual_smooth_mean": -0.017687510543813307,
+      "b_hold_env_steps_this_iter": null,
+      "collect_time_s": 1.0888440608978271,
+      "update_time_s": 0.10927820205688477,
+      "actor_state_sha256": null,
+      "critic_state_sha256": null,
+      "optimizer_state_sha256": null
+    },
+    "e0": {
+      "reward_total_mean": -0.02926493374009927,
+      "critic_value_loss": 0.015600075479596853,
+      "value_loss_mean": 0.015600075479596853,
+      "value_loss_last_minibatch": 0.013009804300963879,
+      "approx_kl_mean": 0.020348208320046978,
+      "approx_kl_max": 0.2510533928871155,
+      "actor_grad_norm_preclip": 2.0408132825526435,
+      "critic_grad_norm_preclip": 0.45872014624996094,
+      "actor_grad_norm_preclip_mean": 1.2191812617707911,
+      "critic_grad_norm_preclip_mean": 0.18124843393158865,
+      "policy_std_mean": 0.3011648654937744,
+      "entropy_mean": 3.050075900554657,
+      "surrogate_loss_mean": -0.03608534719096497,
+      "explained_variance": -0.03581237060802711,
+      "learning_rate": 1e-05,
+      "learning_rate_start": 0.0003,
+      "actor_obs_normalizer_count": 1536.0,
+      "critic_obs_normalizer_count": 1536.0,
+      "reward_load_mean": 0.0,
+      "reward_support_com_mean": 0.0,
+      "reward_angvel_mean": -0.010082287947132803,
+      "reward_slip_mean": -0.0014950231707189232,
+      "reward_residual_smooth_mean": -0.01768762346667548,
+      "b_hold_env_steps_this_iter": 0.0,
+      "collect_time_s": 1.1020472049713135,
+      "update_time_s": 0.12006330490112305,
+      "actor_state_sha256": null,
+      "critic_state_sha256": null,
+      "optimizer_state_sha256": null
+    }
+  },
+  "telemetry_iter1_compare": {
+    "iteration": 1,
+    "historical_available": true,
+    "historical_reference_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv",
+    "tolerance": 1e-06,
+    "fields_compared_numeric": 393,
+    "fields_compared_string": 13,
+    "max_abs_diff": 0.029451829249610206,
+    "max_abs_diff_field": "actor_grad_norm_preclip",
+    "max_rel_diff": 0.014226114849595827,
+    "max_rel_diff_field": "actor_grad_norm_preclip",
+    "exceeded_fields": [
+      {
+        "field": "actor_grad_norm_postclip_mean",
+        "historical": 0.9904300140041119,
+        "e0": 0.976847489319064,
+        "abs_diff": 0.013582524685047948,
+        "rel_diff": 0.013582524685047948,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_grad_norm_preclip",
+        "historical": 2.0702651118022537,
+        "e0": 2.0408132825526435,
+        "abs_diff": 0.029451829249610206,
+        "rel_diff": 0.014226114849595827,
+        "threshold": 2.071265111802254e-06
+      },
+      {
+        "field": "actor_grad_norm_preclip_mean",
+        "historical": 1.2163089225277468,
+        "e0": 1.2191812617707911,
+        "abs_diff": 0.0028723392430443084,
+        "rel_diff": 0.0023615211479950183,
+        "threshold": 1.2173089225277468e-06
+      },
+      {
+        "field": "actor_loss",
+        "historical": -0.03493257399313734,
+        "e0": -0.03608534719096497,
+        "abs_diff": 0.001152773197827632,
+        "rel_diff": 0.001152773197827632,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__base_ang_vel_x",
+        "historical": 0.005996455438435078,
+        "e0": 0.0059579298831522465,
+        "abs_diff": 3.852555528283119e-05,
+        "rel_diff": 3.852555528283119e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__base_ang_vel_y",
+        "historical": 0.01892109028995037,
+        "e0": 0.01880813203752041,
+        "abs_diff": 0.00011295825242996216,
+        "rel_diff": 0.00011295825242996216,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__base_ang_vel_z",
+        "historical": 0.002408361528068781,
+        "e0": 0.002009984105825424,
+        "abs_diff": 0.0003983774222433567,
+        "rel_diff": 0.0003983774222433567,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_head_pitch",
+        "historical": 0.001967894844710827,
+        "e0": 0.001969253644347191,
+        "abs_diff": 1.3587996363639832e-06,
+        "rel_diff": 1.3587996363639832e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_left_ankle",
+        "historical": -0.013980846852064133,
+        "e0": -0.01395957451313734,
+        "abs_diff": 2.1272338926792145e-05,
+        "rel_diff": 2.1272338926792145e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_left_hip_pitch",
+        "historical": 0.03055153787136078,
+        "e0": 0.030543697997927666,
+        "abs_diff": 7.839873433113098e-06,
+        "rel_diff": 7.839873433113098e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_left_hip_roll",
+        "historical": 0.0031107303220778704,
+        "e0": 0.0031070797704160213,
+        "abs_diff": 3.650551661849022e-06,
+        "rel_diff": 3.650551661849022e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_neck_pitch",
+        "historical": 0.01596309430897236,
+        "e0": 0.015966296195983887,
+        "abs_diff": 3.201887011528015e-06,
+        "rel_diff": 3.201887011528015e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_right_ankle",
+        "historical": 0.012865294702351093,
+        "e0": 0.012859824113547802,
+        "abs_diff": 5.470588803291321e-06,
+        "rel_diff": 5.470588803291321e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_right_hip_pitch",
+        "historical": -0.032205089926719666,
+        "e0": -0.03219597786664963,
+        "abs_diff": 9.112060070037842e-06,
+        "rel_diff": 9.112060070037842e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_pos_rel_right_knee",
+        "historical": -0.020493196323513985,
+        "e0": -0.020473632961511612,
+        "abs_diff": 1.9563362002372742e-05,
+        "rel_diff": 1.9563362002372742e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_head_pitch",
+        "historical": 0.028202446177601814,
+        "e0": 0.028188010677695274,
+        "abs_diff": 1.4435499906539917e-05,
+        "rel_diff": 1.4435499906539917e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_head_yaw",
+        "historical": -3.463728944552713e-06,
+        "e0": -9.883885923045455e-07,
+        "abs_diff": 2.4753403522481676e-06,
+        "rel_diff": 2.4753403522481676e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_left_ankle",
+        "historical": 0.00815840158611536,
+        "e0": 0.00875958800315857,
+        "abs_diff": 0.0006011864170432091,
+        "rel_diff": 0.0006011864170432091,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_left_hip_pitch",
+        "historical": 0.0309451837092638,
+        "e0": 0.03119928389787674,
+        "abs_diff": 0.00025410018861293793,
+        "rel_diff": 0.00025410018861293793,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_left_hip_roll",
+        "historical": 0.004025265574455261,
+        "e0": 0.0040096091106534,
+        "abs_diff": 1.565646380186081e-05,
+        "rel_diff": 1.565646380186081e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_left_knee",
+        "historical": 0.05302305519580841,
+        "e0": 0.053125832229852676,
+        "abs_diff": 0.00010277703404426575,
+        "rel_diff": 0.00010277703404426575,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_neck_pitch",
+        "historical": 0.06711318343877792,
+        "e0": 0.06712427735328674,
+        "abs_diff": 1.109391450881958e-05,
+        "rel_diff": 1.109391450881958e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_right_ankle",
+        "historical": -0.007500730454921722,
+        "e0": -0.007528364658355713,
+        "abs_diff": 2.763420343399048e-05,
+        "rel_diff": 2.763420343399048e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_right_hip_pitch",
+        "historical": -0.03393752500414848,
+        "e0": -0.03388110175728798,
+        "abs_diff": 5.642324686050415e-05,
+        "rel_diff": 5.642324686050415e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_right_hip_roll",
+        "historical": -0.003129608929157257,
+        "e0": -0.0031373898964375257,
+        "abs_diff": 7.780967280268669e-06,
+        "rel_diff": 7.780967280268669e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__joint_vel_right_knee",
+        "historical": -0.053399790078401566,
+        "e0": -0.053506672382354736,
+        "abs_diff": 0.00010688230395317078,
+        "rel_diff": 0.00010688230395317078,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__projected_gravity_x",
+        "historical": 0.003201415529474616,
+        "e0": 0.0031840119045227766,
+        "abs_diff": 1.7403624951839447e-05,
+        "rel_diff": 1.7403624951839447e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_mean__projected_gravity_y",
+        "historical": -0.002183814998716116,
+        "e0": -0.0021715043112635612,
+        "abs_diff": 1.2310687452554703e-05,
+        "rel_diff": 1.2310687452554703e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__base_ang_vel_x",
+        "historical": 0.009603855200111866,
+        "e0": 0.009527868591248989,
+        "abs_diff": 7.598660886287689e-05,
+        "rel_diff": 7.598660886287689e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__base_ang_vel_y",
+        "historical": 0.25831958651542664,
+        "e0": 0.2583315968513489,
+        "abs_diff": 1.2010335922241211e-05,
+        "rel_diff": 1.2010335922241211e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__base_ang_vel_z",
+        "historical": 0.02151564508676529,
+        "e0": 0.021251188591122627,
+        "abs_diff": 0.00026445649564266205,
+        "rel_diff": 0.00026445649564266205,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_left_ankle",
+        "historical": 0.014413662254810333,
+        "e0": 0.014416519552469254,
+        "abs_diff": 2.857297658920288e-06,
+        "rel_diff": 2.857297658920288e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_left_hip_pitch",
+        "historical": 0.015413341112434864,
+        "e0": 0.015431433916091919,
+        "abs_diff": 1.80928036570549e-05,
+        "rel_diff": 1.80928036570549e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_left_hip_roll",
+        "historical": 0.008150184527039528,
+        "e0": 0.008153797127306461,
+        "abs_diff": 3.612600266933441e-06,
+        "rel_diff": 3.612600266933441e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_left_knee",
+        "historical": 0.009034644812345505,
+        "e0": 0.009037738665938377,
+        "abs_diff": 3.0938535928726196e-06,
+        "rel_diff": 3.0938535928726196e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_neck_pitch",
+        "historical": 0.020915191620588303,
+        "e0": 0.02091403864324093,
+        "abs_diff": 1.1529773473739624e-06,
+        "rel_diff": 1.1529773473739624e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_right_ankle",
+        "historical": 0.01436737272888422,
+        "e0": 0.014388062991201878,
+        "abs_diff": 2.069026231765747e-05,
+        "rel_diff": 2.069026231765747e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_right_hip_pitch",
+        "historical": 0.015314093790948391,
+        "e0": 0.015337051823735237,
+        "abs_diff": 2.295803278684616e-05,
+        "rel_diff": 2.295803278684616e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_right_hip_roll",
+        "historical": 0.008743898943066597,
+        "e0": 0.00874239020049572,
+        "abs_diff": 1.5087425708770752e-06,
+        "rel_diff": 1.5087425708770752e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_pos_rel_right_knee",
+        "historical": 0.010378943756222725,
+        "e0": 0.01038077287375927,
+        "abs_diff": 1.8291175365447998e-06,
+        "rel_diff": 1.8291175365447998e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_head_pitch",
+        "historical": 0.3785756826400757,
+        "e0": 0.37858083844184875,
+        "abs_diff": 5.155801773071289e-06,
+        "rel_diff": 5.155801773071289e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_head_yaw",
+        "historical": 0.00012242115917615592,
+        "e0": 0.0001235521922353655,
+        "abs_diff": 1.1310330592095852e-06,
+        "rel_diff": 1.1310330592095852e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_left_ankle",
+        "historical": 0.4132152497768402,
+        "e0": 0.4131888151168823,
+        "abs_diff": 2.6434659957885742e-05,
+        "rel_diff": 2.6434659957885742e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_left_hip_pitch",
+        "historical": 0.5316343307495117,
+        "e0": 0.5315917134284973,
+        "abs_diff": 4.26173210144043e-05,
+        "rel_diff": 4.26173210144043e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_left_hip_yaw",
+        "historical": 0.00013134356413502246,
+        "e0": 0.00013248542381916195,
+        "abs_diff": 1.1418596841394901e-06,
+        "rel_diff": 1.1418596841394901e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_left_knee",
+        "historical": 0.12560313940048218,
+        "e0": 0.12565062940120697,
+        "abs_diff": 4.749000072479248e-05,
+        "rel_diff": 4.749000072479248e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_neck_pitch",
+        "historical": 0.5135641694068909,
+        "e0": 0.5135617852210999,
+        "abs_diff": 2.384185791015625e-06,
+        "rel_diff": 2.384185791015625e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_right_ankle",
+        "historical": 0.4005797207355499,
+        "e0": 0.4004465937614441,
+        "abs_diff": 0.00013312697410583496,
+        "rel_diff": 0.00013312697410583496,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_right_hip_pitch",
+        "historical": 0.529888391494751,
+        "e0": 0.5298976302146912,
+        "abs_diff": 9.238719940185547e-06,
+        "rel_diff": 9.238719940185547e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_right_hip_roll",
+        "historical": 0.007545153610408306,
+        "e0": 0.007531947921961546,
+        "abs_diff": 1.3205688446760178e-05,
+        "rel_diff": 1.3205688446760178e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_right_hip_yaw",
+        "historical": 0.00013270232011564076,
+        "e0": 0.00013131160812918097,
+        "abs_diff": 1.3907119864597917e-06,
+        "rel_diff": 1.3907119864597917e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__joint_vel_right_knee",
+        "historical": 0.12812107801437378,
+        "e0": 0.12810193002223969,
+        "abs_diff": 1.9147992134094238e-05,
+        "rel_diff": 1.9147992134094238e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_left_ankle",
+        "historical": 0.2938733994960785,
+        "e0": 0.29387128353118896,
+        "abs_diff": 2.115964889526367e-06,
+        "rel_diff": 2.115964889526367e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_left_hip_roll",
+        "historical": 0.2925267219543457,
+        "e0": 0.2925284206867218,
+        "abs_diff": 1.6987323760986328e-06,
+        "rel_diff": 1.6987323760986328e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_left_hip_yaw",
+        "historical": 0.3012921214103699,
+        "e0": 0.3012952208518982,
+        "abs_diff": 3.0994415283203125e-06,
+        "rel_diff": 3.0994415283203125e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_neck_pitch",
+        "historical": 0.30200517177581787,
+        "e0": 0.3020039498806,
+        "abs_diff": 1.2218952178955078e-06,
+        "rel_diff": 1.2218952178955078e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_right_ankle",
+        "historical": 0.297606885433197,
+        "e0": 0.29760563373565674,
+        "abs_diff": 1.2516975402832031e-06,
+        "rel_diff": 1.2516975402832031e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_right_hip_yaw",
+        "historical": 0.3081173300743103,
+        "e0": 0.3081214725971222,
+        "abs_diff": 4.1425228118896484e-06,
+        "rel_diff": 4.1425228118896484e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__last_residual_right_knee",
+        "historical": 0.3053750991821289,
+        "e0": 0.30537357926368713,
+        "abs_diff": 1.519918441772461e-06,
+        "rel_diff": 1.519918441772461e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_norm_std__projected_gravity_x",
+        "historical": 0.009734664112329483,
+        "e0": 0.009729389101266861,
+        "abs_diff": 5.27501106262207e-06,
+        "rel_diff": 5.27501106262207e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "actor_obs_normalizer_mean_l2",
+        "historical": 1.420529877092943,
+        "e0": 1.420542800428927,
+        "abs_diff": 1.2923335984016404e-05,
+        "rel_diff": 9.097546058280371e-06,
+        "threshold": 1.4215298770929432e-06
+      },
+      {
+        "field": "actor_obs_normalizer_std_mean",
+        "historical": 0.13072893023490906,
+        "e0": 0.1307215392589569,
+        "abs_diff": 7.3909759521484375e-06,
+        "rel_diff": 7.3909759521484375e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "approx_kl_max",
+        "historical": 0.25318118929862976,
+        "e0": 0.2510533928871155,
+        "abs_diff": 0.0021277964115142822,
+        "rel_diff": 0.0021277964115142822,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "approx_kl_mean",
+        "historical": 0.020042010570432468,
+        "e0": 0.020348208320046978,
+        "abs_diff": 0.00030619774961451046,
+        "rel_diff": 0.00030619774961451046,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_grad_norm_postclip",
+        "historical": 0.45986541120040364,
+        "e0": 0.45872014624996094,
+        "abs_diff": 0.0011452649504427037,
+        "rel_diff": 0.0011452649504427037,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_grad_norm_postclip_mean",
+        "historical": 0.17626742640079565,
+        "e0": 0.18124843393158865,
+        "abs_diff": 0.004981007530793002,
+        "rel_diff": 0.004981007530793002,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_grad_norm_preclip",
+        "historical": 0.45986541120040364,
+        "e0": 0.45872014624996094,
+        "abs_diff": 0.0011452649504427037,
+        "rel_diff": 0.0011452649504427037,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_grad_norm_preclip_mean",
+        "historical": 0.17626742640079565,
+        "e0": 0.18124843393158865,
+        "abs_diff": 0.004981007530793002,
+        "rel_diff": 0.004981007530793002,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__base_ang_vel_x",
+        "historical": 0.005996455438435078,
+        "e0": 0.0059579298831522465,
+        "abs_diff": 3.852555528283119e-05,
+        "rel_diff": 3.852555528283119e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__base_ang_vel_y",
+        "historical": 0.01892109028995037,
+        "e0": 0.01880813203752041,
+        "abs_diff": 0.00011295825242996216,
+        "rel_diff": 0.00011295825242996216,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__base_ang_vel_z",
+        "historical": 0.002408361528068781,
+        "e0": 0.002009984105825424,
+        "abs_diff": 0.0003983774222433567,
+        "rel_diff": 0.0003983774222433567,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__base_lin_vel_x",
+        "historical": 0.0018525307532399893,
+        "e0": 0.0018512243404984474,
+        "abs_diff": 1.3064127415418625e-06,
+        "rel_diff": 1.3064127415418625e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__base_lin_vel_y",
+        "historical": -0.0006806072778999805,
+        "e0": -0.0006784250726923347,
+        "abs_diff": 2.182205207645893e-06,
+        "rel_diff": 2.182205207645893e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__com_rel_home_x",
+        "historical": 0.0006328235031105578,
+        "e0": 0.0006309553282335401,
+        "abs_diff": 1.8681748770177364e-06,
+        "rel_diff": 1.8681748770177364e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__com_rel_home_y",
+        "historical": -0.0003325852449052036,
+        "e0": -0.00033065627212636173,
+        "abs_diff": 1.928972778841853e-06,
+        "rel_diff": 1.928972778841853e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__com_vel_fd_x",
+        "historical": 0.0006310810567811131,
+        "e0": 0.0006192821310833097,
+        "abs_diff": 1.1798925697803497e-05,
+        "rel_diff": 1.1798925697803497e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__com_vel_fd_y",
+        "historical": -0.0008816238259896636,
+        "e0": -0.0008767162798903883,
+        "abs_diff": 4.9075460992753506e-06,
+        "rel_diff": 4.9075460992753506e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__com_vel_fd_z",
+        "historical": -0.004505991004407406,
+        "e0": -0.004504019860178232,
+        "abs_diff": 1.9711442291736603e-06,
+        "rel_diff": 1.9711442291736603e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__foot_contact_count_left",
+        "historical": 3.6725261211395264,
+        "e0": 3.669921875,
+        "abs_diff": 0.002604246139526367,
+        "rel_diff": 0.000709115756736486,
+        "threshold": 3.673526121139526e-06
+      },
+      {
+        "field": "critic_norm_mean__foot_contact_count_right",
+        "historical": 3.7779946327209473,
+        "e0": 3.7897133827209473,
+        "abs_diff": 0.01171875,
+        "rel_diff": 0.0031018440043574244,
+        "threshold": 3.778994632720947e-06
+      },
+      {
+        "field": "critic_norm_mean__foot_normal_force_bw_left",
+        "historical": 0.5040645599365234,
+        "e0": 0.5039258003234863,
+        "abs_diff": 0.00013875961303710938,
+        "rel_diff": 0.00013875961303710938,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__foot_normal_force_bw_right",
+        "historical": 0.5107079744338989,
+        "e0": 0.5108097791671753,
+        "abs_diff": 0.00010180473327636719,
+        "rel_diff": 0.00010180473327636719,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_head_pitch",
+        "historical": 0.001967894844710827,
+        "e0": 0.001969253644347191,
+        "abs_diff": 1.3587996363639832e-06,
+        "rel_diff": 1.3587996363639832e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_left_ankle",
+        "historical": -0.013980846852064133,
+        "e0": -0.01395957451313734,
+        "abs_diff": 2.1272338926792145e-05,
+        "rel_diff": 2.1272338926792145e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_left_hip_pitch",
+        "historical": 0.03055153787136078,
+        "e0": 0.030543697997927666,
+        "abs_diff": 7.839873433113098e-06,
+        "rel_diff": 7.839873433113098e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_left_hip_roll",
+        "historical": 0.0031107303220778704,
+        "e0": 0.0031070797704160213,
+        "abs_diff": 3.650551661849022e-06,
+        "rel_diff": 3.650551661849022e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_neck_pitch",
+        "historical": 0.01596309430897236,
+        "e0": 0.015966296195983887,
+        "abs_diff": 3.201887011528015e-06,
+        "rel_diff": 3.201887011528015e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_right_ankle",
+        "historical": 0.012865294702351093,
+        "e0": 0.012859824113547802,
+        "abs_diff": 5.470588803291321e-06,
+        "rel_diff": 5.470588803291321e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_right_hip_pitch",
+        "historical": -0.032205089926719666,
+        "e0": -0.03219597786664963,
+        "abs_diff": 9.112060070037842e-06,
+        "rel_diff": 9.112060070037842e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_pos_rel_right_knee",
+        "historical": -0.020493196323513985,
+        "e0": -0.020473632961511612,
+        "abs_diff": 1.9563362002372742e-05,
+        "rel_diff": 1.9563362002372742e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_head_pitch",
+        "historical": 0.028202446177601814,
+        "e0": 0.028188010677695274,
+        "abs_diff": 1.4435499906539917e-05,
+        "rel_diff": 1.4435499906539917e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_head_yaw",
+        "historical": -3.463728944552713e-06,
+        "e0": -9.883885923045455e-07,
+        "abs_diff": 2.4753403522481676e-06,
+        "rel_diff": 2.4753403522481676e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_left_ankle",
+        "historical": 0.00815840158611536,
+        "e0": 0.00875958800315857,
+        "abs_diff": 0.0006011864170432091,
+        "rel_diff": 0.0006011864170432091,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_left_hip_pitch",
+        "historical": 0.0309451837092638,
+        "e0": 0.03119928389787674,
+        "abs_diff": 0.00025410018861293793,
+        "rel_diff": 0.00025410018861293793,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_left_hip_roll",
+        "historical": 0.004025265574455261,
+        "e0": 0.0040096091106534,
+        "abs_diff": 1.565646380186081e-05,
+        "rel_diff": 1.565646380186081e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_left_knee",
+        "historical": 0.05302305519580841,
+        "e0": 0.053125832229852676,
+        "abs_diff": 0.00010277703404426575,
+        "rel_diff": 0.00010277703404426575,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_neck_pitch",
+        "historical": 0.06711318343877792,
+        "e0": 0.06712427735328674,
+        "abs_diff": 1.109391450881958e-05,
+        "rel_diff": 1.109391450881958e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_right_ankle",
+        "historical": -0.007500730454921722,
+        "e0": -0.007528364658355713,
+        "abs_diff": 2.763420343399048e-05,
+        "rel_diff": 2.763420343399048e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_right_hip_pitch",
+        "historical": -0.03393752500414848,
+        "e0": -0.03388110175728798,
+        "abs_diff": 5.642324686050415e-05,
+        "rel_diff": 5.642324686050415e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_right_hip_roll",
+        "historical": -0.003129608929157257,
+        "e0": -0.0031373898964375257,
+        "abs_diff": 7.780967280268669e-06,
+        "rel_diff": 7.780967280268669e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__joint_vel_right_knee",
+        "historical": -0.053399790078401566,
+        "e0": -0.053506672382354736,
+        "abs_diff": 0.00010688230395317078,
+        "rel_diff": 0.00010688230395317078,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__projected_gravity_x",
+        "historical": 0.003201415529474616,
+        "e0": 0.0031840119045227766,
+        "abs_diff": 1.7403624951839447e-05,
+        "rel_diff": 1.7403624951839447e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_mean__projected_gravity_y",
+        "historical": -0.002183814998716116,
+        "e0": -0.0021715043112635612,
+        "abs_diff": 1.2310687452554703e-05,
+        "rel_diff": 1.2310687452554703e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__base_ang_vel_x",
+        "historical": 0.009603855200111866,
+        "e0": 0.009527868591248989,
+        "abs_diff": 7.598660886287689e-05,
+        "rel_diff": 7.598660886287689e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__base_ang_vel_y",
+        "historical": 0.25831958651542664,
+        "e0": 0.2583315968513489,
+        "abs_diff": 1.2010335922241211e-05,
+        "rel_diff": 1.2010335922241211e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__base_ang_vel_z",
+        "historical": 0.02151564508676529,
+        "e0": 0.021251188591122627,
+        "abs_diff": 0.00026445649564266205,
+        "rel_diff": 0.00026445649564266205,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__base_lin_vel_y",
+        "historical": 0.0010128552094101906,
+        "e0": 0.0010062764631584287,
+        "abs_diff": 6.578746251761913e-06,
+        "rel_diff": 6.578746251761913e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__com_rel_home_x",
+        "historical": 0.0003903799515683204,
+        "e0": 0.000391773646697402,
+        "abs_diff": 1.3936951290816069e-06,
+        "rel_diff": 1.3936951290816069e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__com_vel_fd_x",
+        "historical": 0.0065400851890444756,
+        "e0": 0.006543815601617098,
+        "abs_diff": 3.730412572622299e-06,
+        "rel_diff": 3.730412572622299e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__com_vel_fd_y",
+        "historical": 0.0012235167669132352,
+        "e0": 0.001216204254887998,
+        "abs_diff": 7.3125120252370834e-06,
+        "rel_diff": 7.3125120252370834e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__foot_contact_count_left",
+        "historical": 0.5317280888557434,
+        "e0": 0.5313421487808228,
+        "abs_diff": 0.0003859400749206543,
+        "rel_diff": 0.0003859400749206543,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__foot_contact_count_right",
+        "historical": 0.44142305850982666,
+        "e0": 0.4338219463825226,
+        "abs_diff": 0.007601112127304077,
+        "rel_diff": 0.007601112127304077,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__foot_normal_force_bw_left",
+        "historical": 0.04465116187930107,
+        "e0": 0.044909484684467316,
+        "abs_diff": 0.0002583228051662445,
+        "rel_diff": 0.0002583228051662445,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__foot_normal_force_bw_right",
+        "historical": 0.03504690155386925,
+        "e0": 0.03530050814151764,
+        "abs_diff": 0.0002536065876483917,
+        "rel_diff": 0.0002536065876483917,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_left_ankle",
+        "historical": 0.014413662254810333,
+        "e0": 0.014416519552469254,
+        "abs_diff": 2.857297658920288e-06,
+        "rel_diff": 2.857297658920288e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_left_hip_pitch",
+        "historical": 0.015413341112434864,
+        "e0": 0.015431433916091919,
+        "abs_diff": 1.80928036570549e-05,
+        "rel_diff": 1.80928036570549e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_left_hip_roll",
+        "historical": 0.008150184527039528,
+        "e0": 0.008153797127306461,
+        "abs_diff": 3.612600266933441e-06,
+        "rel_diff": 3.612600266933441e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_left_knee",
+        "historical": 0.009034644812345505,
+        "e0": 0.009037738665938377,
+        "abs_diff": 3.0938535928726196e-06,
+        "rel_diff": 3.0938535928726196e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_neck_pitch",
+        "historical": 0.020915191620588303,
+        "e0": 0.02091403864324093,
+        "abs_diff": 1.1529773473739624e-06,
+        "rel_diff": 1.1529773473739624e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_right_ankle",
+        "historical": 0.01436737272888422,
+        "e0": 0.014388062991201878,
+        "abs_diff": 2.069026231765747e-05,
+        "rel_diff": 2.069026231765747e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_right_hip_pitch",
+        "historical": 0.015314093790948391,
+        "e0": 0.015337051823735237,
+        "abs_diff": 2.295803278684616e-05,
+        "rel_diff": 2.295803278684616e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_right_hip_roll",
+        "historical": 0.008743898943066597,
+        "e0": 0.00874239020049572,
+        "abs_diff": 1.5087425708770752e-06,
+        "rel_diff": 1.5087425708770752e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_pos_rel_right_knee",
+        "historical": 0.010378943756222725,
+        "e0": 0.01038077287375927,
+        "abs_diff": 1.8291175365447998e-06,
+        "rel_diff": 1.8291175365447998e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_head_pitch",
+        "historical": 0.3785756826400757,
+        "e0": 0.37858083844184875,
+        "abs_diff": 5.155801773071289e-06,
+        "rel_diff": 5.155801773071289e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_head_yaw",
+        "historical": 0.00012242115917615592,
+        "e0": 0.0001235521922353655,
+        "abs_diff": 1.1310330592095852e-06,
+        "rel_diff": 1.1310330592095852e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_left_ankle",
+        "historical": 0.4132152497768402,
+        "e0": 0.4131888151168823,
+        "abs_diff": 2.6434659957885742e-05,
+        "rel_diff": 2.6434659957885742e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_left_hip_pitch",
+        "historical": 0.5316343307495117,
+        "e0": 0.5315917134284973,
+        "abs_diff": 4.26173210144043e-05,
+        "rel_diff": 4.26173210144043e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_left_hip_yaw",
+        "historical": 0.00013134356413502246,
+        "e0": 0.00013248542381916195,
+        "abs_diff": 1.1418596841394901e-06,
+        "rel_diff": 1.1418596841394901e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_left_knee",
+        "historical": 0.12560313940048218,
+        "e0": 0.12565062940120697,
+        "abs_diff": 4.749000072479248e-05,
+        "rel_diff": 4.749000072479248e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_neck_pitch",
+        "historical": 0.5135641694068909,
+        "e0": 0.5135617852210999,
+        "abs_diff": 2.384185791015625e-06,
+        "rel_diff": 2.384185791015625e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_right_ankle",
+        "historical": 0.4005797207355499,
+        "e0": 0.4004465937614441,
+        "abs_diff": 0.00013312697410583496,
+        "rel_diff": 0.00013312697410583496,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_right_hip_pitch",
+        "historical": 0.529888391494751,
+        "e0": 0.5298976302146912,
+        "abs_diff": 9.238719940185547e-06,
+        "rel_diff": 9.238719940185547e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_right_hip_roll",
+        "historical": 0.007545153610408306,
+        "e0": 0.007531947921961546,
+        "abs_diff": 1.3205688446760178e-05,
+        "rel_diff": 1.3205688446760178e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_right_hip_yaw",
+        "historical": 0.00013270232011564076,
+        "e0": 0.00013131160812918097,
+        "abs_diff": 1.3907119864597917e-06,
+        "rel_diff": 1.3907119864597917e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__joint_vel_right_knee",
+        "historical": 0.12812107801437378,
+        "e0": 0.12810193002223969,
+        "abs_diff": 1.9147992134094238e-05,
+        "rel_diff": 1.9147992134094238e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_left_ankle",
+        "historical": 0.2938733994960785,
+        "e0": 0.29387128353118896,
+        "abs_diff": 2.115964889526367e-06,
+        "rel_diff": 2.115964889526367e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_left_hip_roll",
+        "historical": 0.2925267219543457,
+        "e0": 0.2925284206867218,
+        "abs_diff": 1.6987323760986328e-06,
+        "rel_diff": 1.6987323760986328e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_left_hip_yaw",
+        "historical": 0.3012921214103699,
+        "e0": 0.3012952208518982,
+        "abs_diff": 3.0994415283203125e-06,
+        "rel_diff": 3.0994415283203125e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_neck_pitch",
+        "historical": 0.30200517177581787,
+        "e0": 0.3020039498806,
+        "abs_diff": 1.2218952178955078e-06,
+        "rel_diff": 1.2218952178955078e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_right_ankle",
+        "historical": 0.297606885433197,
+        "e0": 0.29760563373565674,
+        "abs_diff": 1.2516975402832031e-06,
+        "rel_diff": 1.2516975402832031e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_right_hip_yaw",
+        "historical": 0.3081173300743103,
+        "e0": 0.3081214725971222,
+        "abs_diff": 4.1425228118896484e-06,
+        "rel_diff": 4.1425228118896484e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__last_residual_right_knee",
+        "historical": 0.3053750991821289,
+        "e0": 0.30537357926368713,
+        "abs_diff": 1.519918441772461e-06,
+        "rel_diff": 1.519918441772461e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_norm_std__projected_gravity_x",
+        "historical": 0.009734664112329483,
+        "e0": 0.009729389101266861,
+        "abs_diff": 5.27501106262207e-06,
+        "rel_diff": 5.27501106262207e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_obs_normalizer_mean_l2",
+        "historical": 5.503993721113434,
+        "e0": 5.510309447127742,
+        "abs_diff": 0.006315726014308076,
+        "rel_diff": 0.0011474805994201665,
+        "threshold": 5.504993721113434e-06
+      },
+      {
+        "field": "critic_obs_normalizer_std_mean",
+        "historical": 0.1129806712269783,
+        "e0": 0.11287912726402283,
+        "abs_diff": 0.00010154396295547485,
+        "rel_diff": 0.00010154396295547485,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "critic_value_loss",
+        "historical": 0.015359807712957262,
+        "e0": 0.015600075479596853,
+        "abs_diff": 0.00024026776663959096,
+        "rel_diff": 0.00024026776663959096,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "entropy_mean",
+        "historical": 3.0363616704940797,
+        "e0": 3.050075900554657,
+        "abs_diff": 0.013714230060577481,
+        "rel_diff": 0.004516665519080238,
+        "threshold": 3.0373616704940794e-06
+      },
+      {
+        "field": "explained_variance",
+        "historical": -0.04334118460724423,
+        "e0": -0.03581237060802711,
+        "abs_diff": 0.007528813999217121,
+        "rel_diff": 0.007528813999217121,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "grad_norm_preclip_max",
+        "historical": 2.0702651118022537,
+        "e0": 2.0408132825526435,
+        "abs_diff": 0.029451829249610206,
+        "rel_diff": 0.014226114849595827,
+        "threshold": 2.071265111802254e-06
+      },
+      {
+        "field": "policy_entropy_mean",
+        "historical": 3.0363616704940797,
+        "e0": 3.050075900554657,
+        "abs_diff": 0.013714230060577481,
+        "rel_diff": 0.004516665519080238,
+        "threshold": 3.0373616704940794e-06
+      },
+      {
+        "field": "policy_loss_mean",
+        "historical": -0.03493257399313734,
+        "e0": -0.03608534719096497,
+        "abs_diff": 0.001152773197827632,
+        "rel_diff": 0.001152773197827632,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "policy_std_max",
+        "historical": 0.30610305070877075,
+        "e0": 0.30692511796951294,
+        "abs_diff": 0.0008220672607421875,
+        "rel_diff": 0.0008220672607421875,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "policy_std_mean",
+        "historical": 0.3007596731185913,
+        "e0": 0.3011648654937744,
+        "abs_diff": 0.00040519237518310547,
+        "rel_diff": 0.00040519237518310547,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "policy_std_min",
+        "historical": 0.2945282459259033,
+        "e0": 0.2938106954097748,
+        "abs_diff": 0.00071755051612854,
+        "rel_diff": 0.00071755051612854,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "reward_slip_mean",
+        "historical": -0.0014973480040983607,
+        "e0": -0.0014950231707189232,
+        "abs_diff": 2.3248333794374538e-06,
+        "rel_diff": 2.3248333794374538e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "reward_total_mean",
+        "historical": -0.029267185367643833,
+        "e0": -0.02926493374009927,
+        "abs_diff": 2.2516275445631784e-06,
+        "rel_diff": 2.2516275445631784e-06,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "surrogate_loss_mean",
+        "historical": -0.03493257399313734,
+        "e0": -0.03608534719096497,
+        "abs_diff": 0.001152773197827632,
+        "rel_diff": 0.001152773197827632,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "value_loss_ema",
+        "historical": 0.015359807712957262,
+        "e0": 0.015600075479596853,
+        "abs_diff": 0.00024026776663959096,
+        "rel_diff": 0.00024026776663959096,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "value_loss_last_minibatch",
+        "historical": 0.012947877869009972,
+        "e0": 0.013009804300963879,
+        "abs_diff": 6.192643195390701e-05,
+        "rel_diff": 6.192643195390701e-05,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "value_loss_mean",
+        "historical": 0.015359807712957262,
+        "e0": 0.015600075479596853,
+        "abs_diff": 0.00024026776663959096,
+        "rel_diff": 0.00024026776663959096,
+        "threshold": 1.001e-06
+      },
+      {
+        "field": "value_loss_rolling20_median",
+        "historical": 0.015359807712957262,
+        "e0": 0.015600075479596853,
+        "abs_diff": 0.00024026776663959096,
+        "rel_diff": 0.00024026776663959096,
+        "threshold": 1.001e-06
+      }
+    ],
+    "mismatched_string_fields": [],
+    "all_within_tolerance": false
+  },
+  "stepwise_baseline_nondeterminism": {
+    "right_load_bw_mean": {
+      "step1_gate42c_minus_stage1": 0.000156402587890625,
+      "step1_e0_minus_stage1": 9.1552734375e-05,
+      "step1_gate42c_minus_e0": 6.4849853515625e-05,
+      "max_abs_gate42c_minus_stage1": 0.4386177062988281,
+      "max_abs_e0_minus_stage1": 0.7518157958984375,
+      "mean_abs_gate42c_minus_stage1": 0.11955658594767253,
+      "mean_abs_e0_minus_stage1": 0.21455621719360352
+    },
+    "reward_total_mean": {
+      "step1_gate42c_minus_stage1": 6.109476089477539e-07,
+      "step1_e0_minus_stage1": -1.6391277313232422e-07,
+      "step1_gate42c_minus_e0": 7.748603820800781e-07,
+      "max_abs_gate42c_minus_stage1": 1.531839370727539e-05,
+      "max_abs_e0_minus_stage1": 2.0660459995269775e-05,
+      "mean_abs_gate42c_minus_stage1": 4.456223299105962e-06,
+      "mean_abs_e0_minus_stage1": 5.487663050492604e-06
+    },
+    "reward_angvel_mean": {
+      "step1_gate42c_minus_stage1": 5.960464477539062e-07,
+      "step1_e0_minus_stage1": -1.7881393432617188e-07,
+      "step1_gate42c_minus_e0": 7.748603820800781e-07,
+      "max_abs_gate42c_minus_stage1": 1.554936170578003e-05,
+      "max_abs_e0_minus_stage1": 2.1260231733322144e-05,
+      "mean_abs_gate42c_minus_stage1": 3.970418409456518e-06,
+      "mean_abs_e0_minus_stage1": 4.033079638550892e-06
+    },
+    "com_margin_mean": {
+      "step1_gate42c_minus_stage1": 0.0,
+      "step1_e0_minus_stage1": 0.0,
+      "step1_gate42c_minus_e0": 0.0,
+      "max_abs_gate42c_minus_stage1": 0.0025997161865234375,
+      "max_abs_e0_minus_stage1": 0.003635406494140625,
+      "mean_abs_gate42c_minus_stage1": 0.0005527337392171224,
+      "mean_abs_e0_minus_stage1": 0.002023776372273763
+    }
+  },
+  "minibatch_iter1": {
+    "row_count": 20,
+    "value_loss_mean": 0.015600075479596853,
+    "value_loss_min": 0.008296097628772259,
+    "value_loss_max": 0.03689368814229965,
+    "critic_pre_clip_grad_norm_max": 0.45872014624996094,
+    "critic_pre_clip_grad_norm_at_max_value_loss": 0.45872014624996094,
+    "actor_pre_clip_grad_norm_max": 2.0408132825526435,
+    "approx_kl_mean": 0.020348208320046978,
+    "approx_kl_max": 0.027811240404844284,
+    "learning_rate_final": 1e-05,
+    "all_minibatches_phase_init_384": true,
+    "all_unavailable_reasons_empty": true
+  },
+  "rollout_iter1": {
+    "num_samples": 1536,
+    "phases": {
+      "init": 1536
+    },
+    "episode_step_min": 1,
+    "episode_step_max": 24,
+    "done_count": 0,
+    "timeout_count": 0,
+    "safety_termination_count": 0,
+    "reward_total_mean": -0.029264934235773882,
+    "value_prediction_mean": 0.04388377800811819,
+    "return_target_mean": -0.14032238372965367,
+    "return_target_std": 0.11626952154760749,
+    "return_target_p95": 0.027989525347948074,
+    "return_target_p99": 0.06955769360065468,
+    "return_target_max": 0.10031206905841827,
+    "advantage_mean": 9.757991392689291e-08,
+    "advantage_std": 0.9996743155111184,
+    "unavailable_fields": {}
+  },
+  "phase_summary_iter1": {
+    "num_samples": 1536,
+    "phases_present": [
+      "init"
+    ],
+    "metrics_requested": [
+      "reward_total",
+      "reward_load",
+      "reward_peak_single",
+      "reward_peak_roll10",
+      "reward_support_com",
+      "reward_posture",
+      "reward_angvel",
+      "reward_soft_margin",
+      "reward_slip",
+      "reward_torque_sat",
+      "reward_residual_smooth",
+      "reward_return",
+      "value_prediction",
+      "return_target",
+      "advantage"
+    ],
+    "metrics_available": [
+      "reward_total",
+      "reward_load",
+      "reward_peak_single",
+      "reward_peak_roll10",
+      "reward_support_com",
+      "reward_posture",
+      "reward_angvel",
+      "reward_soft_margin",
+      "reward_slip",
+      "reward_torque_sat",
+      "reward_residual_smooth",
+      "reward_return",
+      "value_prediction",
+      "return_target",
+      "advantage",
+      "reward_for_gae",
+      "advantage_unnormalized"
+    ],
+    "metrics_unavailable": [],
+    "correlation_caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other.",
+    "source_npz_files": [
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/diagnostics/rollout/rollout_samples_iter0001.npz"
+    ],
+    "note": "E0 run stopped at iteration 1; all 1536 samples are phase=init, episode_step 1-24."
+  },
+  "correlations_iter1": [
+    {
+      "phase": "init",
+      "n_samples": 1536,
+      "n_finite_pairs": 1536,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:zero_variance",
+      "unavailable_reason": "zero_variance",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "A_transfer",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "A_hold",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "B_transfer",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "B_hold",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "B_return",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "A_hold2",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "A_return",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "center",
+      "n_samples": 0,
+      "n_finite_pairs": 0,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:no_samples",
+      "unavailable_reason": "no_samples",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    },
+    {
+      "phase": "ALL",
+      "n_samples": 1536,
+      "n_finite_pairs": 1536,
+      "metric_a": "reward_load",
+      "metric_b": "reward_support_com",
+      "pearson_r": "UNAVAILABLE",
+      "availability": "UNAVAILABLE:zero_variance",
+      "unavailable_reason": "zero_variance",
+      "caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other."
+    }
+  ],
+  "adaptive_lr_history": {
+    "history_count": 20,
+    "learning_rate_final": 1e-05,
+    "optimizer_param_group_lrs": [
+      1e-05
+    ],
+    "first": {
+      "iteration": 1,
+      "update_index": 0,
+      "epoch": 0,
+      "minibatch_index": 0,
+      "kl_mean": 1.7759701222530566e-05,
+      "lr_before": 0.0003,
+      "lr_after": 0.00045,
+      "action": "increase",
+      "bounds_hit": false
+    },
+    "last": {
+      "iteration": 1,
+      "update_index": 19,
+      "epoch": 4,
+      "minibatch_index": 3,
+      "kl_mean": 0.026392534375190735,
+      "lr_before": 1e-05,
+      "lr_after": 1e-05,
+      "action": "unchanged",
+      "bounds_hit": false
+    },
+    "increase_count": 4,
+    "decrease_count": 13,
+    "unchanged_count": 3
+  },
+  "checkpoint_audit": {
+    "timestamp": "2026-12-31T12:45:00.107743",
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240",
+    "checkpoint_count": 3,
+    "checkpoints": [
+      {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+        "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+        "size_bytes": 1678325,
+        "inspect": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+          "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+          "size_bytes": 1678325,
+          "keys": [
+            "actor_state_dict",
+            "critic_state_dict",
+            "optimizer_state_dict",
+            "iter",
+            "tag",
+            "timestamp",
+            "config",
+            "env_metadata",
+            "update_counts",
+            "rng_state",
+            "probe_obs",
+            "probe_actor_output",
+            "checkpoint_format_version",
+            "adaptive_lr_state",
+            "ppo_state",
+            "rollout_state",
+            "hardstop",
+            "hardstop_reasons",
+            "training_iteration",
+            "extra"
+          ],
+          "checkpoint_format_version": "stage1_2_v1",
+          "iter": 0,
+          "tag": "initial_before_update",
+          "timestamp": "2026-12-31T12:42:57.766474",
+          "hardstop": false,
+          "hardstop_reasons": [],
+          "components": {
+            "actor_state_dict": true,
+            "critic_state_dict": true,
+            "optimizer_state_dict": true,
+            "scheduler_or_adaptive_lr": true,
+            "adaptive_lr_state": true,
+            "explicit_learning_rate_field": true,
+            "scheduler_state": false,
+            "observation_normalizer": true,
+            "observation_normalizer_keys_actor": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_keys_critic": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_count_actor": 0,
+            "observation_normalizer_count_critic": 0,
+            "rollout_training_iteration": true,
+            "rng_states": true,
+            "rng_state_keys": [
+              "numpy_random",
+              "python_random",
+              "torch_cpu",
+              "torch_cuda"
+            ],
+            "ppo_state": true,
+            "probe_obs_and_output": true,
+            "rollout_state_saved": false,
+            "rollout_state_metadata": {
+              "saved": false,
+              "status": "UNAVAILABLE",
+              "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+              "storage_step": 0,
+              "num_envs": 64,
+              "num_transitions_per_env": 24,
+              "rollout_tensors_available": false
+            },
+            "update_counts": {
+              "ppo_update_calls": 0,
+              "optimizer_step_calls": 0
+            }
+          },
+          "optimizer": {
+            "param_group_count": 1,
+            "param_group_lrs": [
+              0.0003
+            ],
+            "state_nonempty_param_count": 0,
+            "state_dict_present": true
+          },
+          "config_initial_learning_rate": 0.0003,
+          "optimizer_lr_differs_from_config_initial_lr": false,
+          "adaptive_lr_state_summary": {
+            "learning_rate": 0.0003,
+            "optimizer_param_group_lrs": [
+              0.0003
+            ],
+            "optimizer_param_groups_match_scalar": true,
+            "history_available": true,
+            "update_count_total": 0
+          },
+          "ppo_state_summary": {
+            "class": "DiagnosticTelemetryPPO",
+            "learning_rate": 0.0003,
+            "counters": {
+              "ppo_update_calls": 0,
+              "optimizer_step_calls": 0
+            }
+          },
+          "missing_for_full_resume": [
+            "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+            "exact_environment_physics_state (not saved)"
+          ]
+        },
+        "restore_report": {
+          "format_version": "stage1_2_v1",
+          "checkpoint_iter": 0,
+          "checkpoint_tag": "initial_before_update",
+          "optimizer_steps_during_restore": 0,
+          "ppo_updates_during_restore": 0,
+          "actor_state_exact": true,
+          "critic_state_exact": true,
+          "optimizer_state_exact": true,
+          "normalizer": {
+            "actor": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 0,
+              "keys_equal_set": true
+            },
+            "critic": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 0,
+              "keys_equal_set": true
+            },
+            "all_exact": true
+          },
+          "normalizer_exact": true,
+          "adaptive_lr_state_present": true,
+          "adaptive_lr_state_missing_in_checkpoint": false,
+          "adaptive_lr_restored": true,
+          "adaptive_lr_consistent": true,
+          "adaptive_lr_note": null,
+          "alg_learning_rate": 0.0003,
+          "optimizer_param_group_lrs": [
+            0.0003
+          ],
+          "visited_phases_restored": true,
+          "rng_state_present": true,
+          "rng_restored": true,
+          "rng_state_exact_after_restore": true,
+          "probe_actor_output_max_abs_diff": 8.149072527885437e-10,
+          "probe_actor_output_match": true,
+          "rollout_state_saved": false,
+          "rollout_state": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "unavailable_fields": {
+            "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+            "exact_environment_physics_state": "not_saved"
+          },
+          "restore_ok": true,
+          "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+          "checkpoint_sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+          "optimizer_step_calls_after_load": 0,
+          "ppo_update_calls_after_load": 0,
+          "actor_state_exact_after_load": true,
+          "critic_state_exact_after_load": true,
+          "optimizer_state_exact_after_load": true,
+          "adaptive_lr_state_in_checkpoint": {
+            "learning_rate": 0.0003,
+            "optimizer_param_group_lrs": [
+              0.0003
+            ],
+            "history_available": true,
+            "update_count_total": 0,
+            "last_kl_mean": "UNAVAILABLE",
+            "last_action": "UNAVAILABLE"
+          },
+          "ppo_state_present": true,
+          "hardstop_flag": false,
+          "hardstop_reasons": [],
+          "checkpoint_format_version": "stage1_2_v1"
+        },
+        "restore_error": null
+      },
+      {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+        "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+        "size_bytes": 4911717,
+        "inspect": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+          "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+          "size_bytes": 4911717,
+          "keys": [
+            "actor_state_dict",
+            "critic_state_dict",
+            "optimizer_state_dict",
+            "iter",
+            "tag",
+            "timestamp",
+            "config",
+            "env_metadata",
+            "update_counts",
+            "rng_state",
+            "probe_obs",
+            "probe_actor_output",
+            "checkpoint_format_version",
+            "adaptive_lr_state",
+            "ppo_state",
+            "rollout_state",
+            "hardstop",
+            "hardstop_reasons",
+            "training_iteration",
+            "extra"
+          ],
+          "checkpoint_format_version": "stage1_2_v1",
+          "iter": 1,
+          "tag": "iter_1",
+          "timestamp": "2026-12-31T12:42:59.026267",
+          "hardstop": false,
+          "hardstop_reasons": [],
+          "components": {
+            "actor_state_dict": true,
+            "critic_state_dict": true,
+            "optimizer_state_dict": true,
+            "scheduler_or_adaptive_lr": true,
+            "adaptive_lr_state": true,
+            "explicit_learning_rate_field": true,
+            "scheduler_state": false,
+            "observation_normalizer": true,
+            "observation_normalizer_keys_actor": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_keys_critic": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_count_actor": 1536,
+            "observation_normalizer_count_critic": 1536,
+            "rollout_training_iteration": true,
+            "rng_states": true,
+            "rng_state_keys": [
+              "numpy_random",
+              "python_random",
+              "torch_cpu",
+              "torch_cuda"
+            ],
+            "ppo_state": true,
+            "probe_obs_and_output": true,
+            "rollout_state_saved": false,
+            "rollout_state_metadata": {
+              "saved": false,
+              "status": "UNAVAILABLE",
+              "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+              "storage_step": 0,
+              "num_envs": 64,
+              "num_transitions_per_env": 24,
+              "rollout_tensors_available": false
+            },
+            "update_counts": {
+              "ppo_update_calls": 1,
+              "optimizer_step_calls": 20
+            }
+          },
+          "optimizer": {
+            "param_group_count": 1,
+            "param_group_lrs": [
+              1e-05
+            ],
+            "state_nonempty_param_count": 17,
+            "state_dict_present": true
+          },
+          "config_initial_learning_rate": 0.0003,
+          "optimizer_lr_differs_from_config_initial_lr": true,
+          "adaptive_lr_state_summary": {
+            "learning_rate": 1e-05,
+            "optimizer_param_group_lrs": [
+              1e-05
+            ],
+            "optimizer_param_groups_match_scalar": true,
+            "history_available": true,
+            "update_count_total": 20
+          },
+          "ppo_state_summary": {
+            "class": "DiagnosticTelemetryPPO",
+            "learning_rate": 1e-05,
+            "counters": {
+              "ppo_update_calls": 1,
+              "optimizer_step_calls": 20
+            }
+          },
+          "missing_for_full_resume": [
+            "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+            "exact_environment_physics_state (not saved)"
+          ]
+        },
+        "restore_report": {
+          "format_version": "stage1_2_v1",
+          "checkpoint_iter": 1,
+          "checkpoint_tag": "iter_1",
+          "optimizer_steps_during_restore": 0,
+          "ppo_updates_during_restore": 0,
+          "actor_state_exact": true,
+          "critic_state_exact": true,
+          "optimizer_state_exact": true,
+          "normalizer": {
+            "actor": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 1536,
+              "keys_equal_set": true
+            },
+            "critic": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 1536,
+              "keys_equal_set": true
+            },
+            "all_exact": true
+          },
+          "normalizer_exact": true,
+          "adaptive_lr_state_present": true,
+          "adaptive_lr_state_missing_in_checkpoint": false,
+          "adaptive_lr_restored": true,
+          "adaptive_lr_consistent": true,
+          "adaptive_lr_note": null,
+          "alg_learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "visited_phases_restored": true,
+          "rng_state_present": true,
+          "rng_restored": true,
+          "rng_state_exact_after_restore": true,
+          "probe_actor_output_max_abs_diff": 1.4901161193847656e-08,
+          "probe_actor_output_match": true,
+          "rollout_state_saved": false,
+          "rollout_state": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "unavailable_fields": {
+            "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+            "exact_environment_physics_state": "not_saved"
+          },
+          "restore_ok": true,
+          "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+          "checkpoint_sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+          "optimizer_step_calls_after_load": 20,
+          "ppo_update_calls_after_load": 1,
+          "actor_state_exact_after_load": true,
+          "critic_state_exact_after_load": true,
+          "optimizer_state_exact_after_load": true,
+          "adaptive_lr_state_in_checkpoint": {
+            "learning_rate": 1e-05,
+            "optimizer_param_group_lrs": [
+              1e-05
+            ],
+            "history_available": true,
+            "update_count_total": 20,
+            "last_kl_mean": 0.026392534375190735,
+            "last_action": "unchanged"
+          },
+          "ppo_state_present": true,
+          "hardstop_flag": false,
+          "hardstop_reasons": [],
+          "checkpoint_format_version": "stage1_2_v1"
+        },
+        "restore_error": null
+      },
+      {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+        "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+        "size_bytes": 4913680,
+        "inspect": {
+          "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+          "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+          "size_bytes": 4913680,
+          "keys": [
+            "actor_state_dict",
+            "critic_state_dict",
+            "optimizer_state_dict",
+            "iter",
+            "tag",
+            "timestamp",
+            "config",
+            "env_metadata",
+            "update_counts",
+            "rng_state",
+            "probe_obs",
+            "probe_actor_output",
+            "checkpoint_format_version",
+            "adaptive_lr_state",
+            "ppo_state",
+            "rollout_state",
+            "hardstop",
+            "hardstop_reasons",
+            "training_iteration",
+            "extra"
+          ],
+          "checkpoint_format_version": "stage1_2_v1",
+          "iter": 1,
+          "tag": "hardstop_iter1",
+          "timestamp": "2026-12-31T12:42:59.036716",
+          "hardstop": true,
+          "hardstop_reasons": [
+            "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+          ],
+          "components": {
+            "actor_state_dict": true,
+            "critic_state_dict": true,
+            "optimizer_state_dict": true,
+            "scheduler_or_adaptive_lr": true,
+            "adaptive_lr_state": true,
+            "explicit_learning_rate_field": true,
+            "scheduler_state": false,
+            "observation_normalizer": true,
+            "observation_normalizer_keys_actor": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_keys_critic": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "observation_normalizer_count_actor": 1536,
+            "observation_normalizer_count_critic": 1536,
+            "rollout_training_iteration": true,
+            "rng_states": true,
+            "rng_state_keys": [
+              "numpy_random",
+              "python_random",
+              "torch_cpu",
+              "torch_cuda"
+            ],
+            "ppo_state": true,
+            "probe_obs_and_output": true,
+            "rollout_state_saved": false,
+            "rollout_state_metadata": {
+              "saved": false,
+              "status": "UNAVAILABLE",
+              "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+              "storage_step": 0,
+              "num_envs": 64,
+              "num_transitions_per_env": 24,
+              "rollout_tensors_available": false
+            },
+            "update_counts": {
+              "ppo_update_calls": 1,
+              "optimizer_step_calls": 20
+            }
+          },
+          "optimizer": {
+            "param_group_count": 1,
+            "param_group_lrs": [
+              1e-05
+            ],
+            "state_nonempty_param_count": 17,
+            "state_dict_present": true
+          },
+          "config_initial_learning_rate": 0.0003,
+          "optimizer_lr_differs_from_config_initial_lr": true,
+          "adaptive_lr_state_summary": {
+            "learning_rate": 1e-05,
+            "optimizer_param_group_lrs": [
+              1e-05
+            ],
+            "optimizer_param_groups_match_scalar": true,
+            "history_available": true,
+            "update_count_total": 20
+          },
+          "ppo_state_summary": {
+            "class": "DiagnosticTelemetryPPO",
+            "learning_rate": 1e-05,
+            "counters": {
+              "ppo_update_calls": 1,
+              "optimizer_step_calls": 20
+            }
+          },
+          "missing_for_full_resume": [
+            "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+            "exact_environment_physics_state (not saved)"
+          ]
+        },
+        "restore_report": {
+          "format_version": "stage1_2_v1",
+          "checkpoint_iter": 1,
+          "checkpoint_tag": "hardstop_iter1",
+          "optimizer_steps_during_restore": 0,
+          "ppo_updates_during_restore": 0,
+          "actor_state_exact": true,
+          "critic_state_exact": true,
+          "optimizer_state_exact": true,
+          "normalizer": {
+            "actor": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 1536,
+              "keys_equal_set": true
+            },
+            "critic": {
+              "normalizer_keys_saved": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "normalizer_keys_current": [
+                "obs_normalizer._mean",
+                "obs_normalizer._std",
+                "obs_normalizer._var",
+                "obs_normalizer.count"
+              ],
+              "present": true,
+              "exact": true,
+              "count": 1536,
+              "keys_equal_set": true
+            },
+            "all_exact": true
+          },
+          "normalizer_exact": true,
+          "adaptive_lr_state_present": true,
+          "adaptive_lr_state_missing_in_checkpoint": false,
+          "adaptive_lr_restored": true,
+          "adaptive_lr_consistent": true,
+          "adaptive_lr_note": null,
+          "alg_learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "visited_phases_restored": true,
+          "rng_state_present": true,
+          "rng_restored": true,
+          "rng_state_exact_after_restore": true,
+          "probe_actor_output_max_abs_diff": 1.4901161193847656e-08,
+          "probe_actor_output_match": true,
+          "rollout_state_saved": false,
+          "rollout_state": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "unavailable_fields": {
+            "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+            "exact_environment_physics_state": "not_saved"
+          },
+          "restore_ok": true,
+          "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+          "checkpoint_sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+          "optimizer_step_calls_after_load": 20,
+          "ppo_update_calls_after_load": 1,
+          "actor_state_exact_after_load": true,
+          "critic_state_exact_after_load": true,
+          "optimizer_state_exact_after_load": true,
+          "adaptive_lr_state_in_checkpoint": {
+            "learning_rate": 1e-05,
+            "optimizer_param_group_lrs": [
+              1e-05
+            ],
+            "history_available": true,
+            "update_count_total": 20,
+            "last_kl_mean": 0.026392534375190735,
+            "last_action": "unchanged"
+          },
+          "ppo_state_present": true,
+          "hardstop_flag": true,
+          "hardstop_reasons": [
+            "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+          ],
+          "checkpoint_format_version": "stage1_2_v1"
+        },
+        "restore_error": null
+      }
+    ],
+    "same_state_pair_comparison": {
+      "model_1_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+      "model_1_sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+      "hardstop_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+      "hardstop_sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+      "same_file_bytes": false,
+      "actor_state_equal": true,
+      "critic_state_equal": true,
+      "optimizer_state_equal": true,
+      "adaptive_lr_state_equal": true,
+      "adaptive_lr_history_len_a": 20,
+      "adaptive_lr_history_len_b": 20,
+      "rng_state_dict_equal": true,
+      "probe_obs_equal": true,
+      "probe_actor_output_max_abs_diff": 0.0,
+      "tags": {
+        "model_1": "iter_1",
+        "hardstop": "hardstop_iter1"
+      },
+      "hardstop_flags": {
+        "model_1": false,
+        "hardstop": true
+      },
+      "hardstop_reasons": {
+        "model_1": [],
+        "hardstop": [
+          "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+        ]
+      }
+    },
+    "optimizer_steps_during_restore": 0,
+    "ppo_updates_during_restore": 0,
+    "simulation_executed": false,
+    "training_executed": false
+  },
+  "timing_resources": {
+    "iteration_timing": [
+      {
+        "iteration": "1",
+        "total_iter_s": "1.274832010269165",
+        "rollout_s": "1.1016132831573486",
+        "compute_returns_s": "0.0016193389892578125",
+        "diag_finalize_s": "0.00015616416931152344",
+        "ppo_update_s": "0.12006330490112305",
+        "diag_export_s": "0.002501249313354492",
+        "telemetry_s": "0.02233266830444336",
+        "checkpoint_s": "0.010132551193237305",
+        "hardstop_save_s": "0.009708166122436523",
+        "rss_mb_end": "8300.31640625",
+        "rss_hwm_mb_end": "8300.31640625",
+        "gpu_allocated_mib_end": "25.5009765625",
+        "gpu_reserved_mib_end": "60.0",
+        "gpu_max_allocated_mib_end": "31.412109375",
+        "gpu_max_reserved_mib_end": "60.0",
+        "collect_time_s_stage1_compatible": "1.1020472049713135",
+        "update_time_s_stage1_compatible": "0.12006330490112305"
+      }
+    ],
+    "stage_resources": [
+      {
+        "iteration": "1",
+        "stage": "iter_start",
+        "wall_time_s": "1.1920928955078125e-06",
+        "delta_from_previous_s": "1.1920928955078125e-06",
+        "rss_mb": "8154.171875",
+        "rss_hwm_mb": "8187.62109375",
+        "gpu_allocated_mib": "12.45654296875",
+        "gpu_reserved_mib": "28.0",
+        "gpu_max_allocated_mib": "17.04638671875",
+        "gpu_max_reserved_mib": "28.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "rollout_done",
+        "wall_time_s": "1.1020495891571045",
+        "delta_from_previous_s": "1.102048397064209",
+        "rss_mb": "8201.80859375",
+        "rss_hwm_mb": "8201.80859375",
+        "gpu_allocated_mib": "12.75927734375",
+        "gpu_reserved_mib": "30.0",
+        "gpu_max_allocated_mib": "21.0771484375",
+        "gpu_max_reserved_mib": "30.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "compute_returns_done",
+        "wall_time_s": "1.1040444374084473",
+        "delta_from_previous_s": "0.0019948482513427734",
+        "rss_mb": "8201.828125",
+        "rss_hwm_mb": "8201.828125",
+        "gpu_allocated_mib": "12.75927734375",
+        "gpu_reserved_mib": "30.0",
+        "gpu_max_allocated_mib": "21.0771484375",
+        "gpu_max_reserved_mib": "30.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "diag_finalize_done",
+        "wall_time_s": "1.1045336723327637",
+        "delta_from_previous_s": "0.0004892349243164062",
+        "rss_mb": "8201.859375",
+        "rss_hwm_mb": "8201.859375",
+        "gpu_allocated_mib": "12.75927734375",
+        "gpu_reserved_mib": "30.0",
+        "gpu_max_allocated_mib": "21.0771484375",
+        "gpu_max_reserved_mib": "30.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "ppo_update_done",
+        "wall_time_s": "1.2249407768249512",
+        "delta_from_previous_s": "0.1204071044921875",
+        "rss_mb": "8297.85546875",
+        "rss_hwm_mb": "8297.85546875",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "diag_export_done",
+        "wall_time_s": "1.2278201580047607",
+        "delta_from_previous_s": "0.0028793811798095703",
+        "rss_mb": "8298.29296875",
+        "rss_hwm_mb": "8298.29296875",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "telemetry_done",
+        "wall_time_s": "1.2504727840423584",
+        "delta_from_previous_s": "0.022652626037597656",
+        "rss_mb": "8298.9453125",
+        "rss_hwm_mb": "8298.9453125",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "iteration_checkpoint_done",
+        "wall_time_s": "1.263479232788086",
+        "delta_from_previous_s": "0.013006448745727539",
+        "rss_mb": "8300.2578125",
+        "rss_hwm_mb": "8300.2578125",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "hardstop_checkpoint_done",
+        "wall_time_s": "1.2735681533813477",
+        "delta_from_previous_s": "0.010088920593261719",
+        "rss_mb": "8300.31640625",
+        "rss_hwm_mb": "8300.31640625",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      },
+      {
+        "iteration": "1",
+        "stage": "iter_end",
+        "wall_time_s": "1.273960828781128",
+        "delta_from_previous_s": "0.00039267539978027344",
+        "rss_mb": "8300.31640625",
+        "rss_hwm_mb": "8300.31640625",
+        "gpu_allocated_mib": "25.5009765625",
+        "gpu_reserved_mib": "60.0",
+        "gpu_max_allocated_mib": "31.412109375",
+        "gpu_max_reserved_mib": "60.0"
+      }
+    ]
+  },
+  "charts": [
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/analysis/charts/fig1_stepwise_deviation_vs_stage1.png",
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/analysis/charts/fig2_telemetry_iter1_deviation.png",
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/analysis/charts/fig3_iter1_minibatch_metrics.png",
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/analysis/charts/fig4_iter1_sample_distributions.png",
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/analysis/charts/fig5_iter1_reward_components.png"
+  ]
+}

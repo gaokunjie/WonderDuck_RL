@@ -1,0 +1,26 @@
+=== stage1_1 ===
+..........                                                               [100%]
+10 passed in 10.86s
+rc=0
+=== gate4_1 ===
+.................................                                        [100%]
+=============================== warnings summary ===============================
+learning/labs/golden_rooster_stage2_rl_gate4_1/tests/test_reward_v1.py::test_single_step_peak_values_phase_and_direction
+  /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/tests/test_reward_v1.py:170: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+    out = R.single_step_peak_penalty_v1(rfn_for(0.0, 1).expand(len(vals)) * 0 + torch.tensor(vals) * W / 100.0, pvec("B_hold", len(vals)))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+33 passed, 1 warning in 1.52s
+rc=0
+=== gate4_2 ===
+............................                                             [100%]
+28 passed in 12.75s
+rc=0
+=== gate4_2c ===
+.......                                                                  [100%]
+7 passed in 1.02s
+rc=0
+=== stage1 ===
+......                                                                   [100%]
+6 passed in 1.05s
+rc=0

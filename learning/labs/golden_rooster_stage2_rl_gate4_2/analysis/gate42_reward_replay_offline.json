@@ -1,0 +1,2375 @@
+{
+  "gate": "Gate 4.2 offline reward replay through integrated pipeline inputs",
+  "date": "2026-12-31",
+  "no_simulation_or_training": true,
+  "weight_n_replay": 7.6551,
+  "weight_n_env_measured": 7.6551354,
+  "weight_n_note": "Replay uses Gate4.1 offline weight 7.6551 for exact comparison; ResidualVectorEnvV42 logs measured sum(body_mass)*9.81=7.6551354 (relative diff 4.6e-5% in load pct; units are N).",
+  "component_keys": [
+    "load",
+    "peak_single",
+    "peak_roll10",
+    "support_com",
+    "posture",
+    "angvel",
+    "soft_margin",
+    "slip",
+    "torque_sat",
+    "residual_smooth",
+    "return",
+    "total"
+  ],
+  "datasets": {
+    "baseline_adj6": {
+      "per_seed": [
+        {
+          "seed": 0,
+          "new": {
+            "load": {
+              "all_mean": 0.17606860399246216,
+              "all_sum": 137.33351135253906,
+              "b_hold_mean": 1.831113338470459
+            },
+            "peak_single": {
+              "all_mean": -0.1920403093099594,
+              "all_sum": -149.79144287109375,
+              "b_hold_mean": -0.5492245554924011
+            },
+            "peak_roll10": {
+              "all_mean": -0.2261650264263153,
+              "all_sum": -176.40872192382812,
+              "b_hold_mean": -2.352116584777832
+            },
+            "support_com": {
+              "all_mean": 0.22083288431167603,
+              "all_sum": 172.24964904785156,
+              "b_hold_mean": 2.2966620922088623
+            },
+            "posture": {
+              "all_mean": -0.03521757572889328,
+              "all_sum": -27.469709396362305,
+              "b_hold_mean": -0.001460711588151753
+            },
+            "angvel": {
+              "all_mean": -0.0035378271713852882,
+              "all_sum": -2.759505271911621,
+              "b_hold_mean": -1.070755115506472e-05
+            },
+            "soft_margin": {
+              "all_mean": -0.017013058066368103,
+              "all_sum": -13.270185470581055,
+              "b_hold_mean": -0.05397258698940277
+            },
+            "slip": {
+              "all_mean": -0.05415154621005058,
+              "all_sum": -42.23820495605469,
+              "b_hold_mean": -0.1751757562160492
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.1600998342037201,
+              "all_sum": 124.87786865234375,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": 0.0288759283721447,
+              "all_sum": 22.523223876953125,
+              "b_hold_mean": 0.9958145022392273
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.011129576712846756,
+              "soft_margin": 0.0,
+              "slip": -0.001423112116754055,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.012552687898278236
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.19682997465133667,
+              "angvel": -0.011945310980081558,
+              "soft_margin": -0.0009888315107673407,
+              "slip": -0.0022870281245559454,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.212051123380661
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.00019729886844288558,
+              "angvel": -4.83207477373071e-05,
+              "soft_margin": -0.01195784192532301,
+              "slip": -0.0009681599913164973,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.013171621598303318
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.09552733600139618,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.03175768628716469,
+              "angvel": -0.00154425750952214,
+              "soft_margin": -0.029436593875288963,
+              "slip": -0.027103351429104805,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.18536920845508575
+            },
+            "B_hold": {
+              "load": 1.831113338470459,
+              "peak_single": -0.5492245554924011,
+              "peak_roll10": -2.352116584777832,
+              "support_com": 2.2966620922088623,
+              "posture": -0.001460711588151753,
+              "angvel": -1.070755115506472e-05,
+              "soft_margin": -0.05397258698940277,
+              "slip": -0.1751757562160492,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": 0.9958145022392273
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.47135260701179504,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.014549773186445236,
+              "angvel": -0.0007250925991684198,
+              "soft_margin": -0.021662168204784393,
+              "slip": -0.11633672565221786,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.6246263384819031
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -3.9644470234634355e-05,
+              "angvel": -2.3731234250590205e-05,
+              "soft_margin": -0.0025732482317835093,
+              "slip": -0.0076726945117115974,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.010309319011867046
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.006051586475223303,
+              "soft_margin": -0.0010497936746105552,
+              "slip": -0.008073447272181511,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.195596843957901,
+              "total": 0.18042200803756714
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -9.119026799453422e-06,
+              "soft_margin": 0.0,
+              "slip": -0.0032452959567308426,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.9107667207717896,
+              "total": 1.9075123071670532
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 9.51687494366027e-08,
+          "gate41_offline_new_diffs": {
+            "load.all": 8.252950822740246e-09,
+            "load.b_hold": 5.7220459037665705e-08,
+            "peak_single.all": 1.651479369924047e-08,
+            "peak_single.b_hold": 4.606554249164674e-09,
+            "peak_roll10.all": 2.2924863368745108e-08,
+            "peak_roll10.b_hold": 7.152557390810443e-08,
+            "support_com.all": 2.750983607580082e-09,
+            "support_com.b_hold": 6.675720198856538e-08,
+            "posture.all": 2.4757611932768597e-10,
+            "posture.b_hold": 4.9670537214524524e-11,
+            "angvel.all": 2.3030895723516465e-10,
+            "angvel.b_hold": 9.057051407414165e-14,
+            "soft_margin.all": 1.7318644782160497e-10,
+            "soft_margin.b_hold": 2.980232241545089e-10,
+            "slip.all": 6.553585590873823e-10,
+            "slip.b_hold": 1.9073486318132993e-08,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 2.9132263268394354e-10,
+            "return.b_hold": 0.0,
+            "total.all": 6.540750080441526e-09,
+            "total.b_hold": 9.51687494366027e-08
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.5830713326063676,
+                "min": -2.0,
+                "max": 3.4123618602752686,
+                "sum": 454.7956394329667
+              },
+              "peak_single": {
+                "mean": -0.1920403258247531,
+                "min": -6.735372543334961,
+                "max": -0.0,
+                "sum": -149.79145414330742
+              },
+              "peak_roll10": {
+                "mean": -0.12137539745905461,
+                "min": -2.538330554962158,
+                "max": 0.0,
+                "sum": -94.67281001806259
+              },
+              "support_com": {
+                "mean": 2.0285251947549674,
+                "min": 2.0,
+                "max": 2.341402530670166,
+                "sum": 1582.2496519088745
+              },
+              "posture": {
+                "mean": -0.17551847022623407,
+                "min": -1.7262279987335205,
+                "max": -0.0,
+                "sum": -136.90440677646257
+              },
+              "angvel": {
+                "mean": -0.0035378274016942455,
+                "min": -0.17796003818511963,
+                "max": -2.241567109706466e-08,
+                "sum": -2.7595053733215114
+              },
+              "soft_margin": {
+                "mean": -0.01701305823955455,
+                "min": -0.055368226021528244,
+                "max": -0.0,
+                "sum": -13.27018542685255
+              },
+              "slip": {
+                "mean": -0.11527267000100647,
+                "min": -0.41516122221946716,
+                "max": -0.0026112000923603773,
+                "sum": -89.91268260078505
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.16009983449504273,
+                "min": 0.0,
+                "max": 6.778875827789307,
+                "sum": 124.87787090613332
+              },
+              "total": {
+                "mean": 2.1469386079038184,
+                "min": -6.815099716186523,
+                "max": 8.770115852355957,
+                "sum": 1674.6121141649783
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 1.8648907102147738,
+                "min": -1.547631025314331,
+                "max": 3.4123618602752686,
+                "sum": 139.86680326610804
+              },
+              "peak_single": {
+                "mean": -0.5492245508858469,
+                "min": -4.725473880767822,
+                "max": -0.0,
+                "sum": -41.19184131643851
+              },
+              "peak_roll10": {
+                "mean": -1.2623041335741678,
+                "min": -2.538330554962158,
+                "max": 0.0,
+                "sum": -94.67281001806259
+              },
+              "support_com": {
+                "mean": 2.2966620254516603,
+                "min": 2.2024428844451904,
+                "max": 2.341402530670166,
+                "sum": 172.2496519088745
+              },
+              "posture": {
+                "mean": -0.0014607115384812157,
+                "min": -0.0024581479374319315,
+                "max": -0.000827101175673306,
+                "sum": -0.10955336538609117
+              },
+              "angvel": {
+                "mean": -1.0707551245635235e-05,
+                "min": -7.114224717952311e-05,
+                "max": -8.126150419229816e-08,
+                "sum": -0.0008030663434226426
+              },
+              "soft_margin": {
+                "mean": -0.053972587287425995,
+                "min": -0.054547738283872604,
+                "max": -0.05376299470663071,
+                "sum": -4.04794404655695
+              },
+              "slip": {
+                "mean": -0.37361302932103474,
+                "min": -0.3916531801223755,
+                "max": -0.33578723669052124,
+                "sum": -28.020977199077606
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 1.9209670154253642,
+                "min": -6.574800491333008,
+                "max": 5.033379554748535,
+                "sum": 144.0725261569023
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        },
+        {
+          "seed": 1,
+          "new": {
+            "load": {
+              "all_mean": 0.22176040709018707,
+              "all_sum": 172.97311401367188,
+              "b_hold_mean": 2.3063080310821533
+            },
+            "peak_single": {
+              "all_mean": -0.16132335364818573,
+              "all_sum": -125.83221435546875,
+              "b_hold_mean": -0.11168722808361053
+            },
+            "peak_roll10": {
+              "all_mean": -0.13128913938999176,
+              "all_sum": -102.40553283691406,
+              "b_hold_mean": -1.365407109260559
+            },
+            "support_com": {
+              "all_mean": 0.22172904014587402,
+              "all_sum": 172.9486541748047,
+              "b_hold_mean": 2.3059818744659424
+            },
+            "posture": {
+              "all_mean": -0.034409139305353165,
+              "all_sum": -26.839128494262695,
+              "b_hold_mean": -0.006073245778679848
+            },
+            "angvel": {
+              "all_mean": -0.0031211944296956062,
+              "all_sum": -2.4345316886901855,
+              "b_hold_mean": -8.86967154656304e-06
+            },
+            "soft_margin": {
+              "all_mean": -0.013392004184424877,
+              "all_sum": -10.44576358795166,
+              "b_hold_mean": -0.044963378459215164
+            },
+            "slip": {
+              "all_mean": -0.12555445730686188,
+              "all_sum": -97.9324722290039,
+              "b_hold_mean": -0.4011828899383545
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.16098971664905548,
+              "all_sum": 125.57198333740234,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": 0.13538984954357147,
+              "all_sum": 105.60408782958984,
+              "b_hold_mean": 2.6829674243927
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.0032844434026628733,
+              "soft_margin": 0.0,
+              "slip": -0.0016099601052701473,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.004894403275102377
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.1899758130311966,
+              "angvel": -0.011537679471075535,
+              "soft_margin": -0.000605891749728471,
+              "slip": -0.0019679120741784573,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.2040873020887375
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.0008190879016183317,
+              "angvel": -1.3880500773666427e-05,
+              "soft_margin": -0.007252390030771494,
+              "slip": -0.0006319200620055199,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.008717278018593788
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.12637099623680115,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.03182890638709068,
+              "angvel": -0.0015347461448982358,
+              "soft_margin": -0.021861817687749863,
+              "slip": -0.036207687109708786,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.2178041636943817
+            },
+            "B_hold": {
+              "load": 2.3063080310821533,
+              "peak_single": -0.11168722808361053,
+              "peak_roll10": -1.365407109260559,
+              "support_com": 2.3059818744659424,
+              "posture": -0.006073245778679848,
+              "angvel": -8.86967154656304e-06,
+              "soft_margin": -0.044963378459215164,
+              "slip": -0.4011828899383545,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": 2.6829674243927
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.49250006675720215,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.012987811118364334,
+              "angvel": -0.0006964211934246123,
+              "soft_margin": -0.017789136618375778,
+              "slip": -0.30316799879074097,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.827141523361206
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.00012465642066672444,
+              "angvel": -3.1980649509932846e-05,
+              "soft_margin": -0.0007280549616552889,
+              "slip": -0.011174747720360756,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.012059438042342663
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.005514482967555523,
+              "soft_margin": -0.00037409632932394743,
+              "slip": -0.007594760973006487,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.19205433130264282,
+              "total": 0.17857100069522858
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -1.2619848348549567e-05,
+              "soft_margin": 0.0,
+              "slip": -0.004512880463153124,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.9352766275405884,
+              "total": 1.9307512044906616
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 2.1934509275567393e-07,
+          "gate41_offline_new_diffs": {
+            "load.all": 1.3067172122127602e-08,
+            "load.b_hold": 6.675720198856538e-08,
+            "peak_single.all": 1.773992702736038e-09,
+            "peak_single.b_hold": 6.829698889765368e-10,
+            "peak_roll10.all": 8.252950822740246e-09,
+            "peak_roll10.b_hold": 2.6226043781107933e-08,
+            "support_com.all": 7.335956286880219e-09,
+            "support_com.b_hold": 2.1934509275567393e-07,
+            "posture.all": 1.9677780724314253e-09,
+            "posture.b_hold": 4.035731124285569e-11,
+            "angvel.all": 7.383873460581336e-12,
+            "angvel.b_hold": 3.703348730650126e-13,
+            "soft_margin.all": 5.225610031495131e-10,
+            "soft_margin.b_hold": 1.688798267895919e-09,
+            "slip.all": 6.213891678985561e-09,
+            "slip.b_hold": 2.3643175750542866e-08,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 2.2553193479435407e-09,
+            "return.b_hold": 0.0,
+            "total.all": 1.699932350440747e-08,
+            "total.b_hold": 2.582867919542764e-08
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.6219761810623683,
+                "min": -1.9447288513183594,
+                "max": 2.6407418251037598,
+                "sum": 485.14142122864723
+              },
+              "peak_single": {
+                "mean": -0.16132335187419303,
+                "min": -5.593605995178223,
+                "max": -0.0,
+                "sum": -125.83221446187056
+              },
+              "peak_roll10": {
+                "mean": -0.09493606029412685,
+                "min": -1.6722208261489868,
+                "max": 0.0,
+                "sum": -74.05012702941895
+              },
+              "support_com": {
+                "mean": 2.029421355174138,
+                "min": 2.0,
+                "max": 2.3159213066101074,
+                "sum": 1582.9486570358276
+              },
+              "posture": {
+                "mean": -0.16967959089201123,
+                "min": -1.7008509635925293,
+                "max": -0.0,
+                "sum": -132.35008089576877
+              },
+              "angvel": {
+                "mean": -0.0031211944223117328,
+                "min": -0.03321289271116257,
+                "max": -4.434969369526698e-08,
+                "sum": -2.4345316494031515
+              },
+              "soft_margin": {
+                "mean": -0.01339200470698588,
+                "min": -0.046690434217453,
+                "max": -0.0,
+                "sum": -10.445763671448987
+              },
+              "slip": {
+                "mean": -0.1311086427136802,
+                "min": -0.47904321551322937,
+                "max": -0.0018692000303417444,
+                "sum": -102.26474131667055
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.16098971890437483,
+                "min": 0.0,
+                "max": 6.81825590133667,
+                "sum": 125.57198074541238
+              },
+              "total": {
+                "mean": 2.238826409010933,
+                "min": -5.631013870239258,
+                "max": 8.80536937713623,
+                "sum": 1746.2845990285277
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 2.2450464820861815,
+                "min": 0.5607956051826477,
+                "max": 2.6407418251037598,
+                "sum": 168.37848615646362
+              },
+              "peak_single": {
+                "mean": -0.11168722876658042,
+                "min": -1.2535090446472168,
+                "max": -0.006340799853205681,
+                "sum": -8.376542157493532
+              },
+              "peak_roll10": {
+                "mean": -0.9873350270589193,
+                "min": -1.6722208261489868,
+                "max": 0.0,
+                "sum": -74.05012702941895
+              },
+              "support_com": {
+                "mean": 2.305982093811035,
+                "min": 2.2628917694091797,
+                "max": 2.3159213066101074,
+                "sum": 172.94865703582764
+              },
+              "posture": {
+                "mean": -0.006073245819037159,
+                "min": -0.012519986368715763,
+                "max": -0.0006656963960267603,
+                "sum": -0.45549343642778695
+              },
+              "angvel": {
+                "mean": -8.869671176228167e-06,
+                "min": -6.411235517589375e-05,
+                "max": -1.1028813418079153e-07,
+                "sum": -0.0006652253382171125
+              },
+              "soft_margin": {
+                "mean": -0.044963376770416896,
+                "min": -0.045686181634664536,
+                "max": -0.04442960396409035,
+                "sum": -3.372253257781267
+              },
+              "slip": {
+                "mean": -0.42173970023790996,
+                "min": -0.4510452151298523,
+                "max": -0.38666877150535583,
+                "sum": -31.630477517843246
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 2.979221127231916,
+                "min": -0.48776504397392273,
+                "max": 4.518548488616943,
+                "sum": 223.44158454239368
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        },
+        {
+          "seed": 2,
+          "new": {
+            "load": {
+              "all_mean": 0.15555742383003235,
+              "all_sum": 121.33479309082031,
+              "b_hold_mean": 1.6177971363067627
+            },
+            "peak_single": {
+              "all_mean": -0.20273272693157196,
+              "all_sum": -158.13153076171875,
+              "b_hold_mean": -0.7122891545295715
+            },
+            "peak_roll10": {
+              "all_mean": -0.26225295662879944,
+              "all_sum": -204.55731201171875,
+              "b_hold_mean": -2.727431058883667
+            },
+            "support_com": {
+              "all_mean": 0.2204025834798813,
+              "all_sum": 171.9140167236328,
+              "b_hold_mean": 2.292186975479126
+            },
+            "posture": {
+              "all_mean": -0.03438280522823334,
+              "all_sum": -26.818588256835938,
+              "b_hold_mean": -0.001524748862721026
+            },
+            "angvel": {
+              "all_mean": -0.003589444560930133,
+              "all_sum": -2.799766778945923,
+              "b_hold_mean": -1.1504324902489316e-05
+            },
+            "soft_margin": {
+              "all_mean": -0.016241056844592094,
+              "all_sum": -12.668025016784668,
+              "b_hold_mean": -0.05234205350279808
+            },
+            "slip": {
+              "all_mean": -0.05531175062060356,
+              "all_sum": -43.143165588378906,
+              "b_hold_mean": -0.19951941072940826
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.1593625247478485,
+              "all_sum": 124.30277252197266,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": -0.03918824717402458,
+              "all_sum": -30.56683349609375,
+              "b_hold_mean": 0.21686600148677826
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.015620565041899681,
+              "soft_margin": 0.0,
+              "slip": -0.0017333681462332606,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.017353933304548264
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.19024528563022614,
+              "angvel": -0.01150197722017765,
+              "soft_margin": -0.0007327154162339866,
+              "slip": -0.002397452248260379,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.20487742125988007
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.00027193795540370047,
+              "angvel": -5.5046475608833134e-05,
+              "soft_margin": -0.010271308943629265,
+              "slip": -0.0008053734200075269,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.011403665877878666
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.07796087861061096,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.032012227922677994,
+              "angvel": -0.0015659000491723418,
+              "soft_margin": -0.02739928476512432,
+              "slip": -0.02779175527393818,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.16673004627227783
+            },
+            "B_hold": {
+              "load": 1.6177971363067627,
+              "peak_single": -0.7122891545295715,
+              "peak_roll10": -2.727431058883667,
+              "support_com": 2.292186975479126,
+              "posture": -0.001524748862721026,
+              "angvel": -1.1504324902489316e-05,
+              "soft_margin": -0.05234205350279808,
+              "slip": -0.19951941072940826,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": 0.21686600148677826
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.4650786519050598,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.01436628121882677,
+              "angvel": -0.0007022669888101518,
+              "soft_margin": -0.021200548857450485,
+              "slip": -0.11174921691417694,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.6130969524383545
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -3.5603836295194924e-05,
+              "angvel": -1.5759162124595605e-05,
+              "soft_margin": -0.0021378332749009132,
+              "slip": -0.0077747474424541,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.009963943623006344
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -0.005874657537788153,
+              "soft_margin": -0.0008863917901180685,
+              "slip": -0.00724406260997057,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.19663093984127045,
+              "total": 0.18262584507465363
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": -1.1860812264785636e-05,
+              "soft_margin": 0.0,
+              "slip": -0.0032442081719636917,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.896162509918213,
+              "total": 1.892906665802002
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 6.993611645356168e-08,
+          "gate41_offline_new_diffs": {
+            "load.all": 2.9038160209715613e-09,
+            "load.b_hold": 4.132588693472883e-08,
+            "peak_single.all": 1.8316569150300666e-08,
+            "peak_single.b_hold": 2.977626234468289e-08,
+            "peak_roll10.all": 3.285897082205835e-08,
+            "peak_roll10.b_hold": 3.1789143761784544e-08,
+            "support_com.all": 3.5915619367443696e-09,
+            "support_com.b_hold": 6.993611645356168e-08,
+            "posture.all": 1.2757832013043924e-09,
+            "posture.b_hold": 9.507251323009891e-12,
+            "angvel.all": 1.7743846322804124e-11,
+            "angvel.b_hold": 2.0008883499990793e-13,
+            "soft_margin.all": 6.45638629365175e-10,
+            "soft_margin.b_hold": 1.4404455822569773e-09,
+            "slip.all": 1.606904567741374e-09,
+            "slip.b_hold": 1.1920928966180355e-09,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 7.22455106849651e-09,
+            "return.b_hold": 0.0,
+            "total.all": 1.1871079313996447e-08,
+            "total.b_hold": 0.0
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.5661543869285081,
+                "min": -2.7408950328826904,
+                "max": 3.0846266746520996,
+                "sum": 441.60042180423625
+              },
+              "peak_single": {
+                "mean": -0.2027327452481411,
+                "min": -7.675379276275635,
+                "max": -0.0,
+                "sum": -158.13154129355007
+              },
+              "peak_roll10": {
+                "mean": -0.1309909945879227,
+                "min": -3.4034006595611572,
+                "max": 0.0,
+                "sum": -102.17297577857971
+              },
+              "support_com": {
+                "mean": 2.028094894763751,
+                "min": 2.0,
+                "max": 2.32822585105896,
+                "sum": 1581.9140179157257
+              },
+              "posture": {
+                "mean": -0.17131771724254158,
+                "min": -1.709189534187317,
+                "max": -0.0,
+                "sum": -133.62781944918243
+              },
+              "angvel": {
+                "mean": -0.003589444578673979,
+                "min": -0.1940152943134308,
+                "max": -7.382704581004873e-08,
+                "sum": -2.7997667713657037
+              },
+              "soft_margin": {
+                "mean": -0.016241057490230724,
+                "min": -0.05412157252430916,
+                "max": -0.0,
+                "sum": -12.668024842379964
+              },
+              "slip": {
+                "mean": -0.11519583746498355,
+                "min": -0.4099711775779724,
+                "max": -0.002211199840530753,
+                "sum": -89.85275322268717
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.15936253197239958,
+                "min": 0.0,
+                "max": 6.773656845092773,
+                "sum": 124.30277493847167
+              },
+              "total": {
+                "mean": 2.113544014058052,
+                "min": -11.577143669128418,
+                "max": 8.764741897583008,
+                "sum": 1648.5643309652805
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 1.6942377428462108,
+                "min": -2.7408950328826904,
+                "max": 3.0846266746520996,
+                "sum": 127.06783071346581
+              },
+              "peak_single": {
+                "mean": -0.7122891843058339,
+                "min": -7.675379276275635,
+                "max": -0.0,
+                "sum": -53.42168882293754
+              },
+              "peak_roll10": {
+                "mean": -1.362306343714396,
+                "min": -3.4034006595611572,
+                "max": 0.0,
+                "sum": -102.17297577857971
+              },
+              "support_com": {
+                "mean": 2.2921869055430095,
+                "min": 2.1688344478607178,
+                "max": 2.32822585105896,
+                "sum": 171.9140179157257
+              },
+              "posture": {
+                "mean": -0.0015247488722282773,
+                "min": -0.005675551015883684,
+                "max": -0.00011563733278308064,
+                "sum": -0.11435616541712079
+              },
+              "angvel": {
+                "mean": -1.150432510257815e-05,
+                "min": -5.272926136967726e-05,
+                "max": -5.711171979783103e-07,
+                "sum": -0.0008628243826933613
+              },
+              "soft_margin": {
+                "mean": -0.0523420520623525,
+                "min": -0.05309167876839638,
+                "max": -0.052035313099622726,
+                "sum": -3.9256539046764374
+              },
+              "slip": {
+                "mean": -0.38020398616790774,
+                "min": -0.396750807762146,
+                "max": -0.3480908274650574,
+                "sum": -28.51529896259308
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 1.4777468421061835,
+                "min": -11.577143669128418,
+                "max": 5.001481533050537,
+                "sum": 110.83101315796375
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        }
+      ]
+    },
+    "model10_smoke": {
+      "per_seed": [
+        {
+          "seed": 0,
+          "new": {
+            "load": {
+              "all_mean": 0.19871920347213745,
+              "all_sum": 155.0009765625,
+              "b_hold_mean": 2.0666799545288086
+            },
+            "peak_single": {
+              "all_mean": -0.17978526651859283,
+              "all_sum": -140.23251342773438,
+              "b_hold_mean": -0.38020649552345276
+            },
+            "peak_roll10": {
+              "all_mean": -0.18384966254234314,
+              "all_sum": -143.40274047851562,
+              "b_hold_mean": -1.9120367765426636
+            },
+            "support_com": {
+              "all_mean": 0.2212865650653839,
+              "all_sum": 172.603515625,
+              "b_hold_mean": 2.301379919052124
+            },
+            "posture": {
+              "all_mean": -0.03531358763575554,
+              "all_sum": -27.544599533081055,
+              "b_hold_mean": -0.0019332468509674072
+            },
+            "angvel": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "soft_margin": {
+              "all_mean": -0.20474325120449066,
+              "all_sum": -159.69973754882812,
+              "b_hold_mean": -0.6183214783668518
+            },
+            "slip": {
+              "all_mean": -0.05300029739737511,
+              "all_sum": -41.340232849121094,
+              "b_hold_mean": -0.16315367817878723
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.1606881320476532,
+              "all_sum": 125.33674621582031,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": -0.0759982243180275,
+              "all_sum": -59.27861785888672,
+              "b_hold_mean": 1.2924083471298218
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.0013839590828865767,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.0013839590828865767
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.19680389761924744,
+              "angvel": 0.0,
+              "soft_margin": -0.013511125929653645,
+              "slip": -0.0021656593307852745,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.21248067915439606
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.0002155839465558529,
+              "angvel": 0.0,
+              "soft_margin": -0.1601627767086029,
+              "slip": -0.0009602323989383876,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.16133858263492584
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.0806846171617508,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.03218316286802292,
+              "angvel": 0.0,
+              "soft_margin": -0.3552037179470062,
+              "slip": -0.026256557554006577,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.49432799220085144
+            },
+            "B_hold": {
+              "load": 2.0666799545288086,
+              "peak_single": -0.38020649552345276,
+              "peak_roll10": -1.9120367765426636,
+              "support_com": 2.301379919052124,
+              "posture": -0.0019332468509674072,
+              "angvel": 0.0,
+              "soft_margin": -0.6183214783668518,
+              "slip": -0.16315367817878723,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": 1.2924083471298218
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.49807167053222656,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.014436494559049606,
+              "angvel": 0.0,
+              "soft_margin": -0.27030959725379944,
+              "slip": -0.11682219803333282,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.8996399641036987
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -8.054640784393996e-05,
+              "angvel": 0.0,
+              "soft_margin": -0.027690263465046883,
+              "slip": -0.008999591693282127,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.036770399659872055
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": -0.012095044367015362,
+              "slip": -0.008122595027089119,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.19677843153476715,
+              "total": 0.17656081914901733
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.0036366882268339396,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.9163998365402222,
+              "total": 1.9127628803253174
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 2.2888183615066282e-07,
+          "gate41_offline_new_diffs": {
+            "load.all": 2.139653926258589e-09,
+            "load.b_hold": 2.1616617829067764e-07,
+            "peak_single.all": 1.2265137294686923e-08,
+            "peak_single.b_hold": 2.7567148230822625e-08,
+            "peak_roll10.all": 2.3612609284517916e-08,
+            "peak_roll10.b_hold": 4.0531158429502057e-08,
+            "support_com.all": 1.2379426234110369e-08,
+            "support_com.b_hold": 2.2888183615066282e-07,
+            "posture.all": 2.0600754435662338e-10,
+            "posture.b_hold": 6.635673347604731e-11,
+            "angvel.all": 0.0,
+            "angvel.b_hold": 0.0,
+            "soft_margin.all": 1.6383553597121292e-08,
+            "soft_margin.b_hold": 1.907348634588857e-08,
+            "slip.all": 2.7090442389354763e-09,
+            "slip.b_hold": 9.0400378016664e-09,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 1.1516468001460112e-08,
+            "return.b_hold": 0.0,
+            "total.all": 8.793386560568273e-09,
+            "total.b_hold": 5.046526596608203e-08
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.5976172375731552,
+                "min": -1.7723395824432373,
+                "max": 3.8310134410858154,
+                "sum": 466.1414453070611
+              },
+              "peak_single": {
+                "mean": -0.17978527878373013,
+                "min": -5.031869411468506,
+                "max": -0.0,
+                "sum": -140.2325174513095
+              },
+              "peak_roll10": {
+                "mean": -0.10817021719920329,
+                "min": -2.3347060680389404,
+                "max": 0.0,
+                "sum": -84.37276941537857
+              },
+              "support_com": {
+                "mean": 2.0289788603782655,
+                "min": 2.0,
+                "max": 2.3498153686523438,
+                "sum": 1582.603511095047
+              },
+              "posture": {
+                "mean": -0.1758148886525305,
+                "min": -1.7267589569091797,
+                "max": -0.0,
+                "sum": -137.1356131489738
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.20474326758804426,
+                "min": -0.6882620453834534,
+                "max": -0.0,
+                "sum": -159.69974871867453
+              },
+              "slip": {
+                "mean": -0.11460288234819205,
+                "min": -0.4155205488204956,
+                "max": -0.0026633944362401962,
+                "sum": -89.3902482315898
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.1606881435641212,
+                "min": 0.0,
+                "max": 6.790287017822266,
+                "sum": 125.33675198001454
+              },
+              "total": {
+                "mean": 2.0041677097097423,
+                "min": -4.900819778442383,
+                "max": 8.779995918273926,
+                "sum": 1563.2508135735989
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 2.056423950990041,
+                "min": -0.4016128480434418,
+                "max": 3.8310134410858154,
+                "sum": 154.23179632425308
+              },
+              "peak_single": {
+                "mean": -0.38020646795630453,
+                "min": -2.5625813007354736,
+                "max": -0.0,
+                "sum": -28.51548509672284
+              },
+              "peak_roll10": {
+                "mean": -1.1249702588717143,
+                "min": -2.3347060680389404,
+                "max": 0.0,
+                "sum": -84.37276941537857
+              },
+              "support_com": {
+                "mean": 2.30138014793396,
+                "min": 2.2390973567962646,
+                "max": 2.3498153686523438,
+                "sum": 172.603511095047
+              },
+              "posture": {
+                "mean": -0.0019332469173241407,
+                "min": -0.006575171370059252,
+                "max": -0.0003830481437034905,
+                "sum": -0.14499351879931055
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.6183214974403382,
+                "min": -0.6494465470314026,
+                "max": -0.5841693878173828,
+                "sum": -46.37411230802536
+              },
+              "slip": {
+                "mean": -0.3675096805890401,
+                "min": -0.3879813849925995,
+                "max": -0.32878145575523376,
+                "sum": -27.56322604417801
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 1.8648629681269329,
+                "min": -3.8098347187042236,
+                "max": 5.261971473693848,
+                "sum": 139.86472260951996
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        },
+        {
+          "seed": 1,
+          "new": {
+            "load": {
+              "all_mean": 0.2295643389225006,
+              "all_sum": 179.0601806640625,
+              "b_hold_mean": 2.3874690532684326
+            },
+            "peak_single": {
+              "all_mean": -0.1555032730102539,
+              "all_sum": -121.29254913330078,
+              "b_hold_mean": -0.08699749410152435
+            },
+            "peak_roll10": {
+              "all_mean": -0.11149807274341583,
+              "all_sum": -86.96849822998047,
+              "b_hold_mean": -1.1595799922943115
+            },
+            "support_com": {
+              "all_mean": 0.2218959927558899,
+              "all_sum": 173.07887268066406,
+              "b_hold_mean": 2.30771803855896
+            },
+            "posture": {
+              "all_mean": -0.03502495214343071,
+              "all_sum": -27.319461822509766,
+              "b_hold_mean": -0.011231761425733566
+            },
+            "angvel": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "soft_margin": {
+              "all_mean": -0.17318083345890045,
+              "all_sum": -135.0810546875,
+              "b_hold_mean": -0.5782068967819214
+            },
+            "slip": {
+              "all_mean": -0.12521013617515564,
+              "all_sum": -97.66390991210938,
+              "b_hold_mean": -0.4119168817996979
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.1613851636648178,
+              "all_sum": 125.88043212890625,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": 0.01242827344685793,
+              "all_sum": 9.694053649902344,
+              "b_hold_mean": 2.4472544193267822
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.001626881305128336,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.001626881305128336
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.1898965835571289,
+              "angvel": 0.0,
+              "soft_margin": -0.007760501932352781,
+              "slip": -0.0019858586601912975,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.19964294135570526
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.0011989972554147243,
+              "angvel": 0.0,
+              "soft_margin": -0.10350170731544495,
+              "slip": -0.0005654912092722952,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.10526621341705322
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.1089264303445816,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.03216274827718735,
+              "angvel": 0.0,
+              "soft_margin": -0.2673487067222595,
+              "slip": -0.03596263751387596,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.44440051913261414
+            },
+            "B_hold": {
+              "load": 2.3874690532684326,
+              "peak_single": -0.08699749410152435,
+              "peak_roll10": -1.1595799922943115,
+              "support_com": 2.30771803855896,
+              "posture": -0.011231761425733566,
+              "angvel": 0.0,
+              "soft_margin": -0.5782068967819214,
+              "slip": -0.4119168817996979,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": 2.4472544193267822
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.4921438694000244,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.013210544362664223,
+              "angvel": 0.0,
+              "soft_margin": -0.24256987869739532,
+              "slip": -0.2980460822582245,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -1.0459704399108887
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.00019438522576820105,
+              "angvel": 0.0,
+              "soft_margin": -0.007749222218990326,
+              "slip": -0.011022866703569889,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.018966473639011383
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": -0.004362841602414846,
+              "slip": -0.007580385077744722,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.1915947049856186,
+              "total": 0.17965148389339447
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.004327696748077869,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.9428247213363647,
+              "total": 1.9384970664978027
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 3.1789143895011307e-07,
+          "gate41_offline_new_diffs": {
+            "load.all": 7.183123845733164e-09,
+            "load.b_hold": 3.1789144649962964e-09,
+            "peak_single.all": 9.992478372522484e-09,
+            "peak_single.b_hold": 9.684639132312434e-09,
+            "peak_roll10.all": 1.757572865024315e-09,
+            "peak_roll10.b_hold": 1.748402911339042e-08,
+            "support_com.all": 3.0566484621186163e-09,
+            "support_com.b_hold": 3.1789143895011307e-07,
+            "posture.all": 1.3964239486963237e-11,
+            "posture.b_hold": 1.73846881335038e-10,
+            "angvel.all": 0.0,
+            "angvel.b_hold": 0.0,
+            "soft_margin.all": 6.2945540446612824e-09,
+            "soft_margin.b_hold": 1.6689300497141346e-08,
+            "slip.all": 1.0592301757927913e-09,
+            "slip.b_hold": 1.1920928966180355e-08,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 1.5125220409473172e-08,
+            "return.b_hold": 0.0,
+            "total.all": 1.9094799286883957e-08,
+            "total.b_hold": 1.7484029335435025e-08
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.6238471708361967,
+                "min": -1.8210121393203735,
+                "max": 3.495654344558716,
+                "sum": 486.6007932522334
+              },
+              "peak_single": {
+                "mean": -0.15550326301777553,
+                "min": -5.187459468841553,
+                "max": -0.0,
+                "sum": -121.29254515386492
+              },
+              "peak_roll10": {
+                "mean": -0.08856048285961152,
+                "min": -1.331221342086792,
+                "max": 0.0,
+                "sum": -69.07717663049698
+              },
+              "support_com": {
+                "mean": 2.029588303504846,
+                "min": 2.0,
+                "max": 2.3380625247955322,
+                "sum": 1583.07887673378
+              },
+              "posture": {
+                "mean": -0.17076018972602003,
+                "min": -1.70356023311615,
+                "max": -0.0,
+                "sum": -133.19294798629562
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.1731808271643464,
+                "min": -0.6443043351173401,
+                "max": -0.0,
+                "sum": -135.0810451881902
+              },
+              "slip": {
+                "mean": -0.13049251750060833,
+                "min": -0.4752511978149414,
+                "max": -0.0016813904512673616,
+                "sum": -101.78416365047451
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.16138517879003822,
+                "min": 0.0,
+                "max": 6.822408676147461,
+                "sum": 125.88043945622981
+              },
+              "total": {
+                "mean": 2.0963233740833136,
+                "min": -5.105621337890625,
+                "max": 8.80990219116211,
+                "sum": 1635.1322317849845
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 2.309975244204203,
+                "min": 1.2848961353302002,
+                "max": 3.495654344558716,
+                "sum": 173.24814331531525
+              },
+              "peak_single": {
+                "mean": -0.08699750378616349,
+                "min": -0.5738849639892578,
+                "max": -0.0,
+                "sum": -6.524812783962261
+              },
+              "peak_roll10": {
+                "mean": -0.9210290217399597,
+                "min": -1.331221342086792,
+                "max": 0.0,
+                "sum": -69.07717663049698
+              },
+              "support_com": {
+                "mean": 2.307718356450399,
+                "min": 2.2833657264709473,
+                "max": 2.3380625247955322,
+                "sum": 173.0788767337799
+              },
+              "posture": {
+                "mean": -0.011231761599580448,
+                "min": -0.020275915041565895,
+                "max": -0.0022520623169839382,
+                "sum": -0.8423821199685335
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.5782068800926209,
+                "min": -0.608063280582428,
+                "max": -0.5453910231590271,
+                "sum": -43.365516006946564
+              },
+              "slip": {
+                "mean": -0.4222281281153361,
+                "min": -0.451595664024353,
+                "max": -0.38633298873901367,
+                "sum": -31.667109608650208
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 2.598000305493673,
+                "min": 0.699863612651825,
+                "max": 3.939316749572754,
+                "sum": 194.85002291202545
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        },
+        {
+          "seed": 2,
+          "new": {
+            "load": {
+              "all_mean": 0.14695808291435242,
+              "all_sum": 114.62730407714844,
+              "b_hold_mean": 1.5283640623092651
+            },
+            "peak_single": {
+              "all_mean": -0.22080400586128235,
+              "all_sum": -172.2271270751953,
+              "b_hold_mean": -0.7253527045249939
+            },
+            "peak_roll10": {
+              "all_mean": -0.2835279405117035,
+              "all_sum": -221.15179443359375,
+              "b_hold_mean": -2.94869065284729
+            },
+            "support_com": {
+              "all_mean": 0.22022247314453125,
+              "all_sum": 171.77352905273438,
+              "b_hold_mean": 2.290313959121704
+            },
+            "posture": {
+              "all_mean": -0.034297674894332886,
+              "all_sum": -26.752185821533203,
+              "b_hold_mean": -0.0014224902261048555
+            },
+            "angvel": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "soft_margin": {
+              "all_mean": -0.19565720856189728,
+              "all_sum": -152.6126251220703,
+              "b_hold_mean": -0.6126689314842224
+            },
+            "slip": {
+              "all_mean": -0.054110199213027954,
+              "all_sum": -42.205955505371094,
+              "b_hold_mean": -0.17927832901477814
+            },
+            "torque_sat": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "residual_smooth": {
+              "all_mean": 0.0,
+              "all_sum": 0.0,
+              "b_hold_mean": 0.0
+            },
+            "return": {
+              "all_mean": 0.16008862853050232,
+              "all_sum": 124.86912536621094,
+              "b_hold_mean": 0.0
+            },
+            "total": {
+              "all_mean": -0.2611278295516968,
+              "all_sum": -203.67971801757812,
+              "b_hold_mean": -0.6487350463867188
+            }
+          },
+          "phase_stats_new": {
+            "init": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.001550033106468618,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.001550033106468618
+            },
+            "A_transfer": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.19001485407352448,
+              "angvel": 0.0,
+              "soft_margin": -0.010460162535309792,
+              "slip": -0.0022895587608218193,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.20276455581188202
+            },
+            "A_hold": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.00033176399301737547,
+              "angvel": 0.0,
+              "soft_margin": -0.13735903799533844,
+              "slip": -0.0008159063290804625,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.138506680727005
+            },
+            "B_transfer": {
+              "load": 0.0,
+              "peak_single": -0.0872420147061348,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.03168021887540817,
+              "angvel": 0.0,
+              "soft_margin": -0.32455459237098694,
+              "slip": -0.026966355741024017,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.47044312953948975
+            },
+            "B_hold": {
+              "load": 1.5283640623092651,
+              "peak_single": -0.7253527045249939,
+              "peak_roll10": -2.94869065284729,
+              "support_com": 2.290313959121704,
+              "posture": -0.0014224902261048555,
+              "angvel": 0.0,
+              "soft_margin": -0.6126689314842224,
+              "slip": -0.17927832901477814,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.6487350463867188
+            },
+            "B_return": {
+              "load": 0.0,
+              "peak_single": -0.5236968994140625,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -0.014429662376642227,
+              "angvel": 0.0,
+              "soft_margin": -0.26534292101860046,
+              "slip": -0.11455854773521423,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.9180280566215515
+            },
+            "A_hold2": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": -7.149745215428993e-05,
+              "angvel": 0.0,
+              "soft_margin": -0.02184435911476612,
+              "slip": -0.008408981375396252,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.0,
+              "total": -0.030324837192893028
+            },
+            "A_return": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": -0.009844128042459488,
+              "slip": -0.008013562299311161,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 0.19409486651420593,
+              "total": 0.17623715102672577
+            },
+            "center": {
+              "load": 0.0,
+              "peak_single": 0.0,
+              "peak_roll10": 0.0,
+              "support_com": 0.0,
+              "posture": 0.0,
+              "angvel": 0.0,
+              "soft_margin": 0.0,
+              "slip": -0.0039060863200575113,
+              "torque_sat": 0.0,
+              "residual_smooth": 0.0,
+              "return": 1.9150980710983276,
+              "total": 1.9111918210983276
+            }
+          },
+          "gate_true_all": 780,
+          "steps": 780,
+          "terminal_checks_pass": true,
+          "terminal_checks_failed": [],
+          "gate41_offline_new_max_abs_diff": 2.0742416362296012e-07,
+          "gate41_offline_new_diffs": {
+            "load.all": 6.877459018950205e-09,
+            "load.b_hold": 7.152557368605983e-08,
+            "peak_single.all": 5.001083325240074e-09,
+            "peak_single.b_hold": 4.3420103512659125e-08,
+            "peak_roll10.all": 1.3067172122127602e-08,
+            "peak_roll10.b_hold": 2.0742416362296012e-07,
+            "support_com.all": 1.039260472124326e-08,
+            "support_com.b_hold": 1.3033548995622368e-07,
+            "posture.all": 2.6575901618253184e-09,
+            "posture.b_hold": 1.1253481111382635e-10,
+            "angvel.all": 0.0,
+            "angvel.b_hold": 0.0,
+            "soft_margin.all": 5.196526237094545e-09,
+            "soft_margin.b_hold": 6.03993733916397e-08,
+            "slip.all": 4.1394601635325046e-10,
+            "slip.b_hold": 8.841355647604132e-09,
+            "torque_sat.all": 0.0,
+            "torque_sat.b_hold": 0.0,
+            "residual_smooth.all": 0.0,
+            "residual_smooth.b_hold": 0.0,
+            "return.all": 6.9332659613507985e-09,
+            "return.b_hold": 0.0,
+            "total.all": 1.754826650657293e-08,
+            "total.b_hold": 5.185604090574003e-08
+          },
+          "old_gate41_stats": {
+            "all": {
+              "load": {
+                "mean": 0.552087279890596,
+                "min": -1.8544082641601562,
+                "max": 3.2012336254119873,
+                "sum": 430.6280783146649
+              },
+              "peak_single": {
+                "mean": -0.22080401086236567,
+                "min": -5.295587062835693,
+                "max": -0.0,
+                "sum": -172.22712847264523
+              },
+              "peak_roll10": {
+                "mean": -0.13930099400190207,
+                "min": -2.636662483215332,
+                "max": 0.0,
+                "sum": -108.65477532148361
+              },
+              "support_com": {
+                "mean": 2.0279147912294437,
+                "min": 2.0,
+                "max": 2.331695079803467,
+                "sum": 1581.773537158966
+              },
+              "posture": {
+                "mean": -0.1709283214267765,
+                "min": -1.7169543504714966,
+                "max": -0.0,
+                "sum": -133.32409071288566
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.19565721375842351,
+                "min": -0.681482195854187,
+                "max": -0.0,
+                "sum": -152.61262673157034
+              },
+              "slip": {
+                "mean": -0.11533349808215952,
+                "min": -0.41726356744766235,
+                "max": -0.00225567608140409,
+                "sum": -89.96012850408442
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.16008862159723636,
+                "min": 0.0,
+                "max": 6.78071403503418,
+                "sum": 124.86912484584435
+              },
+              "total": {
+                "mean": 1.898066650522061,
+                "min": -7.010897636413574,
+                "max": 8.769834518432617,
+                "sum": 1480.4919874072075
+              }
+            },
+            "b_hold": {
+              "load": {
+                "mean": 1.6226911965509256,
+                "min": -1.7133995294570923,
+                "max": 3.2012336254119873,
+                "sum": 121.70183974131942
+              },
+              "peak_single": {
+                "mean": -0.7253526611048904,
+                "min": -5.09269380569458,
+                "max": -0.0,
+                "sum": -54.401449582866775
+              },
+              "peak_roll10": {
+                "mean": -1.4487303376197815,
+                "min": -2.636662483215332,
+                "max": 0.0,
+                "sum": -108.65477532148361
+              },
+              "support_com": {
+                "mean": 2.290313828786214,
+                "min": 2.1936049461364746,
+                "max": 2.331695079803467,
+                "sum": 171.77353715896606
+              },
+              "posture": {
+                "mean": -0.0014224903386396667,
+                "min": -0.004244916141033173,
+                "max": -0.00017984127043746412,
+                "sum": -0.106686775397975
+              },
+              "angvel": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "soft_margin": {
+                "mean": -0.612668871084849,
+                "min": -0.6434760689735413,
+                "max": -0.578982949256897,
+                "sum": -45.95016533136368
+              },
+              "slip": {
+                "mean": -0.37519365350405376,
+                "min": -0.39204132556915283,
+                "max": -0.34053710103034973,
+                "sum": -28.13952401280403
+              },
+              "torque_sat": {
+                "mean": 0.0,
+                "min": -0.0,
+                "max": -0.0,
+                "sum": 0.0
+              },
+              "residual_smooth": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "return": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "sum": 0.0
+              },
+              "total": {
+                "mean": 0.7496369659900666,
+                "min": -7.010897636413574,
+                "max": 4.390842437744141,
+                "sum": 56.22277244925499
+              }
+            }
+          },
+          "old_gate41_stats_note": "read from Gate4.1 offline validation JSON; old formula unchanged"
+        }
+      ]
+    }
+  },
+  "input_response_checks": {
+    "load15": {
+      "gate_b_hold_true": 75,
+      "load_mean_b": 4.0,
+      "roll_mean_b": 0.0,
+      "peak_min_b": -0.0,
+      "slip_mean_b": -0.1751757562160492,
+      "support_mean_b": 2.3414459228515625,
+      "return_max_all": 6.778875827789307,
+      "terminal_pass": true,
+      "terminal_failed": []
+    },
+    "load12": {
+      "gate_b_hold_true": 75,
+      "load_mean_b": 3.0,
+      "roll_mean_b": -0.4399999976158142,
+      "peak_min_b": -0.0,
+      "slip_mean_b": -0.1751757562160492,
+      "support_mean_b": 2.368997097015381,
+      "return_max_all": 6.778875827789307,
+      "terminal_pass": true,
+      "terminal_failed": []
+    },
+    "hover25": {
+      "gate_b_hold_true": 0,
+      "load_mean_b": 0.0,
+      "roll_mean_b": 0.0,
+      "peak_min_b": -0.0,
+      "slip_mean_b": -0.1751757562160492,
+      "support_mean_b": 0.0,
+      "return_max_all": 6.778875827789307,
+      "terminal_pass": true,
+      "terminal_failed": []
+    },
+    "slip49": {
+      "gate_b_hold_true": 75,
+      "load_mean_b": 4.0,
+      "roll_mean_b": 0.0,
+      "peak_min_b": -0.0,
+      "slip_mean_b": -1.7124210596084595,
+      "support_mean_b": 2.3414459228515625,
+      "return_max_all": 6.778875827789307,
+      "terminal_pass": true,
+      "terminal_failed": []
+    },
+    "com_margin_0p05mm": {
+      "gate_b_hold_true": 75,
+      "load_mean_b": 1.831113338470459,
+      "roll_mean_b": -2.352116584777832,
+      "peak_min_b": -4.725473880767822,
+      "slip_mean_b": -0.1751757562160492,
+      "support_mean_b": 0.39666202664375305,
+      "return_max_all": 6.778875827789307,
+      "terminal_pass": true,
+      "terminal_failed": []
+    },
+    "unsafe_terminal_badrows": {
+      "gate_b_hold_true": 75,
+      "load_mean_b": 1.831113338470459,
+      "roll_mean_b": -2.352116584777832,
+      "peak_min_b": -4.725473880767822,
+      "slip_mean_b": -0.1751757562160492,
+      "support_mean_b": 2.2966620922088623,
+      "return_max_all": 1.8987958431243896,
+      "terminal_pass": false,
+      "terminal_failed": [
+        "both_feet_contact_force_final"
+      ]
+    },
+    "checks": {
+      "load15_gt_load12": true,
+      "load12_roll_negative": true,
+      "hover_gate_false_load_zero": true,
+      "slip49_stronger_than_baseline": true,
+      "com_margin_collapses_support": true,
+      "unsafe_terminal_denies_bonus": true
+    }
+  },
+  "phase_gating_checks": {
+    "load_non_bhold_all_zero": true,
+    "rolling_non_bhold_all_zero": true,
+    "support_non_bhold_all_zero": true,
+    "return_non_return_phases_zero": true,
+    "peak_phase_weights_hold_only_in_phase_stats": true
+  },
+  "limitations": [
+    "Existing baseline/model10 rows lack raw contact slot bitmasks; replay infers canonical sole-ground masks from contact presence and uses enforce_slot_stability=True (stable constant mask).",
+    "model10 eval rows lack angvel/residual history/per-joint soft matrix: zero/proxy same as Gate4.1 offline; not acceptance evidence.",
+    "Terminal checks use frozen baseline metrics.csv / model10 eval rows via terminal_checklist.evaluate_terminal_checks_from_rows; all pass.",
+    "Old Gate2 reward comparison uses Gate4.1 offline old values (read-only) with safe_mask=true as in Gate4.1; not an env simulation."
+  ],
+  "all_gate41_offline_new_match": true,
+  "all_input_response_checks": true
+}

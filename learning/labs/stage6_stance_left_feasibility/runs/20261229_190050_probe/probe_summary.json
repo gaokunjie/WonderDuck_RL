@@ -1,0 +1,88 @@
+{
+  "run": {
+    "mode": "probe_1bR",
+    "status": "not_run_target_unavailable",
+    "output_dir": "/home/kelly/WonderDuck_RL/learning/labs/stage6_stance_left_feasibility/runs/20261229_190050_probe"
+  },
+  "target_screen": {
+    "label": "explicit_target",
+    "status": "unavailable",
+    "unavailable_reasons": [
+      "self_collision"
+    ],
+    "actual_base_rpy_deg": [
+      -21.53070866378979,
+      -4.619567894874986,
+      -15.59000539529689
+    ],
+    "actual_tilt_deg": 21.997665954040553,
+    "com_m": [
+      -0.015001016912370605,
+      0.0276976825922624,
+      0.13834302260710024
+    ],
+    "left_foot_min_z_m": 0.0005588444557413311,
+    "right_foot_min_z_m": 0.039643014936265465,
+    "min_physical_margin_rad": 0.12070597283903606,
+    "min_physical_margin_joint": "head_roll",
+    "min_soft_margin_rad": 0.08718974020271292,
+    "min_soft_margin_joint": "left_hip_roll",
+    "soft_margins_by_joint": {
+      "left_hip_yaw": 0.10291638646268447,
+      "left_hip_roll": 0.08718974020271292,
+      "left_hip_pitch": 0.9409738905799956,
+      "left_knee": 1.096066770252439,
+      "left_ankle": 0.7962127886184638,
+      "neck_pitch": 0.1504881327874057,
+      "head_pitch": 1.3436522988577841,
+      "head_yaw": 1.3569555921538758,
+      "head_roll": 0.09103537555513247,
+      "right_hip_yaw": 0.17296554429844052,
+      "right_hip_roll": 0.19153583548191894,
+      "right_hip_pitch": 0.9293444894161964,
+      "right_knee": 0.46287994033221225,
+      "right_ankle": 0.6102127886220001
+    },
+    "physical_margins_by_joint": {
+      "left_hip_yaw": 0.1517856055185257,
+      "left_hip_roll": 0.1447856055185257,
+      "left_hip_pitch": 1.0744915783575617,
+      "left_knee": 1.2217304763960306,
+      "left_ankle": 0.9297304763960299,
+      "neck_pitch": 0.31193108859688123,
+      "head_pitch": 1.4946232791552936,
+      "head_yaw": 1.5663951023931952,
+      "head_roll": 0.12070597283903606,
+      "right_hip_yaw": 0.21659877559829882,
+      "right_hip_roll": 0.24913170079773178,
+      "right_hip_pitch": 1.0628621771937625,
+      "right_knee": 0.5885436464758039,
+      "right_ankle": 0.7437304764000001
+    },
+    "self_contacts": [
+      [
+        "power_board_self_collision",
+        "left_hip_pitch_full_4_collision",
+        -8.775271537246035e-06
+      ]
+    ],
+    "site_error_m": 4.473434455583162e-17,
+    "site_rot_error": 7.717246622621322e-16,
+    "target_joints": {
+      "left_hip_yaw": -0.302,
+      "left_hip_roll": 0.309,
+      "left_hip_pitch": -0.324,
+      "left_knee": 0.0,
+      "left_ankle": 0.292,
+      "neck_pitch": 0.648,
+      "head_pitch": -0.046,
+      "head_yaw": 0.528,
+      "head_roll": 0.176,
+      "right_hip_yaw": -0.307,
+      "right_hip_roll": 0.449,
+      "right_hip_pitch": 0.857,
+      "right_knee": -0.703,
+      "right_ankle": -0.478
+    }
+  }
+}

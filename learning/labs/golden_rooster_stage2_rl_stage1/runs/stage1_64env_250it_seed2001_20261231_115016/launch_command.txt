@@ -1,0 +1,11 @@
+stage=stage1
+run_id=stage1_64env_250it_seed2001_20261231_115016
+run_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115016
+started_at=2026-12-31T11:50:16+08:00
+script=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/scripts/run_stage1.sh
+config=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_config.yaml
+command=scripts/run_stage1.sh 
+repo=/home/kelly/WonderDuck_RL/wonderduck_rl
+git_branch=golden-rooster-stage1
+git_commit=a854558a5d40d8ed293d343445dc80bd51ee295c
+python=/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/bin/python

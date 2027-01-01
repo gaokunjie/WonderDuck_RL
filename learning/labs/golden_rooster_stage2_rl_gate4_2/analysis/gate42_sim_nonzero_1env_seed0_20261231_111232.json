@@ -1,0 +1,522 @@
+{
+  "gate": "Gate 4.2 real simulation integration result",
+  "run_id": "nonzero_1env_seed0_20261231_111232_seed0_env1",
+  "mode": "nonzero_1env_seed0",
+  "no_ppo_optimizer_update": true,
+  "ppo_update_calls": 0,
+  "optimizer_step_calls": 0,
+  "actor_params_unchanged": true,
+  "critic_params_unchanged": true,
+  "optimizer_state_unchanged": true,
+  "actor_state_sha256_before": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+  "actor_state_sha256_after": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+  "critic_state_sha256_before": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+  "critic_state_sha256_after": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+  "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_after": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "num_envs": 1,
+  "seed": 0,
+  "steps_executed": 780,
+  "aborted": false,
+  "abort_reason": null,
+  "all_envs_complete_780": true,
+  "completed_episodes": 1,
+  "all_21_checks_pass_all_envs": true,
+  "per_env_21_checks": {
+    "0": {
+      "env_id": 0,
+      "complete_780": true,
+      "online_terminal_pass": true,
+      "online_terminal_failed": [],
+      "terminal_checklist_match_evaluator": true,
+      "official_21": {
+        "hold_right_load_lt_50pct_bw": true,
+        "hold_left_is_primary_support_gt_50pct": true,
+        "hold_right_foot_in_contact_light": true,
+        "hold_com_margin_mean_ge_1p0mm": true,
+        "hold_com_margin_min_ge_0mm": true,
+        "left_hip_roll_soft_margin_ge_0p03rad": true,
+        "all_joint_soft_margin_ge_0p03rad": true,
+        "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+        "max_torque_ratio_le_0p30": true,
+        "max_slip_le_5mm": true,
+        "no_other_body_ground_contact": true,
+        "no_self_collision_sensor": true,
+        "no_nan_or_nonfinite": true,
+        "max_tilt_le_35deg": true,
+        "no_actuator_saturation_99": true,
+        "min_physical_margin_gt_0": true,
+        "return_center_y_residual_le_2mm": true,
+        "return_center_x_residual_le_2mm": true,
+        "return_center_roll_le_3deg": true,
+        "return_center_pitch_le_3deg": true,
+        "return_center_both_feet_contact": true
+      },
+      "pass_21": true,
+      "T15_mean": 20.62561515208996,
+      "single_step_peak": 29.29442582728134,
+      "rolling_10step_peak": 25.13416777665919,
+      "steps_gt15": 75,
+      "slip_max_mm": 4.350521087646484,
+      "contact_loss_right_hold": 0,
+      "hover_right_hold": 0,
+      "reimpact_whole": 0,
+      "com_margin_hold_mean_mm": 1.8900219980875652,
+      "com_margin_hold_min_mm": 1.767641544342041,
+      "soft_margin_hold_min_rad": 0.03563280403614044,
+      "torque_max": 0.17649979889392853,
+      "saturation_count": 0.0,
+      "return_error": {
+        "end_com_x_mm": -9.210783958435059,
+        "end_com_y_mm": -0.745479941368103,
+        "x_residual_mm": 0.18391895294189453,
+        "y_residual_mm": -0.7330378806218505,
+        "end_roll_deg": 0.41561374068260193,
+        "end_pitch_deg": 0.5281767249107361,
+        "end_left_fn_n": 3.7983336448669434,
+        "end_right_fn_n": 3.872314214706421,
+        "end_left_cnt": 4.0,
+        "end_right_cnt": 3.0,
+        "initial_com_xy_mm": [
+          -9.394702911376953,
+          -0.012442060746252537
+        ]
+      }
+    }
+  },
+  "terminal_checklist_mismatches": [],
+  "terminal_checks_evaluated_count": 1,
+  "terminal_checklist_all_match_evaluator": true,
+  "contact_slot_audit": {
+    "contact_stats": {
+      "steps_total": 780,
+      "slot_invalid_steps": 0,
+      "mask_pattern_counts": {
+        "L1_R1": 780
+      },
+      "left_contact_start": 1,
+      "left_contact_end": 0,
+      "left_contact_switch": 0,
+      "right_contact_start": 1,
+      "right_contact_end": 0,
+      "right_contact_switch": 0,
+      "left_reimpact": 0,
+      "right_reimpact": 0,
+      "contact_gate_true_steps": 780,
+      "contact_gate_true_b_hold_steps": 75,
+      "b_hold_steps": 75,
+      "all_slot_valid": true,
+      "normal_contact_mask_stable": true
+    },
+    "slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "source_probe": {
+      "one_env_probe_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/analysis/probe_contact_1env_summary.json",
+      "probe_raw_order_patterns": 2,
+      "note": "raw Warp contact rows are world-interleaved/reorderable; canonical geom-pair semantic slots used"
+    }
+  },
+  "reward_summary": {
+    "all_finite": true,
+    "components": {
+      "load": {
+        "mean_all": 0.16223007104335688,
+        "min_all": -2.647212028503418,
+        "max_all": 3.4340620040893555,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.0,
+          "A_transfer": 0.0,
+          "B_hold": 1.6871927388509114,
+          "B_return": 0.0,
+          "B_transfer": 0.0,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 75
+      },
+      "peak_single": {
+        "mean_all": -0.19746297961713796,
+        "min_all": -5.102560997009277,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.0,
+          "A_transfer": 0.0,
+          "B_hold": -0.6051157543280472,
+          "B_return": -0.4851412634045482,
+          "B_transfer": -0.07739459897236278,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 223
+      },
+      "peak_roll10": {
+        "mean_all": -0.245507499957696,
+        "min_all": -10.42912483215332,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.0,
+          "A_transfer": 0.0,
+          "B_hold": -2.5532779995600383,
+          "B_return": 0.0,
+          "B_transfer": 0.0,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 66
+      },
+      "support_com": {
+        "mean_all": 0.22055406142503786,
+        "min_all": 0.0,
+        "max_all": 2.3284988403320312,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.0,
+          "A_transfer": 0.0,
+          "B_hold": 2.2937622388203938,
+          "B_return": 0.0,
+          "B_transfer": 0.0,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 75
+      },
+      "posture": {
+        "mean_all": -0.035322301505372404,
+        "min_all": -0.3463854491710663,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "A_hold": -0.0003807131530872236,
+          "A_hold2": -2.6665840535618676e-05,
+          "A_return": 0.0,
+          "A_transfer": -0.19649415113963187,
+          "B_hold": -0.0018180493715529641,
+          "B_return": -0.014657430208753795,
+          "B_transfer": -0.03218686420470476,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 555
+      },
+      "angvel": {
+        "mean_all": -0.0035151197819504047,
+        "min_all": -0.17796003818511963,
+        "max_all": -7.711103933161212e-08,
+        "mean_by_phase": {
+          "A_hold": -4.742413157146075e-05,
+          "A_hold2": -1.4031448877934356e-05,
+          "A_return": -0.0059841243966002365,
+          "A_transfer": -0.011833210475846272,
+          "B_hold": -1.3085547892236111e-05,
+          "B_return": -0.0007251917192405699,
+          "B_transfer": -0.0015655481317753584,
+          "center": -1.526906263990213e-05,
+          "init": -0.011132658252063266
+        },
+        "nonzero_sample_count": 780
+      },
+      "soft_margin": {
+        "mean_all": -0.017273009191679498,
+        "min_all": -0.05577949807047844,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "A_hold": -0.011204460635781288,
+          "A_hold2": -0.0023998829380919534,
+          "A_return": -0.0009941673330710425,
+          "A_transfer": -0.0009384222955850419,
+          "B_hold": -0.054632442047198616,
+          "B_return": -0.021833380896714515,
+          "B_transfer": -0.03041203568999966,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 516
+      },
+      "slip": {
+        "mean_all": -0.05362360304749857,
+        "min_all": -0.34738582372665405,
+        "max_all": -0.0008036107174120843,
+        "mean_by_phase": {
+          "A_hold": -0.0009420484226817886,
+          "A_hold2": -0.008132067943612735,
+          "A_return": -0.007738173995167017,
+          "A_transfer": -0.002092650270787999,
+          "B_hold": -0.1725129661957423,
+          "B_return": -0.11578628540970386,
+          "B_transfer": -0.026845226480315128,
+          "center": -0.00327351747546345,
+          "init": -0.0013647245103493332
+        },
+        "nonzero_sample_count": 780
+      },
+      "torque_sat": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.0,
+          "A_transfer": 0.0,
+          "B_hold": 0.0,
+          "B_return": 0.0,
+          "B_transfer": 0.0,
+          "center": 0.0,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "residual_smooth": {
+        "mean_all": -3.1532085545362174e-07,
+        "min_all": -4.571428507915698e-05,
+        "max_all": -3.3089120332618904e-10,
+        "mean_by_phase": {
+          "A_hold": -3.5665934869181605e-07,
+          "A_hold2": -6.876173112383792e-08,
+          "A_return": -2.8003581262018663e-07,
+          "A_transfer": -2.541457020766025e-07,
+          "B_hold": -2.991307025960547e-07,
+          "B_return": -2.5745833581169995e-07,
+          "B_transfer": -2.269414476859429e-07,
+          "center": -2.28232894841085e-07,
+          "init": -2.110787088156485e-06
+        },
+        "nonzero_sample_count": 780
+      },
+      "return": {
+        "mean_all": 0.16016110433021755,
+        "min_all": 0.0,
+        "max_all": 6.776987075805664,
+        "mean_by_phase": {
+          "A_hold": 0.0,
+          "A_hold2": 0.0,
+          "A_return": 0.19750767027312277,
+          "A_transfer": 0.0,
+          "B_hold": 0.0,
+          "B_return": 0.0,
+          "B_transfer": 0.0,
+          "center": 1.905990216732025,
+          "init": 0.0
+        },
+        "nonzero_sample_count": 114
+      },
+      "total": {
+        "mean_all": -0.00975958545280334,
+        "min_all": -15.876102447509766,
+        "max_all": 6.77423095703125,
+        "mean_by_phase": {
+          "A_hold": -0.012575003194312255,
+          "A_hold2": -0.010572717152535915,
+          "A_return": 0.1827909247080485,
+          "A_transfer": -0.21135868921875953,
+          "B_hold": 0.5935844427347183,
+          "B_return": -0.6381438081432134,
+          "B_transfer": -0.16840449954072634,
+          "center": 1.9027012014389038,
+          "init": -0.012499493984505535
+        },
+        "nonzero_sample_count": 780
+      }
+    }
+  },
+  "telemetry_availability": {
+    "mode": "no_ppo_update_integration",
+    "ppo_update_calls": 0,
+    "ppo_act_calls": 0,
+    "ppo_process_env_step_calls": 0,
+    "ppo_compute_returns_calls": 0,
+    "optimizer_step_calls": 0,
+    "actor_params_unchanged": true,
+    "critic_params_unchanged": true,
+    "optimizer_state_unchanged": true,
+    "actor_state_sha256_before": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+    "actor_state_sha256_now": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+    "critic_state_sha256_before": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+    "critic_state_sha256_now": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+    "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "optimizer_state_sha256_now": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "available_fields": {
+      "policy_std_mean/min/max": "actor forward-only distribution std (no optimizer/update)",
+      "entropy_mean/policy_entropy_mean": "actor forward-only Gaussian entropy",
+      "learning_rate": "initial configured PPO learning rate (no update/adaptation performed)",
+      "actor_obs_normalizer_* / critic_obs_normalizer_*": "read-only per-dim snapshot; count remains 0 because update_normalization is not called without PPO update",
+      "termination reasons": "real env step logs per rollout chunk",
+      "safety_termination_rate_per_env_step / per_done_episode": "real env step logs per rollout chunk"
+    },
+    "unavailable_fields": {
+      "approx_kl_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_min": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_preclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_postclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_ema": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_rolling20_median": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "surrogate_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "policy_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "explained_variance": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "normalizer_update": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update"
+    },
+    "note": "No PPO.update / backward / clip / optimizer.step / normalizer.update called; unavailable fields are recorded as literal 'unavailable', never zeros or fabricated values."
+  },
+  "resources": {
+    "run_id": "nonzero_1env_seed0_20261231_111232_seed0_env1",
+    "mode": "nonzero_1env_seed0",
+    "num_envs": 1,
+    "seed": 0,
+    "steps_attempted": 780,
+    "max_steps": 780,
+    "total_time_s": 29.18694079798297,
+    "step_time_mean_s": 0.028433909026446203,
+    "step_time_max_s": 0.06068804598180577,
+    "env_steps_per_s": 26.724280745925373,
+    "cpu_process_peak_rss_mb": 7988.78125,
+    "gpu_peak_allocated_mib": 13.1982421875,
+    "gpu_peak_reserved_mib": 26.0,
+    "gpu_mem_get_info_after": [
+      15291711488.0,
+      16752181248.0
+    ],
+    "aborted": false,
+    "abort_reason": null,
+    "safety_terminations_pre780": 0,
+    "early_termination_steps": [],
+    "auto_reset_after_loop_state": {
+      "episode_step_after_last_step": [
+        0
+      ],
+      "last_residual_max_abs_after_last_step": 0.0,
+      "controller_step_idx_after_last_step": [
+        0
+      ],
+      "contact_tracker_has_prev_after_last_step": [
+        false
+      ],
+      "terminal_acc_step_count_after_last_step": [
+        0
+      ]
+    }
+  },
+  "files": {
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1",
+    "diagnostics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/reward_diagnostics_per_env_step.csv",
+    "trajectory_npz": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/trajectory.npz",
+    "episodes_json": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/episodes.json",
+    "episodes_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/episodes.csv",
+    "per_env_21_checks_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/per_env_21_checks.csv",
+    "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/telemetry/metrics_telemetry_iteration.csv",
+    "telemetry_normalizer_long_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/telemetry/normalizer_dims.csv",
+    "contact_slot_audit": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/contact_slot_audit.json",
+    "reward_components_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/reward_components_summary.json",
+    "resources": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/nonzero_1env_seed0_20261231_111232_seed0_env1/resources.json"
+  },
+  "env_metadata": {
+    "gate": "Gate 4.2 integrated ResidualVectorEnv (reward_v1 + canonical contact slots + online terminal checklist)",
+    "num_envs": 1,
+    "seed": 0,
+    "device": "cuda:0",
+    "physics_dt": 0.005,
+    "step_dt": 0.02,
+    "physics_hz": 200.0,
+    "control_hz": 50.0,
+    "max_episode_steps": 780,
+    "friction": 1.0,
+    "actuator_calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+    "weight_n": 7.655135400000001,
+    "weight_n_reward_v1_default": 7.6551,
+    "right_load_bw_pct_formula": "100 * right_fn_newtons / weight_n where weight_n=sum(body_mass)*9.81",
+    "weight_n_diff_rel": 4.62436806843606e-06,
+    "actor_obs_dim": 59,
+    "critic_obs_dim": 78,
+    "action_dim": 14,
+    "residual_scale_rad": 0.01,
+    "action_clip": 1.0,
+    "reward_module": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/reward_v1.py",
+    "reward_module_sha256": "95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03",
+    "contact_slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "contact_slot_geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "terminal_checklist_keys": [
+      "complete_780",
+      "timeout_not_safety_termination",
+      "both_feet_contact_force_final",
+      "com_xy_residual_le_2mm",
+      "roll_pitch_le_3deg_final",
+      "whole_soft_margin_ge_0p03",
+      "hold_left_hip_roll_soft_ge_0p03",
+      "physical_margin_gt_0",
+      "max_torque_ratio_le_0p30",
+      "sat99_count_zero",
+      "other_body_contact_zero",
+      "self_collision_zero",
+      "finite_all_steps",
+      "tilt_max_le_35deg",
+      "slip_left_le_5mm",
+      "slip_right_le_5mm",
+      "no_contact_loss_whole",
+      "no_reimpact_whole",
+      "hold_com_margin_min_ge_0mm",
+      "hold_com_margin_mean_ge_1mm"
+    ],
+    "gate4_frozen_controller_injection": "controller.compute_step(measure, residual_u) -> raw action; env.step unchanged"
+  }
+}

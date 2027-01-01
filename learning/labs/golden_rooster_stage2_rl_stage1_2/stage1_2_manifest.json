@@ -1,0 +1,150 @@
+{
+  "stage": "Stage 1.2 - observability/minibatch diagnostics/phase offline analysis/checkpoint completeness (NO simulation, NO real training, NO production optimizer update, NO resume, NO Stage1.3)",
+  "date": "2026-12-31",
+  "stage_directory": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_2",
+  "git_branch": "golden-rooster-stage1",
+  "head_commit": "e4e40259331de2623381262ff385626ddfae1520",
+  "git_status_porcelain": "",
+  "existing_files_modified": false,
+  "files_sha256": {
+    "STAGE1_2_REPORT.md": "4506825cf0de9bcae0542864c22213f73d7310a0f033224f6f7988647527f02c",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_CORRELATIONS.csv": "075de843f663c22d4ee4f658109789b55d17125a7d573ea0e762521cb121a3cd",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_STATS.csv": "45ce43954f48518428b5242f99f9d4adba77014c5b24dac1dc49ddb36bf84153",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_SUMMARY.json": "cd5c1d99a508543dcfbd7b6586357c73a3140fc22343fba6b52eef914f5fd92b",
+    "analysis/stage1_2_audit.json": "b8be6d88c79aae8855f343fc4622b6e6eabfd298f0e2bdc0dfb399683af9b2dc",
+    "analysis/stage1_2_diagnose_stdout.log": "1ae564a4580786d2af90dfa228b1bcdfdf744f171a2e777428e13cf894a39ecc",
+    "analysis/stage1_2_evidence_after.json": "07c967b33235a561da704f1982dd9b67d0d9a95abaae2040ad73d7f30688a1d0",
+    "analysis/stage1_2_evidence_before.json": "26befdb866c8028ba6f9b9cf17fc40d0fa1034f000959ba8b5d0f3f0df991b1a",
+    "analysis/stage1_2_frozen_tests.log": "750c337a7a35c7b4d196f414e98e900f006f199b0389c7a2459df52248be7c58",
+    "analysis/stage1_2_tests.log": "94cfe69832af0f886962cd7be8a3dc9903f02fc8b2d81a47d9e74f7919fb8b03",
+    "stage1_2_audit.py": "f70374ca91ef12b7453ed60dd8acf309e11f6e5428a6fadd1c3b4172718e4046",
+    "stage1_2_checkpoint.py": "3b16b2ba8864ea7f10ef0c3ab81609a332df5b586100770e5e16e723d9197a1a",
+    "stage1_2_evidence.py": "f6fbae87f51f5d0f8cb14af3cc2755b086f8fab78623fed2d203ed32ea16c560",
+    "stage1_2_integration.py": "735e6b329e78f0b78be297752ba6792b0cd9683cc85a21ccf36369ad27db74b2",
+    "stage1_2_manifest.py": "eb5efea43815beaaf4ea4d3850a72919acb91613372b14e18030f7af85ab458e",
+    "stage1_2_minibatch.py": "9d0114dfdbbfb64887f8d796a513c4ba3e192769f21dc64c2ad71595a374459b",
+    "stage1_2_observability.py": "14caefca0149806cd43c21c3a81e58dfedc18afb06638c01f3475affd1c49ff2",
+    "stage1_2_phase_analysis.py": "dd68f0ea7ad152ca0d3de31fb71e915782f77465348c4463dbb0a15d6ed52357",
+    "tests/test_stage1_2_observability.py": "333614885bd57a39a0abc56020c14954d7c11eaf17a92d69062cad7f1a6d51d9"
+  },
+  "files_size_bytes": {
+    "STAGE1_2_REPORT.md": 55544,
+    "analysis/STAGE1_2_HISTORICAL_PHASE_CORRELATIONS.csv": 4709,
+    "analysis/STAGE1_2_HISTORICAL_PHASE_STATS.csv": 32946,
+    "analysis/STAGE1_2_HISTORICAL_PHASE_SUMMARY.json": 1710,
+    "analysis/stage1_2_audit.json": 25898,
+    "analysis/stage1_2_diagnose_stdout.log": 533,
+    "analysis/stage1_2_evidence_after.json": 10809,
+    "analysis/stage1_2_evidence_before.json": 10809,
+    "analysis/stage1_2_frozen_tests.log": 1326,
+    "analysis/stage1_2_tests.log": 3537,
+    "stage1_2_audit.py": 8034,
+    "stage1_2_checkpoint.py": 35918,
+    "stage1_2_evidence.py": 10844,
+    "stage1_2_integration.py": 9884,
+    "stage1_2_manifest.py": 6327,
+    "stage1_2_minibatch.py": 33012,
+    "stage1_2_observability.py": 22802,
+    "stage1_2_phase_analysis.py": 21706,
+    "tests/test_stage1_2_observability.py": 51028
+  },
+  "required_deliverables": [
+    "STAGE1_2_REPORT.md",
+    "stage1_2_observability.py",
+    "stage1_2_minibatch.py",
+    "stage1_2_checkpoint.py",
+    "stage1_2_phase_analysis.py",
+    "stage1_2_integration.py",
+    "stage1_2_evidence.py",
+    "stage1_2_audit.py",
+    "tests/test_stage1_2_observability.py",
+    "analysis/stage1_2_tests.log",
+    "analysis/stage1_2_frozen_tests.log",
+    "analysis/stage1_2_evidence_before.json",
+    "analysis/stage1_2_evidence_after.json",
+    "analysis/stage1_2_audit.json",
+    "analysis/stage1_2_diagnose_stdout.log",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_STATS.csv",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_CORRELATIONS.csv",
+    "analysis/STAGE1_2_HISTORICAL_PHASE_SUMMARY.json"
+  ],
+  "required_deliverables_present": true,
+  "tests_new_passed": 20,
+  "tests_frozen_passed": 84,
+  "tests_new_log": "analysis/stage1_2_tests.log",
+  "tests_frozen_log": "analysis/stage1_2_frozen_tests.log",
+  "frozen_verification_before": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "head": "e4e40259331de2623381262ff385626ddfae1520",
+    "git_status_porcelain": "",
+    "stage1_1_preserved_ok": true
+  },
+  "frozen_verification_after": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "head": "e4e40259331de2623381262ff385626ddfae1520",
+    "git_status_porcelain": "",
+    "stage1_1_preserved_ok": true
+  },
+  "key_audit": {
+    "stage1_summary_status": "stopped_or_failed",
+    "stage1_stop_reason": {
+      "hard_stop": true,
+      "reasons": [
+        "grad_norm_preclip_hard"
+      ],
+      "completed_iterations": 13,
+      "ppo_update_calls": 13,
+      "optimizer_step_calls": 260
+    },
+    "iteration13_telemetry": {
+      "iteration": 13,
+      "learning_rate_start": 5.062500000000002e-05,
+      "learning_rate_end": 0.0002562890625000001,
+      "approx_kl_mean": 0.01201097717275843,
+      "approx_kl_max": 0.07284770905971527,
+      "value_loss_mean": 1292.5119323730469,
+      "critic_grad_norm_preclip_max": 447.77040265753806,
+      "critic_grad_norm_preclip_mean": 65.04142099251385,
+      "actor_grad_norm_preclip_max": 2.242024245514501,
+      "actor_grad_norm_preclip_mean": 1.9340688834397768,
+      "policy_std_mean": 0.3036828637123108,
+      "learning_rate_changed": true
+    },
+    "stage1_model0_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+    "gate42c_model5_sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+    "stage1_model0_has_adaptive_lr_state": false,
+    "gate42c_model5_has_adaptive_lr_state": false,
+    "gate42c_model5_optimizer_lrs": [
+      0.00017085937500000009
+    ],
+    "historical_phase_b_hold_load_support_r_step_env_means": "0.997709854873473",
+    "historical_phase_b_hold_n_steps": "22"
+  },
+  "frozen_verification_summary": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "stage1_1_preserved_ok": true,
+    "original_21_checks_files": {
+      "evaluator.py": {
+        "manifest": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "actual": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "ok": true
+      },
+      "terminations.py": {
+        "manifest": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "actual": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "ok": true
+      }
+    }
+  },
+  "no_simulation_executed": true,
+  "no_real_ppo_training_executed": true,
+  "no_production_optimizer_update_executed": true,
+  "synthetic_toy_update_equivalence_test_executed_for_task5_only": true,
+  "no_training_resume_executed": true,
+  "no_existing_file_modified": true,
+  "stage1_3_started": false,
+  "stage2_executed": false
+}

@@ -1,0 +1,258 @@
+{
+  "gate": "Stage 1 preflight",
+  "timestamp": "2026-12-31T11:50:09.013974",
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/preflight_check_20261231_114951",
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "git_branch",
+      "passed": true,
+      "details": {
+        "branch": "golden-rooster-stage1"
+      }
+    },
+    {
+      "name": "git_worktree_clean",
+      "passed": true,
+      "details": {
+        "status": ""
+      }
+    },
+    {
+      "name": "run_dir_unique_created",
+      "passed": true,
+      "details": {
+        "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/preflight_check_20261231_114951",
+        "head": "a854558a5d40d8ed293d343445dc80bd51ee295c",
+        "fresh_no_training_artifacts": true
+      }
+    },
+    {
+      "name": "frozen_manifests_files_baseline_smoke_history",
+      "passed": true,
+      "details": {
+        "entries_checked": 463,
+        "manifest_shas": {
+          "gate1": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+          "gate2": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+          "gate3": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+          "gate4": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+          "gate41": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+          "gate42": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+          "gate42c": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a"
+        },
+        "changed": {}
+      }
+    },
+    {
+      "name": "stage1_config_values",
+      "passed": true,
+      "details": {
+        "num_envs": 64,
+        "training_seed": 2001,
+        "eval_seeds": [
+          0,
+          1,
+          2
+        ],
+        "max_iterations": 250,
+        "checkpoint_interval": 50,
+        "eval_interval": 50,
+        "residual_scale_rad": 0.01,
+        "reward_version": "gate41_reward_v1",
+        "ppo_implementation": "rsl_rl_5.0.1",
+        "stage": "stage1_approved_250it"
+      }
+    },
+    {
+      "name": "verified_hyperparams_match_gate42c_stage1_config",
+      "passed": true,
+      "details": {
+        "keys_compared": [
+          "num_envs",
+          "training_seed",
+          "eval_seeds",
+          "max_episode_steps",
+          "num_steps_per_env",
+          "checkpoint_interval",
+          "eval_interval",
+          "residual_scale_rad",
+          "action_clip",
+          "reward_version",
+          "telemetry_enabled",
+          "ppo_implementation",
+          "actor",
+          "critic",
+          "algorithm"
+        ]
+      }
+    },
+    {
+      "name": "train_eval_seed_separated",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "deps_versions",
+      "passed": true,
+      "details": {
+        "rsl_rl": "5.0.1",
+        "torch": "2.9.1+cu128",
+        "mujoco": "3.10.0",
+        "mujoco_warp": "3.8.1",
+        "warp_lang": "1.12.0",
+        "better_actuator_models": "1.0.1",
+        "numpy": "2.4.1"
+      }
+    },
+    {
+      "name": "reward_v1_sha_and_import",
+      "passed": true,
+      "details": {
+        "reward_v1_sha256": "95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03",
+        "env_module": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/residual_vec_env_v42.py"
+      }
+    },
+    {
+      "name": "telemetry_integration_static",
+      "passed": true,
+      "details": {
+        "ppo_telemetry_sha256": "f35c948322d0fda82778079d2ccf8bbb90c491942193e00960cf1b323f3f7b87"
+      }
+    },
+    {
+      "name": "safety_thresholds_and_frozen_sha",
+      "passed": true,
+      "details": {
+        "thresholds": {
+          "TILT_LIMIT_DEG": 35.0,
+          "SOFT_MARGIN_MIN_RAD": 0.03,
+          "PHYSICAL_MARGIN_MIN": 0.0,
+          "B_HOLD_COM_MARGIN_MIN_MM": 0.0,
+          "TORQUE_RATIO_MAX": 0.3,
+          "SAT99_MAX": 0,
+          "SLIP_MAX_MM": 5.0,
+          "REIMPACT_FORCE_FRACTION": 0.05
+        },
+        "terminations_sha256": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6"
+      }
+    },
+    {
+      "name": "independent_evaluator_static_and_gate2_eval",
+      "passed": true,
+      "details": {
+        "eval_script": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/eval_stage1.py",
+        "frozen_baseline_pass_21": true,
+        "eval_metrics_keys": [
+          "com_margin",
+          "contact_loss",
+          "expected_steps",
+          "hover",
+          "official_21",
+          "original_check_note",
+          "pass_21",
+          "reimpact",
+          "return_error",
+          "right_load_bw",
+          "slip",
+          "soft_margin",
+          "step_count",
+          "step_count_matches_expected",
+          "torque_and_saturation"
+        ]
+      }
+    },
+    {
+      "name": "gpu_memory_available",
+      "passed": true,
+      "details": {
+        "device": "NVIDIA RTX A4000",
+        "free_bytes": 15608709120,
+        "total_bytes": 16752181248,
+        "free_mib": 14885.625,
+        "total_mib": 15976.125
+      }
+    },
+    {
+      "name": "no_concurrent_training_process",
+      "passed": true,
+      "details": {
+        "matches": []
+      }
+    },
+    {
+      "name": "real_env_obs_action_shapes",
+      "passed": true,
+      "details": {
+        "actor_shape": [
+          1,
+          59
+        ],
+        "critic_shape": [
+          1,
+          78
+        ],
+        "action_dim": 14
+      }
+    },
+    {
+      "name": "reward_v1_real_step",
+      "passed": true,
+      "details": {
+        "reward_keys": [
+          "reward_total",
+          "reward_load",
+          "reward_peak_single",
+          "reward_peak_roll10",
+          "reward_support_com",
+          "reward_posture",
+          "reward_angvel",
+          "reward_soft_margin",
+          "reward_slip",
+          "reward_torque_sat",
+          "reward_residual_smooth",
+          "reward_return"
+        ],
+        "reward_total": -0.20414787530899048,
+        "slot_valid": 1,
+        "contact_gate": 1,
+        "weight_n": 7.655135400000001,
+        "formula": "100 * right_fn_newtons / weight_n where weight_n=sum(body_mass)*9.81"
+      }
+    },
+    {
+      "name": "normalizer_and_actor_critic",
+      "passed": true,
+      "details": {
+        "actor_obs_norm_dim": 59,
+        "critic_obs_norm_dim": 78,
+        "count": 0,
+        "init_std": 0.3
+      }
+    },
+    {
+      "name": "telemetry_ppo_instantiated_no_update",
+      "passed": true,
+      "details": {
+        "ppo_update_calls": 0,
+        "optimizer_step_calls": 0,
+        "init_policy_std": 0.30000004172325134
+      }
+    },
+    {
+      "name": "checkpoint_save_restore_preflight",
+      "passed": true,
+      "details": {
+        "checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/preflight_check_20261231_114951/preflight/preflight_restore_test.pt",
+        "actor_state_exact": true,
+        "critic_state_exact": true,
+        "optimizer_exact": true,
+        "actor_output_max_abs_diff": 0.0,
+        "note": "preflight save/load only; no optimizer.step/update called"
+      }
+    }
+  ],
+  "git_branch": "golden-rooster-stage1",
+  "git_head": "a854558a5d40d8ed293d343445dc80bd51ee295c",
+  "frozen_assets_all_ok": true
+}

@@ -1,0 +1,68 @@
+{
+  "source_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/logs/metrics_step.csv",
+  "iteration": 13,
+  "steps_in_iteration": 24,
+  "phase_step_counts": {
+    "init": 0,
+    "A_transfer": 0,
+    "A_hold": 0,
+    "B_transfer": 2,
+    "B_hold": 22,
+    "B_return": 0,
+    "A_hold2": 0,
+    "A_return": 0,
+    "center": 0
+  },
+  "phase_map_exact_without_reset": true,
+  "phase_map_notes": [],
+  "sample_count_kind": "step_level_env_mean_rows_not_env_samples",
+  "value_return_advantage": "UNAVAILABLE:rollout_storage_not_saved_in_stage1",
+  "correlation_caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other.",
+  "phase_step_bounds_1based": [
+    {
+      "low": 1,
+      "high": 25,
+      "phase": "init"
+    },
+    {
+      "low": 26,
+      "high": 125,
+      "phase": "A_transfer"
+    },
+    {
+      "low": 126,
+      "high": 140,
+      "phase": "A_hold"
+    },
+    {
+      "low": 141,
+      "high": 290,
+      "phase": "B_transfer"
+    },
+    {
+      "low": 291,
+      "high": 365,
+      "phase": "B_hold"
+    },
+    {
+      "low": 366,
+      "high": 565,
+      "phase": "B_return"
+    },
+    {
+      "low": 566,
+      "high": 580,
+      "phase": "A_hold2"
+    },
+    {
+      "low": 581,
+      "high": 730,
+      "phase": "A_return"
+    },
+    {
+      "low": 731,
+      "high": 780,
+      "phase": "center"
+    }
+  ]
+}

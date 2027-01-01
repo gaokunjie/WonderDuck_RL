@@ -1,0 +1,136 @@
+{
+  "slot_id_layout": {
+    "version": "gate42_canonical_geom_slots_v1",
+    "bits": {
+      "0": "sole_ground",
+      "1": "upper_ground",
+      "2": "sole_other",
+      "3": "upper_other"
+    },
+    "left_geoms": [
+      "left_foot_collision",
+      "left_foot_upper_collision"
+    ],
+    "right_geoms": [
+      "right_foot_collision",
+      "right_foot_upper_collision"
+    ],
+    "secondary_terrain": "terrain",
+    "ordering_invariant": true,
+    "sensor_slot_dependency": false
+  },
+  "geom_ids": {
+    "terrain": 0,
+    "left_foot_collision": 52,
+    "left_foot_upper_collision": 49,
+    "right_foot_collision": 117,
+    "right_foot_upper_collision": 114
+  },
+  "method": "order-invariant canonical semantic geom-pair slots from raw Warp contact.geom/worldid/dim/efc_address; no ContactSensor slot ordering dependency; raw rows filtered by worldid",
+  "probe_1env": {
+    "raw_order_pattern_count": 2,
+    "sensor_slot_patterns": {
+      "left": {
+        "(0, 1, 2)": 2,
+        "(0, 1, 2, 3)": 778
+      },
+      "right": {
+        "(0, 1, 2, 3)": 716,
+        "(0, 1, 2)": 64
+      }
+    },
+    "local_coord_stats": {
+      "left": {
+        "n_contacts": 3118,
+        "min": [
+          -0.008748,
+          -0.019835,
+          -0.021609
+        ],
+        "max": [
+          -0.006277,
+          0.018675,
+          0.02298
+        ],
+        "mean": [
+          -0.007475807889672874,
+          0.0012819294419499777,
+          2.7226427196920345e-05
+        ],
+        "std": [
+          0.0007312013816506883,
+          0.01478731893979941,
+          0.01737172877109592
+        ]
+      },
+      "right": {
+        "n_contacts": 3122,
+        "min": [
+          -0.008614,
+          -0.017911,
+          -0.021486
+        ],
+        "max": [
+          -0.006155,
+          0.019959,
+          0.023246
+        ],
+        "mean": [
+          -0.007764073030108905,
+          -0.0057273619474695735,
+          0.0023329385009609603
+        ],
+        "std": [
+          0.0006324045003521921,
+          0.012758968021063594,
+          0.016092760757922233
+        ]
+      }
+    },
+    "finding": "spatial quadrant/cluster contact slots change hundreds of times during normal contact; geom-pair semantic slots are stable"
+  },
+  "probe_2env_log": "analysis/probe_contact_2env.log",
+  "real_64env_slot_stats": {
+    "steps_total": 49920,
+    "slot_invalid_steps": 0,
+    "mask_pattern_counts": {
+      "L1_R1": 49920
+    },
+    "left_contact_start": 64,
+    "left_contact_end": 0,
+    "left_contact_switch": 0,
+    "right_contact_start": 64,
+    "right_contact_end": 0,
+    "right_contact_switch": 0,
+    "left_reimpact": 0,
+    "right_reimpact": 0,
+    "contact_gate_true_steps": 49920,
+    "contact_gate_true_b_hold_steps": 4800,
+    "b_hold_steps": 4800,
+    "all_slot_valid": true,
+    "normal_contact_mask_stable": true
+  },
+  "nonzero_1env_slot_stats": {
+    "steps_total": 780,
+    "slot_invalid_steps": 0,
+    "mask_pattern_counts": {
+      "L1_R1": 780
+    },
+    "left_contact_start": 1,
+    "left_contact_end": 0,
+    "left_contact_switch": 0,
+    "right_contact_start": 1,
+    "right_contact_end": 0,
+    "right_contact_switch": 0,
+    "left_reimpact": 0,
+    "right_reimpact": 0,
+    "contact_gate_true_steps": 780,
+    "contact_gate_true_b_hold_steps": 75,
+    "b_hold_steps": 75,
+    "all_slot_valid": true,
+    "normal_contact_mask_stable": true
+  },
+  "fail_closed_unit_tests": "tests/test_contact_slots.py: missing/illegal/nonfinite/count-inconsistent => slot_valid False and gate False; contact list/sensor slot permutations invariant",
+  "gate_never_disabled": true,
+  "limitations": "slot mask is geometry-pair semantic presence (4 bits/foot), not persistent individual contact-point identity; spatial point clusters shown unstable; contact start/end/switch/reimpact and counts logged separately"
+}

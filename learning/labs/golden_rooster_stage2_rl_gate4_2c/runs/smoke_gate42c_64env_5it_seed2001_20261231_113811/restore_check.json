@@ -1,0 +1,24 @@
+{
+  "gate": "Gate 4.2C post-smoke restore check",
+  "checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt",
+  "checkpoint_sha256": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+  "iter": 5,
+  "tag": "iter_5",
+  "checkpoint_present": true,
+  "actor_state_exact": true,
+  "critic_state_exact": true,
+  "optimizer_state_exact": true,
+  "normalizer_present_and_loaded": true,
+  "normalizer_count_actor": 7680,
+  "normalizer_count_critic": 7680,
+  "actor_probe_output_max_abs_diff": 0.0,
+  "actor_probe_output_match": true,
+  "rng_state_present": true,
+  "update_counts_in_checkpoint": {
+    "ppo_update_calls": 5,
+    "optimizer_step_calls": 100
+  },
+  "ppo_update_calls_during_restore": 0,
+  "optimizer_steps_during_restore": 0,
+  "restore_ok": true
+}

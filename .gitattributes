@@ -1,3 +1,4 @@
 4[[:space:]]硬件资料/鸭子.stp filter=lfs diff=lfs merge=lfs -text
 2[[:space:]]软件工具/5[[:space:]]模型训练工程包/wonderduck_rl.zip filter=lfs diff=lfs merge=lfs -text
 1.教程资料/1[[:space:]]使用手册.pdf filter=lfs diff=lfs merge=lfs -text
+learning/labs/stage2_baseline/wonderduck_rl_original_package.zip filter=lfs diff=lfs merge=lfs -text

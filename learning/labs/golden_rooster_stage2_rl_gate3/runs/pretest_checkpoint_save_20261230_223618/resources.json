@@ -1,0 +1,16 @@
+{
+  "total_time_s": 0.42445969581604004,
+  "total_collect_time_s": 0.26340651512145996,
+  "total_update_time_s": 0.13933086395263672,
+  "gpu_peak_allocated_mib": 25.47900390625,
+  "gpu_peak_reserved_mib": 32.0,
+  "gpu_util_mean_pct": 7.0,
+  "gpu_util_max_pct": 7.0,
+  "gpu_mem_samples_peak_mib": 1397.0,
+  "gpu_sample_count": 1,
+  "cpu_process_peak_rss_mb": 8106.88671875,
+  "total_env_steps": 16,
+  "env_steps_per_s_overall": 37.69498060172565,
+  "iterations_completed": 2,
+  "start_iteration": 0
+}

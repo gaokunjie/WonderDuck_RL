@@ -1,0 +1,231 @@
+{
+  "gate2_evaluator_tests": {
+    "pass": true,
+    "tests": {
+      "baseline_21_checks_all_pass": {
+        "pass": true,
+        "checks": {
+          "hold_right_load_lt_50pct_bw": true,
+          "hold_left_is_primary_support_gt_50pct": true,
+          "hold_right_foot_in_contact_light": true,
+          "hold_com_margin_mean_ge_1p0mm": true,
+          "hold_com_margin_min_ge_0mm": true,
+          "left_hip_roll_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+          "max_torque_ratio_le_0p30": true,
+          "max_slip_le_5mm": true,
+          "no_other_body_ground_contact": true,
+          "no_self_collision_sensor": true,
+          "no_nan_or_nonfinite": true,
+          "max_tilt_le_35deg": true,
+          "no_actuator_saturation_99": true,
+          "min_physical_margin_gt_0": true,
+          "return_center_y_residual_le_2mm": true,
+          "return_center_x_residual_le_2mm": true,
+          "return_center_roll_le_3deg": true,
+          "return_center_pitch_le_3deg": true,
+          "return_center_both_feet_contact": true
+        }
+      },
+      "baseline_21_checks_match_frozen_summary": {
+        "pass": true,
+        "orig_checks": {
+          "hold_right_load_lt_50pct_bw": true,
+          "hold_left_is_primary_support_gt_50pct": true,
+          "hold_right_foot_in_contact_light": true,
+          "hold_com_margin_mean_ge_1p0mm": true,
+          "hold_com_margin_min_ge_0mm": true,
+          "left_hip_roll_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+          "max_torque_ratio_le_0p30": true,
+          "max_slip_le_5mm": true,
+          "no_other_body_ground_contact": true,
+          "no_self_collision_sensor": true,
+          "no_nan_or_nonfinite": true,
+          "max_tilt_le_35deg": true,
+          "no_actuator_saturation_99": true,
+          "min_physical_margin_gt_0": true,
+          "return_center_y_residual_le_2mm": true,
+          "return_center_x_residual_le_2mm": true,
+          "return_center_roll_le_3deg": true,
+          "return_center_pitch_le_3deg": true,
+          "return_center_both_feet_contact": true
+        },
+        "eval_checks": {
+          "hold_right_load_lt_50pct_bw": true,
+          "hold_left_is_primary_support_gt_50pct": true,
+          "hold_right_foot_in_contact_light": true,
+          "hold_com_margin_mean_ge_1p0mm": true,
+          "hold_com_margin_min_ge_0mm": true,
+          "left_hip_roll_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad": true,
+          "all_joint_soft_margin_ge_0p03rad_whole_run": true,
+          "max_torque_ratio_le_0p30": true,
+          "max_slip_le_5mm": true,
+          "no_other_body_ground_contact": true,
+          "no_self_collision_sensor": true,
+          "no_nan_or_nonfinite": true,
+          "max_tilt_le_35deg": true,
+          "no_actuator_saturation_99": true,
+          "min_physical_margin_gt_0": true,
+          "return_center_y_residual_le_2mm": true,
+          "return_center_x_residual_le_2mm": true,
+          "return_center_roll_le_3deg": true,
+          "return_center_pitch_le_3deg": true,
+          "return_center_both_feet_contact": true
+        }
+      },
+      "baseline_formal_metric_and_separate_outputs": {
+        "pass": true,
+        "right_load_bw": {
+          "mean": 20.337814006348715,
+          "min": 16.472678345155515,
+          "median": 19.033062925370018,
+          "p95": 25.674387009967212,
+          "max": 28.869642460581833,
+          "single_step_peak": 28.869642460581833,
+          "peak_step": 349,
+          "rolling10_peak": 23.265535394704184,
+          "rolling10_window_count": 66,
+          "steps_gt10": 75,
+          "steps_gt12": 75,
+          "steps_gt15": 75,
+          "steps_gt20": 25,
+          "aux_right_share_feet_mean": 20.333784701490647,
+          "aux_right_share_feet_peak": 29.756294600780937
+        },
+        "contact_loss": {
+          "right_missing_steps_whole": 0,
+          "left_missing_steps_whole": 0,
+          "right_missing_steps_hold": 0,
+          "left_missing_steps_hold": 0,
+          "any_loss_whole": false
+        },
+        "hover": {
+          "right_hover_steps_z_gt_2mm_whole": 0,
+          "left_hover_steps_z_gt_2mm_whole": 0,
+          "right_hover_steps_hold": 0,
+          "left_hover_steps_hold": 0,
+          "max_right_z_mm": -0.24,
+          "max_left_z_mm": -0.82
+        },
+        "reimpact": {
+          "count_whole": 0,
+          "steps_whole": [],
+          "count_hold": 0,
+          "steps_hold": []
+        },
+        "com_margin": {
+          "hold_mean_mm": 1.8510533333333339,
+          "hold_min_mm": 1.721,
+          "hold_max_mm": 1.971,
+          "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+        },
+        "slip": {
+          "left_max_mm": 1.85,
+          "right_max_mm": 4.34,
+          "official_threshold_mm": 5.0
+        },
+        "soft_margin": {
+          "hold_min_rad": 0.0357,
+          "whole_min_rad": 0.035,
+          "hold_left_hip_roll_min_rad": 0.0478,
+          "official_threshold_rad": 0.03,
+          "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+        },
+        "torque": {
+          "max_torque_ratio": 0.176,
+          "max_sat99_count": 0.0,
+          "sat99_steps": 0,
+          "threshold_ratio": 0.3
+        },
+        "return_error": {
+          "end_com_x_mm": -9.16,
+          "end_com_y_mm": -0.68,
+          "x_residual_mm": 0.23499999999999943,
+          "y_residual_mm": -0.668,
+          "end_roll_deg": 0.39,
+          "end_pitch_deg": 0.55,
+          "end_left_fn_n": 4.084,
+          "end_right_fn_n": 3.566,
+          "end_left_cnt": 4.0,
+          "end_right_cnt": 4.0,
+          "initial_com_xy_mm": [
+            -9.395,
+            -0.012
+          ]
+        }
+      },
+      "formal_right_load_BW_vs_aux_feet_share": {
+        "pass": true,
+        "formal_bw_mean": 39.18955990124231,
+        "aux_feet_share_mean": 42.85714285714285
+      },
+      "event_detection_hover_loss_reimpact": {
+        "pass": true,
+        "hover": {
+          "right_hover_steps_z_gt_2mm_whole": 1,
+          "left_hover_steps_z_gt_2mm_whole": 0,
+          "right_hover_steps_hold": 1,
+          "left_hover_steps_hold": 0,
+          "max_right_z_mm": 2.5,
+          "max_left_z_mm": 0.0
+        },
+        "contact_loss": {
+          "right_missing_steps_whole": 1,
+          "left_missing_steps_whole": 1,
+          "right_missing_steps_hold": 1,
+          "left_missing_steps_hold": 1,
+          "any_loss_whole": true
+        },
+        "reimpact": {
+          "count_whole": 3,
+          "steps_whole": [
+            7,
+            9,
+            11
+          ],
+          "count_hold": 2,
+          "steps_hold": [
+            7,
+            9
+          ]
+        }
+      },
+      "thresholds_unchanged_fail_closed": {
+        "pass": true,
+        "checks": {
+          "all_joint_soft_margin_ge_0p03rad": false,
+          "all_joint_soft_margin_ge_0p03rad_whole_run": false,
+          "max_torque_ratio_le_0p30": false
+        }
+      }
+    },
+    "official_21_names": [
+      "hold_right_load_lt_50pct_bw",
+      "hold_left_is_primary_support_gt_50pct",
+      "hold_right_foot_in_contact_light",
+      "hold_com_margin_mean_ge_1p0mm",
+      "hold_com_margin_min_ge_0mm",
+      "left_hip_roll_soft_margin_ge_0p03rad",
+      "all_joint_soft_margin_ge_0p03rad",
+      "all_joint_soft_margin_ge_0p03rad_whole_run",
+      "max_torque_ratio_le_0p30",
+      "max_slip_le_5mm",
+      "no_other_body_ground_contact",
+      "no_self_collision_sensor",
+      "no_nan_or_nonfinite",
+      "max_tilt_le_35deg",
+      "no_actuator_saturation_99",
+      "min_physical_margin_gt_0",
+      "return_center_y_residual_le_2mm",
+      "return_center_x_residual_le_2mm",
+      "return_center_roll_le_3deg",
+      "return_center_pitch_le_3deg",
+      "return_center_both_feet_contact"
+    ],
+    "note": "evaluator does not modify original checks or thresholds; formal right_load_BW printed separately from auxiliary feet-share; baseline fixture is read-only."
+  }
+}

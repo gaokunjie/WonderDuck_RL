@@ -1,0 +1,38 @@
+{
+  "run_id": "residual0_1env_seed0_20261231_110836_seed0_env1",
+  "mode": "residual0_1env_seed0",
+  "num_envs": 1,
+  "seed": 0,
+  "steps_attempted": 780,
+  "max_steps": 780,
+  "total_time_s": 28.82882975199027,
+  "step_time_mean_s": 0.027902097766472695,
+  "step_time_max_s": 0.0600801820110064,
+  "env_steps_per_s": 27.056249133600392,
+  "cpu_process_peak_rss_mb": 7996.71484375,
+  "gpu_peak_allocated_mib": 13.1982421875,
+  "gpu_peak_reserved_mib": 26.0,
+  "gpu_mem_get_info_after": [
+    15277555712.0,
+    16752181248.0
+  ],
+  "aborted": false,
+  "abort_reason": null,
+  "safety_terminations_pre780": 0,
+  "early_termination_steps": [],
+  "auto_reset_after_loop_state": {
+    "episode_step_after_last_step": [
+      0
+    ],
+    "last_residual_max_abs_after_last_step": 0.0,
+    "controller_step_idx_after_last_step": [
+      0
+    ],
+    "contact_tracker_has_prev_after_last_step": [
+      false
+    ],
+    "terminal_acc_step_count_after_last_step": [
+      0
+    ]
+  }
+}

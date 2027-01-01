@@ -1,0 +1,29 @@
+# GATE41_RISK_REGISTER
+
+日期：2026-12-30  
+Gate：Gate 4.1（T15 Reward v1 / telemetry / 离线验证风险登记；**仅代码/测试/离线分析，未启动训练或仿真**）  
+项目目录：`learning/labs/golden_rooster_stage2_rl_gate4_1/`
+
+> 证据分级：**A** 已由测试/代码/证据快照证明；**B** 现有数据观察；**C** 未验证假设；**D** 未批准的控制/集成建议。  
+> 本登记中的缓解措施不改变冻结基线、BAM 校准、官方任务、原始21 checks、安全终止阈值、Gate1–4 文件；任何未来训练需另行批准。
+
+| ID | 风险 | 证据/分级 | 影响 | 检测/验证办法 | 缓解/前置条件（D未批准） | 状态 |
+|---|---|---|---|---|---|---|
+| R41-1 | Reward v1 新参数未训练验证：load band slope ±0.5/pp、rolling scale2/weight0.5、slip barrier 3.75mm/权1.5/2.0、support/posture 权重均 D 初选；基线 B_hold 新 rolling 均值 -2.148 比旧 -1.204 更强，all total 2.166→0.042 尺度变化大 | **A** 公式/离线表 + **B** 基线/model10 replay；**C** 训练效果未知 | 可能学习过慢/过保守/过强惩罚高负载、探索不足、reward 与 value loss 尺度不匹配；也可能仍无法进 T15 band | 单元测试/12案例已过；未来受控训练逐组件日志、KL/grad/value/EV、独立3seed eval；不把离线数值当成功 | 若获批训练，分段预算/每段审计/早停；参数调整需单独审计批准，不放宽21 checks/安全阈值 | OPEN |
+| R41-2 | Contact slot mask 日志缺失：既有 Gate1 trace/eval rows 无 slot bitmask；Gate3 env frozen logger 未记录；离线 replay 只能 `enforce_slot_stability=False` | **A** 字段检查/离线JSON flag `slot_stability_checked=False`；**C** 真实T15槽切换频率未知 | 若未来训练集成时直接 `enforce_slot_stability=True` 但没记录 mask，gate fail-closed 导致 load/support 正奖励恒0，学习瘫痪；若关掉槽检查则接触切换漏洞回归 | Gate 单测覆盖缺mask fail-closed/槽切换；未来新 env logger 必须记录 left/right current+prev slot mask；预检测 gate true率 | 集成到未来独立 trainer/env 前必须新增 slot mask 日志并做预检；离线已有数据不反推/不伪造槽mask | OPEN（训练前阻塞项 D） |
+| R41-3 | TelemetryPPO 复制 rsl_rl 5.0.1 update 逻辑，未来版本升级/配置改变可能漂移或数学不一致；仅对 non-recurrent/单设备/no-RND/no-symmetry 支持 | **A** fixed/adaptive synthetic test state diff0.0/loss<1e-12；**C** 真实 T15 多 seed 长训未跑 | 若 rsl_rl 升级/启用不支持特性，可能抛 NotImplemented 或未经测试路径；若复制代码失步可能训练数学变化 | 保持 rsl_rst 5.0.1 pin；每次改动/升级重跑 math-invariance test；不支持配置显式失败；训练前做一次 synthetic preflight 与 telemetry 检查 | 未来集成只改新独立 trainer，不改 Gate3 frozen runner；把 invariance test 作为 gate；必要时应重构为更小侵入 hook 并重审 | CONTROLLED（当前 pin 下 A 通过；升级风险 OPEN） |
+| R41-4 | Normalizer phase 统计/分类误判：未访问 phase std=0、已访问恒定 phase std=0、非phase常量/低方差、count 期望受 resume/环境数影响 | **A** 单测（未访问phase不误报、NaN告警）/ Gate4 smoke 观察；**C** 长训分布未知 | 错误告警导致不必要的 pause/hard stop，或漏掉真实 normalizer 崩溃 | per-dim CSV/normalizer_dims.csv；`min_std_nonphase`/`min_std_excluding_unvisited_phase`；显式 visited_phases；count 每 update 核对 +64*24；checkpoint normalizer exact 恢复 | 停止规则按新口径读字段；T15 前集成 env phase visits tracker；阶段阈值仅 D 建议，不自动停/不自动改 | OPEN |
+| R41-5 | 停止规则阈值全部未训练验证：KL0.03/0.10、grad10/100、std0.05/1.0、value2000/10000、entropy2.5/4.0、safety5%/10%、退化1pp/5pp、无改善0.2pp 等均为工程建议 | **A** 规则复核/日志口径明确；**B** smoke 10iter 尺度参考；**C** 真实T15 曲线未知 | 过紧导致频繁 pause/误停；过松导致过晚停止/安全/退化未及时拦截 | synthetic 测试验证字段/口径，不验证阈值；未来真实 T15 监控曲线审计；保持官方安全/eval硬停止优先 | 全部维持 D 临时建议；任何阈值调整仅影响监控且需人工审阅/记录；不得放宽官方 checks；本阶段不宣称任何阈值已验证 | OPEN |
+| R41-6 | 新 reward 可能改变行为倾向/导致 reward hacking：band 高负载惩罚强、peak 负项在 hover 时消失、rolling 只 B_hold、contact gate 只 block 正项、slip 近界陡增可能鼓励停在4.5mm以下/减少尝试；posture降温可能影响过渡姿态 | **A** 公式/单测、**B** 12合成案例方向符合设计；**C** 策略真实利用未知 | 学不会完整780、牺牲过渡姿态/接触质量、反复碰到 gate/滑移边界、T15 仍未达标或过拟合评估 | 未来训练逐组件日志+独立eval全21 checks/hover/reimpact/slip/COM/return；离线合成案例验证单漏洞但非策略搜索 | 以评估原21 checks/T15 gate为准；若训练表现异常再单独审计 reward，不临时改阈值或删安全；保持所有历史失败 | OPEN |
+| R41-7 | Terminal checklist 与 evaluator 原21 checks 口径漂移：20项训练侧累加器需与 Gate2 frozen evaluator 的 whole/hold 窗口、force阈值、step1 reimpact屏蔽、soft/slip/COM定义、舍入一致；本阶段只离线近似计算 | **A** fail-closed 单元测试/案例11；**C** 在线累加器尚未实现/未与 evaluator 对拍 | 训练给 bonus 但 evaluator 判失败（或反之），训练 reward 与正式验收不一致 | 未来集成时逐项定义对照+Gates原始21 checks实现测试；训练/评估分离由 evaluator 独立权威判定；terminal bonus 不作为验收 | 不每步跑完整 evaluator；实现廉价在线累加器并在批准训练前做离线/一小步对拍测试；若无法证明一致，降低/禁用 bonus 而非放宽 checks | OPEN（训练前需实现/测试） |
+| R41-8 | 离线验证 proxy/数据限制被误读：model10 eval rows 缺 angvel/residual u/per-joint soft；旧 reward 比较 synth safe_mask=true；旧/new 绝对 total 与 Gate4 audit 不同（proxy soft）；12案例是字段修改非动力学仿真 | **A** JSON/报告明确标注；**B** 基线与 model10 replay；**C** 若误用会高估结论 | 把离线 replay 当训练/验收证据；误读 absolute total 或 gate true（槽检查关闭） | 报告显式限制/字段 proxy 标注；JSON flag；测试断言 slot_checks false；不将 model10 当 T15 证据 | 所有未来结论以真实独立 eval/训练为准；保持离线脚本只读、不改阈值；proxy 数据不用于验收 | CONTROLLED/说明已标注 |
+| R41-9 | Reward/telemetry 尚未接入实际环境/训练代码：Gate3 frozen env `ResidualVectorEnv` 仍调用旧 Gate2 rewards（未改），新 reward_v1 只有离线独立实现；TelemetryPPO 独立未集成 Gate3 trainer | **A** 代码隔离/测试；**C** 集成行为未验证 | 若误以为 Gate4.1 已改变训练行为而直接启动旧 Gate3 配置，T15 仍用旧冲突 reward/缺 telemetry；或直接改 frozen 文件违背保护 | 源码隔离测试；manifest/报告明确“新候选未集成”；未来新独立 trainer/env 版本化集成+Cfg/回归测试 | 任何训练启动前必须先完成并审计新独立集成（不改 frozen Gate1–4），获取批准；当前无训练授权 | OPEN（训练前阻塞项 D） |
+| R41-10 | 新 reward/telemetry 未经过真实 T15 训练/多 seed 评估：T15 是否可达、3 seeds 14–16%、peak<20%、21 checks、安全率、EV/value loss、资源预算均未知 | **A** 本阶段无训练；**B** smoke 10iter 仅历史参考；**C** 全部训练效果未知 | 过早宣称有效或盲目扩预算；训练时间/资源超预期 | 未来经批准的受控分段训练（64 env, seeds0/1/2 eval, 分段审批, hard stop），保留所有日志/失败；不得自动续期/T12/T10/真机 | 维持 Gate4 训练协议分段/预算上限/独立评估/停止规则（均可再审计）；本阶段结束即停 | OPEN（C 未验证） |
+| R41-11 | 训练/评估/历史保护与并发：误改 Gate1–4 证据、覆盖历史 checkpoint/run、同时超过3进程或 T15 多于1训练进程、用训练 reward 替代正式验收、eval 与训练耦合 | **A** 本阶段 before/after 100文件+4 frozen 全一致、git clean、无训练/仿真进程；**D** 未来执行约束 | 证据不可追溯、安全问题被掩盖、OOM/资源污染 | `gate41_evidence.py`/`tests/test_frozen_sha_regression.py`；未来启动前/后校验 SHA、ps/nvidia-smi、独立 eval fresh worker seeds0/1/2、保留失败 | 任何未来阶段先校验冻结 SHA；进程数硬上限3且训练仅1；eval独立顺序；不覆盖历史；失败/停止写记录 | CONTROLLED（当前 A；未来执行需保持） |
+| R41-12 | Git/文档提交范围：Gate4.1 新文件在独立 lab 目录，只有项目 docs 摘要进入 git commit；若误把大文件/新代码提交到 repo 或改冻结文件，会破坏约定 | **A** commit `dfed7da` 仅 1 docs 文件9行；git clean；新目录未覆盖 Gate1–4 | 仓库污染/基线漂移 | `git show --stat`、`git status`、manifest 文件清单/SHA；冻结 SHA 测试 | 保持独立目录 deliverables 与 git docs summary 分离；如用户要单独保存/提交新代码另行指导；不清理历史 | CONTROLLED（A） |
+
+## 优先级总结
+
+- **高（任何未来训练前必须解决/批准）**：R41-2（slot mask 日志与 gate 集成）、R41-9（reward_v1/telemetry 尚未接入新独立 trainer/env）、R41-7（terminal checklist 在线累加器对拍）、R41-1/R41-5/R41-6/R41-10（参数/阈值/行为/效果未验证）。
+- **中（工程/流程控制）**：R41-3（rsl_rl version pin/math invariance）、R41-4（normalizer 分类字段/阈值）、R41-8（离线 proxy 解释）、R41-11/R41-12（冻结保护/并发/历史/提交范围）。
+- **当前状态**：Gate4.1 仅离线/单测完成；以上 OPEN 项不阻塞本阶段交付，但在获得明确训练批准并完成前置集成前**不得启动任何训练/仿真/64env smoke/真机**。

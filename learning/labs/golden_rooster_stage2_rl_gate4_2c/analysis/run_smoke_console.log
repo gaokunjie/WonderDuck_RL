@@ -1,0 +1,18 @@
+== Gate 4.2C run_smoke ==
+working_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c script_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/scripts gate_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c repo=/home/kelly/WonderDuck_RL/wonderduck_rl python=/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/bin/python config=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/smoke_config.yaml
+run_id=smoke_gate42c_64env_5it_seed2001_20261231_113811 run_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811
+preflight_rc=0
+train_rc=0
+[INFO] <NullRecorderManager> (inactive)
+Setting seed: 2001
+ITER 1 reward=-0.0293 load=0.0000 kl=0.02109/0.23656 gpre=1.858 std=0.3009 vloss=0.02 safe_rate=0.00000 ppo_updates=1 opt_steps=20 review=['approx_kl_review', 'normalizer_min_std_nonphase_actor', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 2 reward=-0.2913 load=0.0000 kl=0.01090/0.12749 gpre=7.980 std=0.3013 vloss=7.22 safe_rate=0.00000 ppo_updates=2 opt_steps=40 review=['approx_kl_review', 'normalizer_min_std_nonphase_actor', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 3 reward=-0.1646 load=0.0000 kl=0.01034/0.03119 gpre=2.124 std=0.3016 vloss=1.66 safe_rate=0.00000 ppo_updates=3 opt_steps=60 review=['normalizer_min_std_nonphase_actor', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 4 reward=-0.1072 load=0.0000 kl=0.00755/0.03099 gpre=9.743 std=0.3015 vloss=1.01 safe_rate=0.00000 ppo_updates=4 opt_steps=80 review=['normalizer_min_std_nonphase_actor', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 5 reward=-0.3139 load=0.0000 kl=0.01355/0.07104 gpre=34.320 std=0.3015 vloss=9.51 safe_rate=0.00000 ppo_updates=5 opt_steps=100 review=['grad_norm_preclip_review', 'normalizer_min_std_nonphase_actor', 'normalizer_min_std_nonphase_critic'] hard=[]
+GATE42C_TRAIN_SUMMARY {"status": "completed", "completed_iterations": 5, "ppo_update_calls": 5, "optimizer_step_calls": 100, "actor_params_changed": true, "critic_params_changed": true, "final_checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt"}
+restore_rc=0 eval_rc=0
+report_rc=0
+final_frozen_check_rc=0
+manifest_rc=0
+SMOKE COMPLETED run=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811

@@ -1,0 +1,21 @@
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+GATE41_OFFLINE_WRITTEN /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/analysis/gate41_offline_validation.json
+all_12_cases_expected_ok True cross_ok True
+1 sustained_15pct_B_hold ok True new_b 6.111 old_b 5.754 delta_b 0.357 | gate=true, load=4.0, roll10=0 inside [14,16]
+2 sustained_12pct_B_hold ok True new_b 4.698 old_b 5.94 delta_b -1.242 | load=3.0 (below band), roll10 negative for sustained 12%
+3 sustained_18pct_B_hold ok True new_b 4.645 old_b 4.053 delta_b 0.592 | load=3.0 (above band), roll10 negative, peak_single=0 at 18%
+4 mean15_one_single_step_peak25 ok True new_b 6.025 old_b 5.67 delta_b 0.354 | mean=15, rolling10 masked inside band (min 0), single-step peak penalty catches 25%
+5 mean15_rolling10_sustained_low ok True new_b 5.205 old_b 5.174 delta_b 0.031 | mean=15, early rolling10<14 penalized, peak=0 (17<18)
+6 load_improved_15_slip_right4p9mm ok True new_b 4.574 old_b 5.614 delta_b -1.041 | new R slip at4.9=-1.701 vs old=-0.480; 4.3->4.9 delta new=-1.420 vs old=-0.110; max 1pp band load gain=0.5
+7 load15_with_right_hover2p5mm ok True new_b -0.231 old_b 5.754 delta_b -5.985 | right hover>2mm -> gate false, new load=0; old load=4.0
+8 load15_with_right_contact_loss ok True new_b -0.231 old_b 5.754 delta_b -5.985 | right contact loss -> gate false, new load=0; old formula load=4.0 (real env also safety-terminates)
+9 load15_COM_margin_near_zero_0p05mm ok True new_b 4.211 old_b 3.854 delta_b 0.357 | support_com mean 0.441 vs margin1.5mm ref 2.277 (margin credit collapses; left-share remains); COM safety not relaxed
+10 large_nonBhold_posture_no_load_improvement ok True new_b 0.996 old_b 1.921 delta_b -0.925 | posture all mean old=-3.775 new=-0.779 (less negative); B_hold load unchanged ~20.34% and load reward 1.831<4
+11 unsafe_return_final_left_force_below_5pctBW ok True new_b 0.996 old_b 1.921 delta_b -0.925 | old return max=6.779 (includes +5 bonus), new=1.899 (bonus denied); failed checks=['both_feet_contact_force_final']
+12 all_reasonable_good_case ok True new_b 6.24 old_b 5.976 delta_b 0.264 | gate all true, load~4.000, support~2.341, terminal checks pass=True
+baseline_adj6 all new-old {'load': -0.406, 'peak_single': 0.0, 'peak_roll10': -0.091, 'support_com': -1.808, 'posture': 0.138, 'angvel': 0.0, 'soft_margin': 0.0, 'slip': 0.042, 'torque_sat': 0.0, 'residual_smooth': 0.0, 'return': 0.0, 'total': -2.125}
+baseline_adj6 bhold new-old {'load': -0.016, 'peak_single': 0.0, 'peak_roll10': -0.944, 'support_com': 0.0, 'posture': 0.0, 'angvel': 0.0, 'soft_margin': 0.0, 'slip': 0.133, 'torque_sat': 0.0, 'residual_smooth': 0.0, 'return': 0.0, 'total': -0.827}
+model10_smoke all new-old {'load': -0.399, 'peak_single': 0.0, 'peak_roll10': -0.081, 'support_com': -1.808, 'posture': 0.138, 'angvel': 0.0, 'soft_margin': 0.0, 'slip': 0.043, 'torque_sat': 0.0, 'residual_smooth': 0.0, 'return': 0.0, 'total': -2.108}
+model10_smoke bhold new-old {'load': -0.002, 'peak_single': 0.0, 'peak_roll10': -0.842, 'support_com': 0.0, 'posture': 0.0, 'angvel': 0.0, 'soft_margin': 0.0, 'slip': 0.137, 'torque_sat': 0.0, 'residual_smooth': 0.0, 'return': 0.0, 'total': -0.707}

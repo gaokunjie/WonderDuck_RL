@@ -1,0 +1,53 @@
+{
+ "pose": [
+  -0.08693,
+  0.32704,
+  -0.14945,
+  0.42678,
+  0.54557,
+  0.33372,
+  0.12005,
+  0.4,
+  0.1736,
+  0.17733,
+  0.57187,
+  0.23797,
+  -0.0654,
+  -0.48922
+ ],
+ "ctrl": [
+  -0.15357,
+  2.7869,
+  0.93141,
+  1.84083
+ ],
+ "metrics": {
+  "margin_mean_mm": 3.81214,
+  "margin_min_mm": 3.79832,
+  "lhr_soft_min": 0.05913,
+  "lhr_soft_mean": 0.05939,
+  "soft_min_all": 0.05913,
+  "soft_min_tail": 0.05913,
+  "left_fn_mean": 6.34971,
+  "right_fn_mean": 1.31372,
+  "right_share_pct_mean": 17.14271,
+  "right_cnt_min": 4.0,
+  "left_cnt_min": 4.0,
+  "lhr_err_mean": 0.00974,
+  "max_err_mean": 0.05472,
+  "tilt_max": 24.63744,
+  "ratio_max": 0.14852,
+  "other_max": 0.0,
+  "self_max": 0.0,
+  "phys_min_all": 0.11511,
+  "finite": true,
+  "com_y_mean_mm": 28.12941,
+  "com_x_mean_mm": -13.09422,
+  "max_slip_left_mm": 1.31083,
+  "max_slip_right_mm": 0.6882,
+  "foot_tilt_left_deg": 1.38084,
+  "foot_tilt_right_deg": 4.61193,
+  "feasible": true,
+  "score": 1001.33086
+ }
+}

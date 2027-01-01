@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-12-31T11:51:11.524703",
+  "gate": "Stage 1 evidence snapshot",
+  "branch": "golden-rooster-stage1",
+  "head": "a854558a5d40d8ed293d343445dc80bd51ee295c",
+  "git_status_porcelain": "",
+  "frozen_assets_all_ok": true,
+  "manifest_file_entries_checked": 463,
+  "manifests": {
+    "gate1": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl/analysis/gate1_manifest.json",
+      "manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+      "expected_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+      "manifest_matches_expected": true,
+      "files_checked": 12,
+      "files_changed": []
+    },
+    "gate2": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate2/gate2_manifest.json",
+      "manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+      "expected_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+      "manifest_matches_expected": true,
+      "files_checked": 35,
+      "files_changed": []
+    },
+    "gate3": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate3_manifest.json",
+      "manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+      "expected_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+      "manifest_matches_expected": true,
+      "files_checked": 42,
+      "files_changed": []
+    },
+    "gate4": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate4_manifest.json",
+      "manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+      "expected_manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+      "manifest_matches_expected": true,
+      "files_checked": 11,
+      "files_changed": []
+    },
+    "gate41": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/gate41_manifest.json",
+      "manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+      "expected_manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+      "manifest_matches_expected": true,
+      "files_checked": 25,
+      "files_changed": []
+    },
+    "gate42": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/gate42_manifest.json",
+      "manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+      "expected_manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+      "manifest_matches_expected": true,
+      "files_checked": 246,
+      "files_changed": []
+    },
+    "gate42c": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/gate42c_manifest.json",
+      "manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+      "expected_manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+      "manifest_matches_expected": true,
+      "files_checked": 92,
+      "files_changed": []
+    }
+  },
+  "frozen_baseline": {
+    "controller_robust.py": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/controller_robust.py",
+      "expected": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+      "actual": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+      "ok": true
+    },
+    "target_trimmed_small4_adj6.json": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/target_trimmed_small4_adj6.json",
+      "expected": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+      "actual": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+      "ok": true
+    },
+    "ff_b_trimmed_small4.json": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/ff_b_trimmed_small4.json",
+      "expected": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+      "actual": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+      "ok": true
+    },
+    "wonderduck.json": {
+      "path": "/home/kelly/WonderDuck_RL/wonderduck_rl/src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+      "expected": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+      "actual": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+      "ok": true
+    }
+  },
+  "smoke_artifacts": {
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": {
+      "expected": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+      "actual": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+      "ok": true
+    },
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": {
+      "expected": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+      "actual": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+      "ok": true
+    },
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/analysis/eval_smoke_model10.json": {
+      "expected": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+      "actual": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+      "ok": true
+    },
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt": {
+      "expected": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "actual": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+      "ok": true
+    }
+  },
+  "historical_artifacts_present": {
+    "gate3_smoke_run_dir_exists": true,
+    "gate1_original_seed0_trace_exists": true,
+    "lm1b_repro_seed0_exists": true,
+    "gate42_main_run_exists": true,
+    "gate42c_smoke_run_exists": true,
+    "gate42_evals_preserve": true
+  },
+  "training_or_sim_process_scan": {
+    "matches": []
+  }
+}

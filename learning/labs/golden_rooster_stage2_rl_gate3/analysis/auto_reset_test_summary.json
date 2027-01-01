@@ -1,0 +1,171 @@
+{
+  "gate3_env_auto_reset_tests": {
+    "pass": true,
+    "envs_tested": 3,
+    "timeout_steps": 780,
+    "tests": {
+      "initial_contract": {
+        "pass": true,
+        "actor_shape": [
+          3,
+          59
+        ],
+        "critic_shape": [
+          3,
+          78
+        ],
+        "phase_init_onehot": true
+      },
+      "normal_steps_and_last_residual_obs": {
+        "pass": true,
+        "step_idx": [
+          20,
+          20,
+          20
+        ],
+        "episode_step": [
+          20,
+          20,
+          20
+        ],
+        "last_residual_nonzero": true
+      },
+      "desynchronized_safety_vs_timeout_reset": {
+        "pass": true,
+        "checks": {
+          "env0_safety_terminated": true,
+          "env1_timeout_not_safety": true,
+          "env2_not_done": true,
+          "env0_reset_clean": true,
+          "env1_reset_clean": true,
+          "env2_untouched_by_resets": true,
+          "completed_episode_records": true
+        },
+        "done": [
+          1,
+          1,
+          0
+        ],
+        "time_outs": [
+          false,
+          true,
+          false
+        ],
+        "reasons": [
+          [
+            "unexpected_contact_loss",
+            "soft_margin_lt_0p03rad",
+            "slip_gt_5mm"
+          ],
+          [
+            "time_out_780"
+          ],
+          []
+        ],
+        "completed_episodes": [
+          {
+            "env_id": 0,
+            "episode_length": 21,
+            "terminated": true,
+            "truncated": false,
+            "time_out": false,
+            "reasons": [
+              "unexpected_contact_loss",
+              "soft_margin_lt_0p03rad",
+              "slip_gt_5mm"
+            ],
+            "episode_reward": 18.170377731323242,
+            "right_load_bw_mean_Bhold": 0.0,
+            "right_load_bw_peak_Bhold": 0.0,
+            "rolling10_peak_Bhold": 0.0,
+            "steps_gt15": 0,
+            "b_hold_steps": 0,
+            "com_margin_mean_mm": -24.563037872314453,
+            "com_margin_min_mm": -24.77157974243164,
+            "slip_left_max_mm": 42.038387298583984,
+            "slip_right_max_mm": 0.36454465985298157,
+            "soft_min_mm_rad": -0.004700422286987305,
+            "torque_ratio_max": 0.10448845475912094,
+            "sat99_sum": 0.0,
+            "residual_magnitude_mean": 0.2380952388048172,
+            "residual_magnitude_max": 0.25,
+            "residual_smoothness_mean": 0.0059523810632526875,
+            "termination_reasons": [
+              "unexpected_contact_loss",
+              "soft_margin_lt_0p03rad",
+              "slip_gt_5mm"
+            ],
+            "reward_load": 0.0,
+            "reward_peak_single": 0.0,
+            "reward_peak_roll10": 0.0,
+            "reward_support_com": 40.0,
+            "reward_posture": 0.0,
+            "reward_angvel": -0.20268703997135162,
+            "reward_soft_margin": -0.33223381638526917,
+            "reward_slip": -21.282197952270508,
+            "reward_torque_sat": 0.0,
+            "reward_residual_smooth": -0.012500000186264515,
+            "reward_return": 0.0
+          },
+          {
+            "env_id": 1,
+            "episode_length": 780,
+            "terminated": false,
+            "truncated": true,
+            "time_out": true,
+            "reasons": [
+              "time_out_780"
+            ],
+            "episode_reward": 41.83123016357422,
+            "right_load_bw_mean_Bhold": 0.0,
+            "right_load_bw_peak_Bhold": 0.0,
+            "rolling10_peak_Bhold": 0.0,
+            "steps_gt15": 0,
+            "b_hold_steps": 0,
+            "com_margin_mean_mm": -0.6652141809463501,
+            "com_margin_min_mm": -24.776010513305664,
+            "slip_left_max_mm": 0.4339378774166107,
+            "slip_right_max_mm": 0.4167848527431488,
+            "soft_min_mm_rad": 0.2670031487941742,
+            "torque_ratio_max": 0.12690989673137665,
+            "sat99_sum": 0.0,
+            "residual_magnitude_mean": 0.006410256493836641,
+            "residual_magnitude_max": 0.25,
+            "residual_smoothness_mean": 0.0059523810632526875,
+            "termination_reasons": [
+              "time_out_780"
+            ],
+            "reward_load": 0.0,
+            "reward_peak_single": 0.0,
+            "reward_peak_roll10": 0.0,
+            "reward_support_com": 42.0,
+            "reward_posture": 0.0,
+            "reward_angvel": -0.056554947048425674,
+            "reward_soft_margin": 0.0,
+            "reward_slip": -0.099711574614048,
+            "reward_torque_sat": 0.0,
+            "reward_residual_smooth": -0.012500000186264515,
+            "reward_return": 0.0
+          }
+        ]
+      },
+      "reset_subset_does_not_mutate_other_env_measurements": {
+        "pass": true,
+        "untouched_env1_env2_rows": true,
+        "qpos_qvel_unchanged": true,
+        "controller_state_unchanged": true,
+        "last_residual_unchanged": true
+      },
+      "natural_780_step_timeout_all_envs": {
+        "done_at_780_all": true,
+        "time_outs_true_all": true,
+        "no_safety_termination": true,
+        "post_timeout_reset_clean": true,
+        "completed_3_episodes_len780_timeout": true,
+        "completed_episode_count": 3,
+        "pass": true
+      }
+    },
+    "note": "Terminated safety vs truncated timeout handled separately; extras['time_outs'] is True only for truncated; all done envs reset independently and last_residual cleared only for done envs; normal 780 timeout does not count as fall/safety termination."
+  }
+}

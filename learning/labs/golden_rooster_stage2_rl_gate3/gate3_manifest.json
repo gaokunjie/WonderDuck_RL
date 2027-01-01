@@ -1,0 +1,412 @@
+{
+  "gate": "Gate 3 - independent residual PPO minimal training system, protocol audit and single 64-env x 10-iteration smoke",
+  "date": "2026-12-30",
+  "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "baseline_branch": "golden-rooster-stage1",
+  "gate1_docs_git_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a",
+  "gate2_docs_git_commit": "45da33c7b7395bc866ed80260bf564180936afa6",
+  "gate3_docs_git_commit": "a3f2fe8bb589c68ea531aee311787f15e7e5cc18",
+  "gate1_gate2_unchanged": true,
+  "gate1_gate2_verification": {
+    "before_file": "analysis/gate1_gate2_sha_before.json",
+    "after_file": "analysis/gate1_gate2_sha_after.json",
+    "pass": true,
+    "sets": {
+      "gate1": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl/analysis/gate1_manifest.json",
+        "manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+        "files_checked": 16,
+        "all_ok": true
+      },
+      "gate2": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate2/gate2_manifest.json",
+        "manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+        "files_checked": 39,
+        "all_ok": true
+      }
+    }
+  },
+  "files_sha256": {
+    "eval_residual.py": "081c426ca6035a18da816950524b776f9d021f4b431b45a14f7f956783b330d4",
+    "gate3_common.py": "0b743ec87cf073611a22b3ea13bb6b67d6392d8ad47da7bfdd1da379cf9d5bd5",
+    "residual_trainer.py": "b249f2f3c915e6dc025337e69b17c6d25c542f0242bb15500fec2a0faec2d53f",
+    "residual_vec_env.py": "aa279bd6583346d4550e06945e57ba109d112087b76192350a508c29f8a2f4d1",
+    "train_residual_ppo.py": "cac267e148befe526f71787d51e993ff42ff04f6ee30387929264663de473164",
+    "tests/checkpoint_worker.py": "4144ab0980d0bd79283449686fae619d16be1dceef1594a7021b9cb8e4a25ede",
+    "tests/test_checkpoint_resume.py": "4751bb8df904d2d3307b3a250fe8ffd45b6d0583e06cf208b8b11330ac00d21f",
+    "tests/test_env_auto_reset.py": "efdba54a970c86682d3173a9bcbc7e59325562ae24c97bb7fc30c888f2a4f566",
+    "tests/test_env_contract_64.py": "77ac0a33adffa42342e8ad2df89f8d3e49971d884f0e8ca6b58fbe431301b1e2",
+    "tests/test_eval_interface.py": "d8233b5053e5c7c0b60b6173f6ae765f64a2f871a52753673e3fb78bb5007add",
+    "tests/test_ppo_config_audit.py": "f4af24fec9f9f1fd5eb259540265dab30a229ad9fc528537d659d1934806f774",
+    "tests/test_timeout_bootstrap.py": "3dd3256c293e0780dbb6825e91c2bf55b2b61dd1174901ff154874673fdf93e0",
+    "AUTO_RESET_TEST_REPORT.md": "bc7ed2909e27b23635a86b05648b4e9893b350f247f85999c6b16fe78070324c",
+    "CHECKPOINT_RESUME_REPORT.md": "600bd5a8efbe95dff5b456147bba9b18c7f7fd855b47ba805fe5b05a65709722",
+    "PPO_CONFIG_AUDIT.md": "9e0e9f667137313bb1294622d231c69328a45bff2e0a3a8ae558d36ec7ffe4e0",
+    "SMOKE_TEST_REPORT.md": "50c8c644671d03e25199ebe1f397a620853d31412666302d64e40d03e93a9e45",
+    "TRAINING_SYSTEM_REPORT.md": "7a95e54e3234aaeaaf0eb631a6ed122909d26920be8c2988ae21e917314dd13c",
+    "analysis/auto_reset_test_summary.json": "a105f04f2a683f0975513da2e4a94742a0f8a5098f9235be40dffd8e359bfc49",
+    "analysis/checkpoint_resume_20261230_223343.json": "91a1880d037aca8b65058a9dadc5a9931c841753e0ef19a85ca37fb196acced7",
+    "analysis/checkpoint_resume_20261230_223618.json": "f50c6e6941541d680ce8a29cae6c6e159e10d726b0f6d896b44081ff0691aabf",
+    "analysis/checkpoint_resume_summary.json": "c022d0aaf9ba9c7116c2fbf679392bd6a5bbefbc5e9ca756f12f72a02fc84a5a",
+    "analysis/checkpoint_save_20261230_223300.json": "d0e32987e2f911769513ece4829d7c0a8eae21824215aa0560377ca300ade63f",
+    "analysis/checkpoint_save_20261230_223343.json": "da23c755304642d225deab9441e7d4f486141d7811e408809be59dca3b4348a9",
+    "analysis/checkpoint_save_20261230_223618.json": "18b33e1f5ecdc23607e7e8ca56964529b0c9b9fe6161d91fc909d7220b2daf1d",
+    "analysis/env_contract_64_summary.json": "0336449beb3a383880987a524f75588ae9b76fb8a6e7572f745682220bce6a46",
+    "analysis/eval_interface_test_summary.json": "fa872fe081aaae23adc10b7ef7029fe53cf4c3c438205fad071b671cc9eb0d6c",
+    "analysis/eval_smoke_model10.json": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+    "analysis/gate1_gate2_sha_after.json": "eccf3c1a86e9a2f6a3ff3a2748e87f2ef42fc4e5c782c1f12ca67efee9f456e7",
+    "analysis/gate1_gate2_sha_before.json": "6fbcf669a0201202fdaf4e4452c1e4df5597dbcd7c4d03fdd904b84af0f2ac2e",
+    "analysis/ppo_config_audit.json": "db04ebf0830a4960676a0732c5ea34369e67c6f5c826b6c0cefa0e73164b1048",
+    "analysis/timeout_bootstrap_summary.json": "3b31c30a11a145f88cc873c820ef820883f827e831f17fe8e12ceae5f50d4818",
+    "analysis/eval_ckpt_path.txt": "65a6647ca79b44ec21f3b1df7d29577765f9adbd10f5b0f9a73a5df950ce6306",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/config.json": "a173a10a24930364925eefbdfda9a5091a5d471029a090ae60eb33c81916b275",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/metrics_iteration.csv": "fad14c2cebbdfd1425f1de2575e892927328e7528225edd427e7031a3ed6fb37",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/metrics_step.csv": "a3133a1011dafe7a6aa9e84fbe07ca4997155b0a85b6962b26e07669d4e5da7d",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/tb/events.out.tfevents.1798641471.kelly.188596.0": "ed7314785942fe9d3391696647665d47051b62cce5ac7dd0e31b9c0543e6cbe1",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/resources.json": "458427506a4f74fdf303c76eab34d53e79e0efdb891c0056b1f26c9e94fe8e41",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/run_meta.json": "85af8bab319da50922f1269c0d4e24930c6529e6103b822916c8caa7909538fb",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/summary.json": "2e272361c12f418cb3a8b21a3c21f67545273426191ef6e7c6468ced0e962d29",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734.stdout.log": "86bf44ae3913b3e8a119f4dadf43ff8e2eb6d6de929f256d9ec4629c5b69effe"
+  },
+  "required_reports": [
+    "TRAINING_SYSTEM_REPORT.md",
+    "PPO_CONFIG_AUDIT.md",
+    "AUTO_RESET_TEST_REPORT.md",
+    "CHECKPOINT_RESUME_REPORT.md",
+    "SMOKE_TEST_REPORT.md"
+  ],
+  "pretests": {
+    "env_auto_reset": {
+      "pass": true,
+      "json": "analysis/auto_reset_test_summary.json"
+    },
+    "checkpoint_resume": {
+      "pass": true,
+      "json": "analysis/checkpoint_resume_summary.json"
+    },
+    "timeout_bootstrap": {
+      "pass": true,
+      "json": "analysis/timeout_bootstrap_summary.json"
+    },
+    "eval_interface": {
+      "pass": true,
+      "json": "analysis/eval_interface_test_summary.json"
+    },
+    "ppo_config_audit": {
+      "pass": true,
+      "json": "analysis/ppo_config_audit.json"
+    },
+    "env_contract_64": {
+      "pass": true,
+      "json": "analysis/env_contract_64_summary.json"
+    }
+  },
+  "smoke_test": {
+    "run_id": "smoke_gate3_64env_10it_seed1001_20261230_223734",
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734",
+    "iterations": 10,
+    "num_envs": 64,
+    "num_steps_per_env": 24,
+    "total_env_steps": 15360,
+    "status": "completed",
+    "final_iteration": 10,
+    "resources": {
+      "total_time_s": 10.264845609664917,
+      "total_collect_time_s": 9.62857985496521,
+      "total_update_time_s": 0.5647943019866943,
+      "gpu_peak_allocated_mib": 33.72021484375,
+      "gpu_peak_reserved_mib": 60.0,
+      "gpu_util_mean_pct": 42.95,
+      "gpu_util_max_pct": 50.0,
+      "gpu_mem_samples_peak_mib": 1759.0,
+      "gpu_sample_count": 20,
+      "cpu_process_peak_rss_mb": 8267.328125,
+      "total_env_steps": 15360,
+      "env_steps_per_s_overall": 1496.3693156317631,
+      "iterations_completed": 10,
+      "start_iteration": 0
+    },
+    "checkpoints": [
+      {
+        "path": "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt",
+        "sha256": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24"
+      },
+      {
+        "path": "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt",
+        "sha256": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8"
+      }
+    ],
+    "logs": [
+      {
+        "path": "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/metrics_iteration.csv",
+        "sha256": "fad14c2cebbdfd1425f1de2575e892927328e7528225edd427e7031a3ed6fb37"
+      },
+      {
+        "path": "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/metrics_step.csv",
+        "sha256": "a3133a1011dafe7a6aa9e84fbe07ca4997155b0a85b6962b26e07669d4e5da7d"
+      },
+      {
+        "path": "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/logs/tb/events.out.tfevents.1798641471.kelly.188596.0",
+        "sha256": "ed7314785942fe9d3391696647665d47051b62cce5ac7dd0e31b9c0543e6cbe1"
+      }
+    ],
+    "failure_file_exists": false
+  },
+  "post_smoke_evaluation": {
+    "json": "analysis/eval_smoke_model10.json",
+    "json_sha256": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+    "eval_seeds": [
+      0,
+      1,
+      2
+    ],
+    "train_seed": 1001,
+    "seeds_separated": true,
+    "all_complete_780": true,
+    "all_pass_21": true,
+    "per_seed": [
+      {
+        "seed": 0,
+        "complete_780": true,
+        "pass_21_checks": true,
+        "T15_mean": 19.858847716721616,
+        "single_step_peak": 26.003910532856437,
+        "rolling_10step_peak": 22.804306169640824,
+        "steps_gt15": 75,
+        "contact_loss": {
+          "right_missing_steps_whole": 0,
+          "left_missing_steps_whole": 0,
+          "right_missing_steps_hold": 0,
+          "left_missing_steps_hold": 0,
+          "any_loss_whole": false
+        },
+        "hover": {
+          "right_hover_steps_z_gt_2mm_whole": 0,
+          "left_hover_steps_z_gt_2mm_whole": 0,
+          "right_hover_steps_hold": 0,
+          "left_hover_steps_hold": 0,
+          "max_right_z_mm": -0.22684503346681595,
+          "max_left_z_mm": -0.8245110511779785
+        },
+        "reimpact": {
+          "count_whole": 0,
+          "steps_whole": [],
+          "count_hold": 0,
+          "steps_hold": []
+        },
+        "com_margin": {
+          "hold_mean_mm": 1.8651536575953165,
+          "hold_min_mm": 1.7531729936599731,
+          "hold_max_mm": 2.0243654251098633,
+          "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+        },
+        "slip": {
+          "left_max_mm": 1.7968785762786865,
+          "right_max_mm": 4.354393482208252,
+          "official_threshold_mm": 5.0
+        },
+        "soft_margin": {
+          "hold_min_rad": 0.0358235239982605,
+          "whole_min_rad": 0.03511153161525726,
+          "hold_left_hip_roll_min_rad": 0.04771393537521362,
+          "official_threshold_rad": 0.03,
+          "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+        },
+        "torque_ratio": {
+          "max_torque_ratio": 0.1773405373096466,
+          "max_sat99_count": 0.0,
+          "sat99_steps": 0,
+          "threshold_ratio": 0.3
+        },
+        "return_error": {
+          "end_com_x_mm": -9.239478036761284,
+          "end_com_y_mm": -0.6528238882310688,
+          "x_residual_mm": 0.15522446483373642,
+          "y_residual_mm": -0.6403818279068219,
+          "end_roll_deg": 0.40096244668996195,
+          "end_pitch_deg": 0.5259682513702193,
+          "end_left_fn_n": 3.819066047668457,
+          "end_right_fn_n": 3.930401563644409,
+          "end_left_cnt": 4.0,
+          "end_right_cnt": 4.0,
+          "initial_com_xy_mm": [
+            -9.39470250159502,
+            -0.012442060324246995
+          ]
+        },
+        "termination_reasons": [
+          "time_out_780"
+        ]
+      },
+      {
+        "seed": 1,
+        "complete_780": true,
+        "pass_21_checks": true,
+        "T15_mean": 19.22497254021109,
+        "single_step_peak": 21.78765921083295,
+        "rolling_10step_peak": 20.158402421960158,
+        "steps_gt15": 75,
+        "contact_loss": {
+          "right_missing_steps_whole": 0,
+          "left_missing_steps_whole": 0,
+          "right_missing_steps_hold": 0,
+          "left_missing_steps_hold": 0,
+          "any_loss_whole": false
+        },
+        "hover": {
+          "right_hover_steps_z_gt_2mm_whole": 0,
+          "left_hover_steps_z_gt_2mm_whole": 0,
+          "right_hover_steps_hold": 0,
+          "left_hover_steps_hold": 0,
+          "max_right_z_mm": -0.27544889599084854,
+          "max_left_z_mm": -0.7983352988958359
+        },
+        "reimpact": {
+          "count_whole": 0,
+          "steps_whole": [],
+          "count_hold": 0,
+          "steps_hold": []
+        },
+        "com_margin": {
+          "hold_mean_mm": 1.4313715314865112,
+          "hold_min_mm": 1.2668380737304688,
+          "hold_max_mm": 1.5892555713653564,
+          "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+        },
+        "slip": {
+          "left_max_mm": 1.8846120834350586,
+          "right_max_mm": 4.659001350402832,
+          "official_threshold_mm": 5.0
+        },
+        "soft_margin": {
+          "hold_min_rad": 0.036606475710868835,
+          "whole_min_rad": 0.0359194278717041,
+          "hold_left_hip_roll_min_rad": 0.05197036266326904,
+          "official_threshold_rad": 0.03,
+          "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+        },
+        "torque_ratio": {
+          "max_torque_ratio": 0.18336078524589539,
+          "max_sat99_count": 0.0,
+          "sat99_steps": 0,
+          "threshold_ratio": 0.3
+        },
+        "return_error": {
+          "end_com_x_mm": -9.263468906283379,
+          "end_com_y_mm": -0.2478494425304234,
+          "x_residual_mm": 0.1312335953116417,
+          "y_residual_mm": -0.2354073822061764,
+          "end_roll_deg": 0.31143852884886797,
+          "end_pitch_deg": 0.5578863185746141,
+          "end_left_fn_n": 3.412181854248047,
+          "end_right_fn_n": 4.173345565795898,
+          "end_left_cnt": 4.0,
+          "end_right_cnt": 4.0,
+          "initial_com_xy_mm": [
+            -9.39470250159502,
+            -0.012442060324246995
+          ]
+        },
+        "termination_reasons": [
+          "time_out_780"
+        ]
+      },
+      {
+        "seed": 2,
+        "complete_780": true,
+        "pass_21_checks": true,
+        "T15_mean": 20.943174901647424,
+        "single_step_peak": 29.2833631517215,
+        "rolling_10step_peak": 23.48175146960037,
+        "steps_gt15": 75,
+        "contact_loss": {
+          "right_missing_steps_whole": 0,
+          "left_missing_steps_whole": 0,
+          "right_missing_steps_hold": 0,
+          "left_missing_steps_hold": 0,
+          "any_loss_whole": false
+        },
+        "hover": {
+          "right_hover_steps_z_gt_2mm_whole": 0,
+          "left_hover_steps_z_gt_2mm_whole": 0,
+          "right_hover_steps_hold": 0,
+          "left_hover_steps_hold": 0,
+          "max_right_z_mm": -0.2259938046336174,
+          "max_left_z_mm": -0.8098781108856201
+        },
+        "reimpact": {
+          "count_whole": 0,
+          "steps_whole": [],
+          "count_hold": 0,
+          "steps_hold": []
+        },
+        "com_margin": {
+          "hold_mean_mm": 1.7508239269256591,
+          "hold_min_mm": 1.6454836130142212,
+          "hold_max_mm": 1.8628249168395996,
+          "definition": "B_hold left-foot support polygon margin; other phases not treated as left-only"
+        },
+        "slip": {
+          "left_max_mm": 1.8392874002456665,
+          "right_max_mm": 4.352377891540527,
+          "official_threshold_mm": 5.0
+        },
+        "soft_margin": {
+          "hold_min_rad": 0.03593491017818451,
+          "whole_min_rad": 0.035234421491622925,
+          "hold_left_hip_roll_min_rad": 0.04886463284492493,
+          "official_threshold_rad": 0.03,
+          "definition": "actual joint position vs soft_joint_pos_limits (factor 0.9), not target clip"
+        },
+        "torque_ratio": {
+          "max_torque_ratio": 0.17628829181194305,
+          "max_sat99_count": 0.0,
+          "sat99_steps": 0,
+          "threshold_ratio": 0.3
+        },
+        "return_error": {
+          "end_com_x_mm": -9.120785631239414,
+          "end_com_y_mm": -0.6584660732187331,
+          "x_residual_mm": 0.2739168703556061,
+          "y_residual_mm": -0.6460240128944861,
+          "end_roll_deg": 0.35681057086601164,
+          "end_pitch_deg": 0.5710020760967761,
+          "end_left_fn_n": 3.8087353706359863,
+          "end_right_fn_n": 3.846526622772217,
+          "end_left_cnt": 4.0,
+          "end_right_cnt": 4.0,
+          "initial_com_xy_mm": [
+            -9.39470250159502,
+            -0.012442060324246995
+          ]
+        },
+        "termination_reasons": [
+          "time_out_780"
+        ]
+      }
+    ],
+    "note": "smoke checkpoint only; T15 mean not in 14-16% target band; no acceptance/training-success claim."
+  },
+  "stop_conditions": {
+    "ppo_trainer_created": true,
+    "smoke_64env_completed_once": true,
+    "smoke_iterations": 10,
+    "pilot_256_started": false,
+    "train_512_started": false,
+    "large_training_started": false,
+    "t15_long_training_started": false,
+    "t12_t10_started": false,
+    "phase2_started": false,
+    "real_robot_started": false,
+    "note": "Gate 3 completed and stopped after single 64-env 10-iter smoke; awaiting human review and next approval."
+  },
+  "notes": [
+    "Gate1/Gate2 manifest files and frozen baseline SHA verified unchanged before and after Gate3.",
+    "Gate3 used rsl_rl 5.0.1 PPO/MLPModel/RolloutStorage directly; official WonderDuckOnPolicyRunner not modified.",
+    "Smoke ran 10 iterations = 240 control steps/env (<780/B_hold); B_hold metrics in training logs are zero for length reason; auto-reset tests and post-smoke evaluator cover 780/B_hold.",
+    "All run/log/checkpoint artifacts including pretest legacy dirs preserved; no overwrite/deletion.",
+    "This manifest excludes its own hash."
+  ]
+}

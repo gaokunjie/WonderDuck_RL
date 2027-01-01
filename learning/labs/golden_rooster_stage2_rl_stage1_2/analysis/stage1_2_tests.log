@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/kelly/.cache/uv/builds-v0/.tmpcI6B6a/bin/python
+cachedir: .pytest_cache
+rootdir: /home/kelly/WonderDuck_RL
+plugins: anyio-4.12.1, typeguard-4.4.4
+collecting ... collected 20 items
+
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_rollout_recorder_readonly_and_timing PASSED [  5%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_rollout_recorder_disabled_is_noop PASSED [ 10%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_extract_env_diag_step_kwargs_readonly PASSED [ 15%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_gae_matches_baseline_and_recorder_does_not_mutate_storage PASSED [ 20%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_iter_minibatch_generator_matches_stock_order_and_indices PASSED [ 25%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_ppo_update_equivalence_diag_disabled_and_enabled PASSED [ 30%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_minibatch_phase_composition_unavailable_without_phase_map PASSED [ 35%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_phase_group_stats_and_correlation_math PASSED [ 40%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_phase_stats_missing_fields_marked_unavailable PASSED [ 45%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_historical_stage1_analysis_reproduces_known_stats_and_unavailable PASSED [ 50%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_checkpoint_save_restore_model_optimizer_normalizer_adaptive_lr_rng PASSED [ 55%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_legacy_checkpoint_without_adaptive_state_reported_honestly PASSED [ 60%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_checkpoint_refuses_overwrite_and_hardstop_never_overwrites PASSED [ 65%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_historical_checkpoint_audit_readonly PASSED [ 70%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_export_failure_not_swallowed PASSED [ 75%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_dump_roundtrip_to_offline_phase_stats PASSED [ 80%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_missing_minibatch_fields_marked_unavailable PASSED [ 85%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_integration_hook_independent_switches_and_error_propagation PASSED [ 90%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_frozen_assets_and_stage1_artifacts_unchanged PASSED [ 95%]
+../learning/labs/golden_rooster_stage2_rl_stage1_2/tests/test_stage1_2_observability.py::test_no_simulation_or_training_modules_imported PASSED [100%]
+
+============================== 20 passed in 1.84s ==============================

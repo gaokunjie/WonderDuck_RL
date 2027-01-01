@@ -1,0 +1,7 @@
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+GATE42C_EVAL_SUMMARY complete True pass21 True
+ seed 0 steps 780 complete True pass21 True T15 20.12433513266439 peak 28.90818833172872 rolling 22.934031301590757
+ seed 1 steps 780 complete True pass21 True T15 19.206259177359797 peak 23.172237771329616 rolling 19.860214729547273
+ seed 2 steps 780 complete True pass21 True T15 19.94655235109539 peak 26.48104291998458 rolling 22.20120519508034

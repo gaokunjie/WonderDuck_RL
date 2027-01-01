@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+    "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+    "iter": 0,
+    "tag": "initial_before_update",
+    "hardstop": false,
+    "checkpoint_format_version": "stage1_2_v1",
+    "ppo_update_calls": 0,
+    "optimizer_step_calls": 0,
+    "adaptive_lr_state_present": true,
+    "learning_rate": 0.0003
+  },
+  {
+    "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+    "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+    "iter": 1,
+    "tag": "iter_1",
+    "hardstop": false,
+    "checkpoint_format_version": "stage1_2_v1",
+    "ppo_update_calls": 1,
+    "optimizer_step_calls": 20,
+    "adaptive_lr_state_present": true,
+    "learning_rate": 1e-05
+  },
+  {
+    "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+    "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+    "iter": 1,
+    "tag": "hardstop_iter1",
+    "hardstop": true,
+    "checkpoint_format_version": "stage1_2_v1",
+    "ppo_update_calls": 1,
+    "optimizer_step_calls": 20,
+    "adaptive_lr_state_present": true,
+    "learning_rate": 1e-05
+  }
+]

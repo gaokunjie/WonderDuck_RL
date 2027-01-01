@@ -1,0 +1,1500 @@
+{
+  "stage": "E0 controlled observability reproduction of Stage 1",
+  "gate": "e0_13it_observability_repro",
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240",
+  "status": "hard_stopped",
+  "budget_reached": false,
+  "hard_stop": true,
+  "original_hard_stop": false,
+  "diagnostic_abort": true,
+  "hard_stop_reasons": [
+    "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+  ],
+  "diagnostic_guard_reasons": [
+    "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+  ],
+  "completed_iterations": 1,
+  "max_iterations": 13,
+  "ppo_update_calls": 1,
+  "optimizer_step_calls": 20,
+  "expected_optimizer_step_calls_at_max": 260,
+  "actor_params_changed": true,
+  "critic_params_changed": true,
+  "optimizer_state_changed": true,
+  "actor_state_sha256_initial": "ade87deec8e13ee8c13b4b61c39caef121548916f6d362085f24c6b1de306840",
+  "actor_state_sha256_final": "ee15b63f876631e50447bd6b962a9c0ecf21fd88a6c85497acb5249d0a08f861",
+  "critic_state_sha256_initial": "0655c91a219ea5428bbb8e93aed7224347b322a81bb18aed63f3c1af2b833e07",
+  "critic_state_sha256_final": "0275c90112706a3e51a3e38de9162142ca51b9f80953da184311d128bc4ac4f3",
+  "optimizer_state_sha256_initial": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_final": "266f4f5b95a830f65d819b0e9e9af8568e640cceae9a4fc7587935b302964081",
+  "checkpoints": [
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+      "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+      "iter": 0,
+      "tag": "initial_before_update",
+      "hardstop": false,
+      "checkpoint_format_version": "stage1_2_v1",
+      "ppo_update_calls": 0,
+      "optimizer_step_calls": 0,
+      "adaptive_lr_state_present": true,
+      "learning_rate": 0.0003
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+      "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+      "iter": 1,
+      "tag": "iter_1",
+      "hardstop": false,
+      "checkpoint_format_version": "stage1_2_v1",
+      "ppo_update_calls": 1,
+      "optimizer_step_calls": 20,
+      "adaptive_lr_state_present": true,
+      "learning_rate": 1e-05
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+      "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+      "iter": 1,
+      "tag": "hardstop_iter1",
+      "hardstop": true,
+      "checkpoint_format_version": "stage1_2_v1",
+      "ppo_update_calls": 1,
+      "optimizer_step_calls": 20,
+      "adaptive_lr_state_present": true,
+      "learning_rate": 1e-05
+    }
+  ],
+  "final_checkpoint": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+  "final_checkpoint_sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+  "hardstop_checkpoint": {
+    "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+    "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+    "iter": 1,
+    "tag": "hardstop_iter1",
+    "hardstop": true,
+    "checkpoint_format_version": "stage1_2_v1",
+    "ppo_update_calls": 1,
+    "optimizer_step_calls": 20,
+    "adaptive_lr_state_present": true,
+    "learning_rate": 1e-05
+  },
+  "stop_payload": {
+    "hard_stop": true,
+    "reasons": [
+      "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+    ],
+    "original_hard_stop_reasons": [],
+    "diagnostic_guard_reasons": [
+      "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+    ],
+    "diag_export_error": null,
+    "checkpoint_save_error": null,
+    "hardstop_checkpoint_save_error": null,
+    "completed_iterations": 1,
+    "ppo_update_calls": 1,
+    "optimizer_step_calls": 20,
+    "iteration_checkpoint": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+      "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+      "iter": 1,
+      "tag": "iter_1",
+      "hardstop": false,
+      "checkpoint_format_version": "stage1_2_v1",
+      "ppo_update_calls": 1,
+      "optimizer_step_calls": 20,
+      "adaptive_lr_state_present": true,
+      "learning_rate": 1e-05
+    },
+    "hardstop_checkpoint": {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+      "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+      "iter": 1,
+      "tag": "hardstop_iter1",
+      "hardstop": true,
+      "checkpoint_format_version": "stage1_2_v1",
+      "ppo_update_calls": 1,
+      "optimizer_step_calls": 20,
+      "adaptive_lr_state_present": true,
+      "learning_rate": 1e-05
+    },
+    "stop_category": "diagnostic_abort"
+  },
+  "eval_history": [],
+  "review_flags_history": [
+    {
+      "iteration": 1,
+      "hard": [],
+      "review": [
+        "approx_kl_review",
+        "normalizer_min_std_nonphase_actor",
+        "normalizer_min_std_nonphase_critic"
+      ],
+      "diagnostic_guard": [
+        "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+      ]
+    }
+  ],
+  "historical_comparison": [
+    {
+      "iteration": 1,
+      "historical_available": true,
+      "historical_reference_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv",
+      "tolerance": 1e-06,
+      "fields_compared_numeric": 393,
+      "fields_compared_string": 13,
+      "max_abs_diff": 0.029451829249610206,
+      "max_abs_diff_field": "actor_grad_norm_preclip",
+      "max_rel_diff": 0.014226114849595827,
+      "max_rel_diff_field": "actor_grad_norm_preclip",
+      "exceeded_fields": [
+        {
+          "field": "actor_grad_norm_postclip_mean",
+          "historical": 0.9904300140041119,
+          "e0": 0.976847489319064,
+          "abs_diff": 0.013582524685047948,
+          "rel_diff": 0.013582524685047948,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_grad_norm_preclip",
+          "historical": 2.0702651118022537,
+          "e0": 2.0408132825526435,
+          "abs_diff": 0.029451829249610206,
+          "rel_diff": 0.014226114849595827,
+          "threshold": 2.071265111802254e-06
+        },
+        {
+          "field": "actor_grad_norm_preclip_mean",
+          "historical": 1.2163089225277468,
+          "e0": 1.2191812617707911,
+          "abs_diff": 0.0028723392430443084,
+          "rel_diff": 0.0023615211479950183,
+          "threshold": 1.2173089225277468e-06
+        },
+        {
+          "field": "actor_loss",
+          "historical": -0.03493257399313734,
+          "e0": -0.03608534719096497,
+          "abs_diff": 0.001152773197827632,
+          "rel_diff": 0.001152773197827632,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__base_ang_vel_x",
+          "historical": 0.005996455438435078,
+          "e0": 0.0059579298831522465,
+          "abs_diff": 3.852555528283119e-05,
+          "rel_diff": 3.852555528283119e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__base_ang_vel_y",
+          "historical": 0.01892109028995037,
+          "e0": 0.01880813203752041,
+          "abs_diff": 0.00011295825242996216,
+          "rel_diff": 0.00011295825242996216,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__base_ang_vel_z",
+          "historical": 0.002408361528068781,
+          "e0": 0.002009984105825424,
+          "abs_diff": 0.0003983774222433567,
+          "rel_diff": 0.0003983774222433567,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_head_pitch",
+          "historical": 0.001967894844710827,
+          "e0": 0.001969253644347191,
+          "abs_diff": 1.3587996363639832e-06,
+          "rel_diff": 1.3587996363639832e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_left_ankle",
+          "historical": -0.013980846852064133,
+          "e0": -0.01395957451313734,
+          "abs_diff": 2.1272338926792145e-05,
+          "rel_diff": 2.1272338926792145e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_left_hip_pitch",
+          "historical": 0.03055153787136078,
+          "e0": 0.030543697997927666,
+          "abs_diff": 7.839873433113098e-06,
+          "rel_diff": 7.839873433113098e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_left_hip_roll",
+          "historical": 0.0031107303220778704,
+          "e0": 0.0031070797704160213,
+          "abs_diff": 3.650551661849022e-06,
+          "rel_diff": 3.650551661849022e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_neck_pitch",
+          "historical": 0.01596309430897236,
+          "e0": 0.015966296195983887,
+          "abs_diff": 3.201887011528015e-06,
+          "rel_diff": 3.201887011528015e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_right_ankle",
+          "historical": 0.012865294702351093,
+          "e0": 0.012859824113547802,
+          "abs_diff": 5.470588803291321e-06,
+          "rel_diff": 5.470588803291321e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_right_hip_pitch",
+          "historical": -0.032205089926719666,
+          "e0": -0.03219597786664963,
+          "abs_diff": 9.112060070037842e-06,
+          "rel_diff": 9.112060070037842e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_pos_rel_right_knee",
+          "historical": -0.020493196323513985,
+          "e0": -0.020473632961511612,
+          "abs_diff": 1.9563362002372742e-05,
+          "rel_diff": 1.9563362002372742e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_head_pitch",
+          "historical": 0.028202446177601814,
+          "e0": 0.028188010677695274,
+          "abs_diff": 1.4435499906539917e-05,
+          "rel_diff": 1.4435499906539917e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_head_yaw",
+          "historical": -3.463728944552713e-06,
+          "e0": -9.883885923045455e-07,
+          "abs_diff": 2.4753403522481676e-06,
+          "rel_diff": 2.4753403522481676e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_left_ankle",
+          "historical": 0.00815840158611536,
+          "e0": 0.00875958800315857,
+          "abs_diff": 0.0006011864170432091,
+          "rel_diff": 0.0006011864170432091,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_left_hip_pitch",
+          "historical": 0.0309451837092638,
+          "e0": 0.03119928389787674,
+          "abs_diff": 0.00025410018861293793,
+          "rel_diff": 0.00025410018861293793,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_left_hip_roll",
+          "historical": 0.004025265574455261,
+          "e0": 0.0040096091106534,
+          "abs_diff": 1.565646380186081e-05,
+          "rel_diff": 1.565646380186081e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_left_knee",
+          "historical": 0.05302305519580841,
+          "e0": 0.053125832229852676,
+          "abs_diff": 0.00010277703404426575,
+          "rel_diff": 0.00010277703404426575,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_neck_pitch",
+          "historical": 0.06711318343877792,
+          "e0": 0.06712427735328674,
+          "abs_diff": 1.109391450881958e-05,
+          "rel_diff": 1.109391450881958e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_right_ankle",
+          "historical": -0.007500730454921722,
+          "e0": -0.007528364658355713,
+          "abs_diff": 2.763420343399048e-05,
+          "rel_diff": 2.763420343399048e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_right_hip_pitch",
+          "historical": -0.03393752500414848,
+          "e0": -0.03388110175728798,
+          "abs_diff": 5.642324686050415e-05,
+          "rel_diff": 5.642324686050415e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_right_hip_roll",
+          "historical": -0.003129608929157257,
+          "e0": -0.0031373898964375257,
+          "abs_diff": 7.780967280268669e-06,
+          "rel_diff": 7.780967280268669e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__joint_vel_right_knee",
+          "historical": -0.053399790078401566,
+          "e0": -0.053506672382354736,
+          "abs_diff": 0.00010688230395317078,
+          "rel_diff": 0.00010688230395317078,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__projected_gravity_x",
+          "historical": 0.003201415529474616,
+          "e0": 0.0031840119045227766,
+          "abs_diff": 1.7403624951839447e-05,
+          "rel_diff": 1.7403624951839447e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_mean__projected_gravity_y",
+          "historical": -0.002183814998716116,
+          "e0": -0.0021715043112635612,
+          "abs_diff": 1.2310687452554703e-05,
+          "rel_diff": 1.2310687452554703e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__base_ang_vel_x",
+          "historical": 0.009603855200111866,
+          "e0": 0.009527868591248989,
+          "abs_diff": 7.598660886287689e-05,
+          "rel_diff": 7.598660886287689e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__base_ang_vel_y",
+          "historical": 0.25831958651542664,
+          "e0": 0.2583315968513489,
+          "abs_diff": 1.2010335922241211e-05,
+          "rel_diff": 1.2010335922241211e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__base_ang_vel_z",
+          "historical": 0.02151564508676529,
+          "e0": 0.021251188591122627,
+          "abs_diff": 0.00026445649564266205,
+          "rel_diff": 0.00026445649564266205,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_left_ankle",
+          "historical": 0.014413662254810333,
+          "e0": 0.014416519552469254,
+          "abs_diff": 2.857297658920288e-06,
+          "rel_diff": 2.857297658920288e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_left_hip_pitch",
+          "historical": 0.015413341112434864,
+          "e0": 0.015431433916091919,
+          "abs_diff": 1.80928036570549e-05,
+          "rel_diff": 1.80928036570549e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_left_hip_roll",
+          "historical": 0.008150184527039528,
+          "e0": 0.008153797127306461,
+          "abs_diff": 3.612600266933441e-06,
+          "rel_diff": 3.612600266933441e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_left_knee",
+          "historical": 0.009034644812345505,
+          "e0": 0.009037738665938377,
+          "abs_diff": 3.0938535928726196e-06,
+          "rel_diff": 3.0938535928726196e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_neck_pitch",
+          "historical": 0.020915191620588303,
+          "e0": 0.02091403864324093,
+          "abs_diff": 1.1529773473739624e-06,
+          "rel_diff": 1.1529773473739624e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_right_ankle",
+          "historical": 0.01436737272888422,
+          "e0": 0.014388062991201878,
+          "abs_diff": 2.069026231765747e-05,
+          "rel_diff": 2.069026231765747e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_right_hip_pitch",
+          "historical": 0.015314093790948391,
+          "e0": 0.015337051823735237,
+          "abs_diff": 2.295803278684616e-05,
+          "rel_diff": 2.295803278684616e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_right_hip_roll",
+          "historical": 0.008743898943066597,
+          "e0": 0.00874239020049572,
+          "abs_diff": 1.5087425708770752e-06,
+          "rel_diff": 1.5087425708770752e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_pos_rel_right_knee",
+          "historical": 0.010378943756222725,
+          "e0": 0.01038077287375927,
+          "abs_diff": 1.8291175365447998e-06,
+          "rel_diff": 1.8291175365447998e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_head_pitch",
+          "historical": 0.3785756826400757,
+          "e0": 0.37858083844184875,
+          "abs_diff": 5.155801773071289e-06,
+          "rel_diff": 5.155801773071289e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_head_yaw",
+          "historical": 0.00012242115917615592,
+          "e0": 0.0001235521922353655,
+          "abs_diff": 1.1310330592095852e-06,
+          "rel_diff": 1.1310330592095852e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_left_ankle",
+          "historical": 0.4132152497768402,
+          "e0": 0.4131888151168823,
+          "abs_diff": 2.6434659957885742e-05,
+          "rel_diff": 2.6434659957885742e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_left_hip_pitch",
+          "historical": 0.5316343307495117,
+          "e0": 0.5315917134284973,
+          "abs_diff": 4.26173210144043e-05,
+          "rel_diff": 4.26173210144043e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_left_hip_yaw",
+          "historical": 0.00013134356413502246,
+          "e0": 0.00013248542381916195,
+          "abs_diff": 1.1418596841394901e-06,
+          "rel_diff": 1.1418596841394901e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_left_knee",
+          "historical": 0.12560313940048218,
+          "e0": 0.12565062940120697,
+          "abs_diff": 4.749000072479248e-05,
+          "rel_diff": 4.749000072479248e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_neck_pitch",
+          "historical": 0.5135641694068909,
+          "e0": 0.5135617852210999,
+          "abs_diff": 2.384185791015625e-06,
+          "rel_diff": 2.384185791015625e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_right_ankle",
+          "historical": 0.4005797207355499,
+          "e0": 0.4004465937614441,
+          "abs_diff": 0.00013312697410583496,
+          "rel_diff": 0.00013312697410583496,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_right_hip_pitch",
+          "historical": 0.529888391494751,
+          "e0": 0.5298976302146912,
+          "abs_diff": 9.238719940185547e-06,
+          "rel_diff": 9.238719940185547e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_right_hip_roll",
+          "historical": 0.007545153610408306,
+          "e0": 0.007531947921961546,
+          "abs_diff": 1.3205688446760178e-05,
+          "rel_diff": 1.3205688446760178e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_right_hip_yaw",
+          "historical": 0.00013270232011564076,
+          "e0": 0.00013131160812918097,
+          "abs_diff": 1.3907119864597917e-06,
+          "rel_diff": 1.3907119864597917e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__joint_vel_right_knee",
+          "historical": 0.12812107801437378,
+          "e0": 0.12810193002223969,
+          "abs_diff": 1.9147992134094238e-05,
+          "rel_diff": 1.9147992134094238e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_left_ankle",
+          "historical": 0.2938733994960785,
+          "e0": 0.29387128353118896,
+          "abs_diff": 2.115964889526367e-06,
+          "rel_diff": 2.115964889526367e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_left_hip_roll",
+          "historical": 0.2925267219543457,
+          "e0": 0.2925284206867218,
+          "abs_diff": 1.6987323760986328e-06,
+          "rel_diff": 1.6987323760986328e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_left_hip_yaw",
+          "historical": 0.3012921214103699,
+          "e0": 0.3012952208518982,
+          "abs_diff": 3.0994415283203125e-06,
+          "rel_diff": 3.0994415283203125e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_neck_pitch",
+          "historical": 0.30200517177581787,
+          "e0": 0.3020039498806,
+          "abs_diff": 1.2218952178955078e-06,
+          "rel_diff": 1.2218952178955078e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_right_ankle",
+          "historical": 0.297606885433197,
+          "e0": 0.29760563373565674,
+          "abs_diff": 1.2516975402832031e-06,
+          "rel_diff": 1.2516975402832031e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_right_hip_yaw",
+          "historical": 0.3081173300743103,
+          "e0": 0.3081214725971222,
+          "abs_diff": 4.1425228118896484e-06,
+          "rel_diff": 4.1425228118896484e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__last_residual_right_knee",
+          "historical": 0.3053750991821289,
+          "e0": 0.30537357926368713,
+          "abs_diff": 1.519918441772461e-06,
+          "rel_diff": 1.519918441772461e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_norm_std__projected_gravity_x",
+          "historical": 0.009734664112329483,
+          "e0": 0.009729389101266861,
+          "abs_diff": 5.27501106262207e-06,
+          "rel_diff": 5.27501106262207e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "actor_obs_normalizer_mean_l2",
+          "historical": 1.420529877092943,
+          "e0": 1.420542800428927,
+          "abs_diff": 1.2923335984016404e-05,
+          "rel_diff": 9.097546058280371e-06,
+          "threshold": 1.4215298770929432e-06
+        },
+        {
+          "field": "actor_obs_normalizer_std_mean",
+          "historical": 0.13072893023490906,
+          "e0": 0.1307215392589569,
+          "abs_diff": 7.3909759521484375e-06,
+          "rel_diff": 7.3909759521484375e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "approx_kl_max",
+          "historical": 0.25318118929862976,
+          "e0": 0.2510533928871155,
+          "abs_diff": 0.0021277964115142822,
+          "rel_diff": 0.0021277964115142822,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "approx_kl_mean",
+          "historical": 0.020042010570432468,
+          "e0": 0.020348208320046978,
+          "abs_diff": 0.00030619774961451046,
+          "rel_diff": 0.00030619774961451046,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_grad_norm_postclip",
+          "historical": 0.45986541120040364,
+          "e0": 0.45872014624996094,
+          "abs_diff": 0.0011452649504427037,
+          "rel_diff": 0.0011452649504427037,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_grad_norm_postclip_mean",
+          "historical": 0.17626742640079565,
+          "e0": 0.18124843393158865,
+          "abs_diff": 0.004981007530793002,
+          "rel_diff": 0.004981007530793002,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_grad_norm_preclip",
+          "historical": 0.45986541120040364,
+          "e0": 0.45872014624996094,
+          "abs_diff": 0.0011452649504427037,
+          "rel_diff": 0.0011452649504427037,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_grad_norm_preclip_mean",
+          "historical": 0.17626742640079565,
+          "e0": 0.18124843393158865,
+          "abs_diff": 0.004981007530793002,
+          "rel_diff": 0.004981007530793002,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__base_ang_vel_x",
+          "historical": 0.005996455438435078,
+          "e0": 0.0059579298831522465,
+          "abs_diff": 3.852555528283119e-05,
+          "rel_diff": 3.852555528283119e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__base_ang_vel_y",
+          "historical": 0.01892109028995037,
+          "e0": 0.01880813203752041,
+          "abs_diff": 0.00011295825242996216,
+          "rel_diff": 0.00011295825242996216,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__base_ang_vel_z",
+          "historical": 0.002408361528068781,
+          "e0": 0.002009984105825424,
+          "abs_diff": 0.0003983774222433567,
+          "rel_diff": 0.0003983774222433567,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__base_lin_vel_x",
+          "historical": 0.0018525307532399893,
+          "e0": 0.0018512243404984474,
+          "abs_diff": 1.3064127415418625e-06,
+          "rel_diff": 1.3064127415418625e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__base_lin_vel_y",
+          "historical": -0.0006806072778999805,
+          "e0": -0.0006784250726923347,
+          "abs_diff": 2.182205207645893e-06,
+          "rel_diff": 2.182205207645893e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__com_rel_home_x",
+          "historical": 0.0006328235031105578,
+          "e0": 0.0006309553282335401,
+          "abs_diff": 1.8681748770177364e-06,
+          "rel_diff": 1.8681748770177364e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__com_rel_home_y",
+          "historical": -0.0003325852449052036,
+          "e0": -0.00033065627212636173,
+          "abs_diff": 1.928972778841853e-06,
+          "rel_diff": 1.928972778841853e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__com_vel_fd_x",
+          "historical": 0.0006310810567811131,
+          "e0": 0.0006192821310833097,
+          "abs_diff": 1.1798925697803497e-05,
+          "rel_diff": 1.1798925697803497e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__com_vel_fd_y",
+          "historical": -0.0008816238259896636,
+          "e0": -0.0008767162798903883,
+          "abs_diff": 4.9075460992753506e-06,
+          "rel_diff": 4.9075460992753506e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__com_vel_fd_z",
+          "historical": -0.004505991004407406,
+          "e0": -0.004504019860178232,
+          "abs_diff": 1.9711442291736603e-06,
+          "rel_diff": 1.9711442291736603e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__foot_contact_count_left",
+          "historical": 3.6725261211395264,
+          "e0": 3.669921875,
+          "abs_diff": 0.002604246139526367,
+          "rel_diff": 0.000709115756736486,
+          "threshold": 3.673526121139526e-06
+        },
+        {
+          "field": "critic_norm_mean__foot_contact_count_right",
+          "historical": 3.7779946327209473,
+          "e0": 3.7897133827209473,
+          "abs_diff": 0.01171875,
+          "rel_diff": 0.0031018440043574244,
+          "threshold": 3.778994632720947e-06
+        },
+        {
+          "field": "critic_norm_mean__foot_normal_force_bw_left",
+          "historical": 0.5040645599365234,
+          "e0": 0.5039258003234863,
+          "abs_diff": 0.00013875961303710938,
+          "rel_diff": 0.00013875961303710938,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__foot_normal_force_bw_right",
+          "historical": 0.5107079744338989,
+          "e0": 0.5108097791671753,
+          "abs_diff": 0.00010180473327636719,
+          "rel_diff": 0.00010180473327636719,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_head_pitch",
+          "historical": 0.001967894844710827,
+          "e0": 0.001969253644347191,
+          "abs_diff": 1.3587996363639832e-06,
+          "rel_diff": 1.3587996363639832e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_left_ankle",
+          "historical": -0.013980846852064133,
+          "e0": -0.01395957451313734,
+          "abs_diff": 2.1272338926792145e-05,
+          "rel_diff": 2.1272338926792145e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_left_hip_pitch",
+          "historical": 0.03055153787136078,
+          "e0": 0.030543697997927666,
+          "abs_diff": 7.839873433113098e-06,
+          "rel_diff": 7.839873433113098e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_left_hip_roll",
+          "historical": 0.0031107303220778704,
+          "e0": 0.0031070797704160213,
+          "abs_diff": 3.650551661849022e-06,
+          "rel_diff": 3.650551661849022e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_neck_pitch",
+          "historical": 0.01596309430897236,
+          "e0": 0.015966296195983887,
+          "abs_diff": 3.201887011528015e-06,
+          "rel_diff": 3.201887011528015e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_right_ankle",
+          "historical": 0.012865294702351093,
+          "e0": 0.012859824113547802,
+          "abs_diff": 5.470588803291321e-06,
+          "rel_diff": 5.470588803291321e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_right_hip_pitch",
+          "historical": -0.032205089926719666,
+          "e0": -0.03219597786664963,
+          "abs_diff": 9.112060070037842e-06,
+          "rel_diff": 9.112060070037842e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_pos_rel_right_knee",
+          "historical": -0.020493196323513985,
+          "e0": -0.020473632961511612,
+          "abs_diff": 1.9563362002372742e-05,
+          "rel_diff": 1.9563362002372742e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_head_pitch",
+          "historical": 0.028202446177601814,
+          "e0": 0.028188010677695274,
+          "abs_diff": 1.4435499906539917e-05,
+          "rel_diff": 1.4435499906539917e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_head_yaw",
+          "historical": -3.463728944552713e-06,
+          "e0": -9.883885923045455e-07,
+          "abs_diff": 2.4753403522481676e-06,
+          "rel_diff": 2.4753403522481676e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_left_ankle",
+          "historical": 0.00815840158611536,
+          "e0": 0.00875958800315857,
+          "abs_diff": 0.0006011864170432091,
+          "rel_diff": 0.0006011864170432091,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_left_hip_pitch",
+          "historical": 0.0309451837092638,
+          "e0": 0.03119928389787674,
+          "abs_diff": 0.00025410018861293793,
+          "rel_diff": 0.00025410018861293793,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_left_hip_roll",
+          "historical": 0.004025265574455261,
+          "e0": 0.0040096091106534,
+          "abs_diff": 1.565646380186081e-05,
+          "rel_diff": 1.565646380186081e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_left_knee",
+          "historical": 0.05302305519580841,
+          "e0": 0.053125832229852676,
+          "abs_diff": 0.00010277703404426575,
+          "rel_diff": 0.00010277703404426575,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_neck_pitch",
+          "historical": 0.06711318343877792,
+          "e0": 0.06712427735328674,
+          "abs_diff": 1.109391450881958e-05,
+          "rel_diff": 1.109391450881958e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_right_ankle",
+          "historical": -0.007500730454921722,
+          "e0": -0.007528364658355713,
+          "abs_diff": 2.763420343399048e-05,
+          "rel_diff": 2.763420343399048e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_right_hip_pitch",
+          "historical": -0.03393752500414848,
+          "e0": -0.03388110175728798,
+          "abs_diff": 5.642324686050415e-05,
+          "rel_diff": 5.642324686050415e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_right_hip_roll",
+          "historical": -0.003129608929157257,
+          "e0": -0.0031373898964375257,
+          "abs_diff": 7.780967280268669e-06,
+          "rel_diff": 7.780967280268669e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__joint_vel_right_knee",
+          "historical": -0.053399790078401566,
+          "e0": -0.053506672382354736,
+          "abs_diff": 0.00010688230395317078,
+          "rel_diff": 0.00010688230395317078,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__projected_gravity_x",
+          "historical": 0.003201415529474616,
+          "e0": 0.0031840119045227766,
+          "abs_diff": 1.7403624951839447e-05,
+          "rel_diff": 1.7403624951839447e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_mean__projected_gravity_y",
+          "historical": -0.002183814998716116,
+          "e0": -0.0021715043112635612,
+          "abs_diff": 1.2310687452554703e-05,
+          "rel_diff": 1.2310687452554703e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__base_ang_vel_x",
+          "historical": 0.009603855200111866,
+          "e0": 0.009527868591248989,
+          "abs_diff": 7.598660886287689e-05,
+          "rel_diff": 7.598660886287689e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__base_ang_vel_y",
+          "historical": 0.25831958651542664,
+          "e0": 0.2583315968513489,
+          "abs_diff": 1.2010335922241211e-05,
+          "rel_diff": 1.2010335922241211e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__base_ang_vel_z",
+          "historical": 0.02151564508676529,
+          "e0": 0.021251188591122627,
+          "abs_diff": 0.00026445649564266205,
+          "rel_diff": 0.00026445649564266205,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__base_lin_vel_y",
+          "historical": 0.0010128552094101906,
+          "e0": 0.0010062764631584287,
+          "abs_diff": 6.578746251761913e-06,
+          "rel_diff": 6.578746251761913e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__com_rel_home_x",
+          "historical": 0.0003903799515683204,
+          "e0": 0.000391773646697402,
+          "abs_diff": 1.3936951290816069e-06,
+          "rel_diff": 1.3936951290816069e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__com_vel_fd_x",
+          "historical": 0.0065400851890444756,
+          "e0": 0.006543815601617098,
+          "abs_diff": 3.730412572622299e-06,
+          "rel_diff": 3.730412572622299e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__com_vel_fd_y",
+          "historical": 0.0012235167669132352,
+          "e0": 0.001216204254887998,
+          "abs_diff": 7.3125120252370834e-06,
+          "rel_diff": 7.3125120252370834e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__foot_contact_count_left",
+          "historical": 0.5317280888557434,
+          "e0": 0.5313421487808228,
+          "abs_diff": 0.0003859400749206543,
+          "rel_diff": 0.0003859400749206543,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__foot_contact_count_right",
+          "historical": 0.44142305850982666,
+          "e0": 0.4338219463825226,
+          "abs_diff": 0.007601112127304077,
+          "rel_diff": 0.007601112127304077,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__foot_normal_force_bw_left",
+          "historical": 0.04465116187930107,
+          "e0": 0.044909484684467316,
+          "abs_diff": 0.0002583228051662445,
+          "rel_diff": 0.0002583228051662445,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__foot_normal_force_bw_right",
+          "historical": 0.03504690155386925,
+          "e0": 0.03530050814151764,
+          "abs_diff": 0.0002536065876483917,
+          "rel_diff": 0.0002536065876483917,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_left_ankle",
+          "historical": 0.014413662254810333,
+          "e0": 0.014416519552469254,
+          "abs_diff": 2.857297658920288e-06,
+          "rel_diff": 2.857297658920288e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_left_hip_pitch",
+          "historical": 0.015413341112434864,
+          "e0": 0.015431433916091919,
+          "abs_diff": 1.80928036570549e-05,
+          "rel_diff": 1.80928036570549e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_left_hip_roll",
+          "historical": 0.008150184527039528,
+          "e0": 0.008153797127306461,
+          "abs_diff": 3.612600266933441e-06,
+          "rel_diff": 3.612600266933441e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_left_knee",
+          "historical": 0.009034644812345505,
+          "e0": 0.009037738665938377,
+          "abs_diff": 3.0938535928726196e-06,
+          "rel_diff": 3.0938535928726196e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_neck_pitch",
+          "historical": 0.020915191620588303,
+          "e0": 0.02091403864324093,
+          "abs_diff": 1.1529773473739624e-06,
+          "rel_diff": 1.1529773473739624e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_right_ankle",
+          "historical": 0.01436737272888422,
+          "e0": 0.014388062991201878,
+          "abs_diff": 2.069026231765747e-05,
+          "rel_diff": 2.069026231765747e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_right_hip_pitch",
+          "historical": 0.015314093790948391,
+          "e0": 0.015337051823735237,
+          "abs_diff": 2.295803278684616e-05,
+          "rel_diff": 2.295803278684616e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_right_hip_roll",
+          "historical": 0.008743898943066597,
+          "e0": 0.00874239020049572,
+          "abs_diff": 1.5087425708770752e-06,
+          "rel_diff": 1.5087425708770752e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_pos_rel_right_knee",
+          "historical": 0.010378943756222725,
+          "e0": 0.01038077287375927,
+          "abs_diff": 1.8291175365447998e-06,
+          "rel_diff": 1.8291175365447998e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_head_pitch",
+          "historical": 0.3785756826400757,
+          "e0": 0.37858083844184875,
+          "abs_diff": 5.155801773071289e-06,
+          "rel_diff": 5.155801773071289e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_head_yaw",
+          "historical": 0.00012242115917615592,
+          "e0": 0.0001235521922353655,
+          "abs_diff": 1.1310330592095852e-06,
+          "rel_diff": 1.1310330592095852e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_left_ankle",
+          "historical": 0.4132152497768402,
+          "e0": 0.4131888151168823,
+          "abs_diff": 2.6434659957885742e-05,
+          "rel_diff": 2.6434659957885742e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_left_hip_pitch",
+          "historical": 0.5316343307495117,
+          "e0": 0.5315917134284973,
+          "abs_diff": 4.26173210144043e-05,
+          "rel_diff": 4.26173210144043e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_left_hip_yaw",
+          "historical": 0.00013134356413502246,
+          "e0": 0.00013248542381916195,
+          "abs_diff": 1.1418596841394901e-06,
+          "rel_diff": 1.1418596841394901e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_left_knee",
+          "historical": 0.12560313940048218,
+          "e0": 0.12565062940120697,
+          "abs_diff": 4.749000072479248e-05,
+          "rel_diff": 4.749000072479248e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_neck_pitch",
+          "historical": 0.5135641694068909,
+          "e0": 0.5135617852210999,
+          "abs_diff": 2.384185791015625e-06,
+          "rel_diff": 2.384185791015625e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_right_ankle",
+          "historical": 0.4005797207355499,
+          "e0": 0.4004465937614441,
+          "abs_diff": 0.00013312697410583496,
+          "rel_diff": 0.00013312697410583496,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_right_hip_pitch",
+          "historical": 0.529888391494751,
+          "e0": 0.5298976302146912,
+          "abs_diff": 9.238719940185547e-06,
+          "rel_diff": 9.238719940185547e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_right_hip_roll",
+          "historical": 0.007545153610408306,
+          "e0": 0.007531947921961546,
+          "abs_diff": 1.3205688446760178e-05,
+          "rel_diff": 1.3205688446760178e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_right_hip_yaw",
+          "historical": 0.00013270232011564076,
+          "e0": 0.00013131160812918097,
+          "abs_diff": 1.3907119864597917e-06,
+          "rel_diff": 1.3907119864597917e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__joint_vel_right_knee",
+          "historical": 0.12812107801437378,
+          "e0": 0.12810193002223969,
+          "abs_diff": 1.9147992134094238e-05,
+          "rel_diff": 1.9147992134094238e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_left_ankle",
+          "historical": 0.2938733994960785,
+          "e0": 0.29387128353118896,
+          "abs_diff": 2.115964889526367e-06,
+          "rel_diff": 2.115964889526367e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_left_hip_roll",
+          "historical": 0.2925267219543457,
+          "e0": 0.2925284206867218,
+          "abs_diff": 1.6987323760986328e-06,
+          "rel_diff": 1.6987323760986328e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_left_hip_yaw",
+          "historical": 0.3012921214103699,
+          "e0": 0.3012952208518982,
+          "abs_diff": 3.0994415283203125e-06,
+          "rel_diff": 3.0994415283203125e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_neck_pitch",
+          "historical": 0.30200517177581787,
+          "e0": 0.3020039498806,
+          "abs_diff": 1.2218952178955078e-06,
+          "rel_diff": 1.2218952178955078e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_right_ankle",
+          "historical": 0.297606885433197,
+          "e0": 0.29760563373565674,
+          "abs_diff": 1.2516975402832031e-06,
+          "rel_diff": 1.2516975402832031e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_right_hip_yaw",
+          "historical": 0.3081173300743103,
+          "e0": 0.3081214725971222,
+          "abs_diff": 4.1425228118896484e-06,
+          "rel_diff": 4.1425228118896484e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__last_residual_right_knee",
+          "historical": 0.3053750991821289,
+          "e0": 0.30537357926368713,
+          "abs_diff": 1.519918441772461e-06,
+          "rel_diff": 1.519918441772461e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_norm_std__projected_gravity_x",
+          "historical": 0.009734664112329483,
+          "e0": 0.009729389101266861,
+          "abs_diff": 5.27501106262207e-06,
+          "rel_diff": 5.27501106262207e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_obs_normalizer_mean_l2",
+          "historical": 5.503993721113434,
+          "e0": 5.510309447127742,
+          "abs_diff": 0.006315726014308076,
+          "rel_diff": 0.0011474805994201665,
+          "threshold": 5.504993721113434e-06
+        },
+        {
+          "field": "critic_obs_normalizer_std_mean",
+          "historical": 0.1129806712269783,
+          "e0": 0.11287912726402283,
+          "abs_diff": 0.00010154396295547485,
+          "rel_diff": 0.00010154396295547485,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "critic_value_loss",
+          "historical": 0.015359807712957262,
+          "e0": 0.015600075479596853,
+          "abs_diff": 0.00024026776663959096,
+          "rel_diff": 0.00024026776663959096,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "entropy_mean",
+          "historical": 3.0363616704940797,
+          "e0": 3.050075900554657,
+          "abs_diff": 0.013714230060577481,
+          "rel_diff": 0.004516665519080238,
+          "threshold": 3.0373616704940794e-06
+        },
+        {
+          "field": "explained_variance",
+          "historical": -0.04334118460724423,
+          "e0": -0.03581237060802711,
+          "abs_diff": 0.007528813999217121,
+          "rel_diff": 0.007528813999217121,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "grad_norm_preclip_max",
+          "historical": 2.0702651118022537,
+          "e0": 2.0408132825526435,
+          "abs_diff": 0.029451829249610206,
+          "rel_diff": 0.014226114849595827,
+          "threshold": 2.071265111802254e-06
+        },
+        {
+          "field": "policy_entropy_mean",
+          "historical": 3.0363616704940797,
+          "e0": 3.050075900554657,
+          "abs_diff": 0.013714230060577481,
+          "rel_diff": 0.004516665519080238,
+          "threshold": 3.0373616704940794e-06
+        },
+        {
+          "field": "policy_loss_mean",
+          "historical": -0.03493257399313734,
+          "e0": -0.03608534719096497,
+          "abs_diff": 0.001152773197827632,
+          "rel_diff": 0.001152773197827632,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "policy_std_max",
+          "historical": 0.30610305070877075,
+          "e0": 0.30692511796951294,
+          "abs_diff": 0.0008220672607421875,
+          "rel_diff": 0.0008220672607421875,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "policy_std_mean",
+          "historical": 0.3007596731185913,
+          "e0": 0.3011648654937744,
+          "abs_diff": 0.00040519237518310547,
+          "rel_diff": 0.00040519237518310547,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "policy_std_min",
+          "historical": 0.2945282459259033,
+          "e0": 0.2938106954097748,
+          "abs_diff": 0.00071755051612854,
+          "rel_diff": 0.00071755051612854,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "reward_slip_mean",
+          "historical": -0.0014973480040983607,
+          "e0": -0.0014950231707189232,
+          "abs_diff": 2.3248333794374538e-06,
+          "rel_diff": 2.3248333794374538e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "reward_total_mean",
+          "historical": -0.029267185367643833,
+          "e0": -0.02926493374009927,
+          "abs_diff": 2.2516275445631784e-06,
+          "rel_diff": 2.2516275445631784e-06,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "surrogate_loss_mean",
+          "historical": -0.03493257399313734,
+          "e0": -0.03608534719096497,
+          "abs_diff": 0.001152773197827632,
+          "rel_diff": 0.001152773197827632,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "value_loss_ema",
+          "historical": 0.015359807712957262,
+          "e0": 0.015600075479596853,
+          "abs_diff": 0.00024026776663959096,
+          "rel_diff": 0.00024026776663959096,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "value_loss_last_minibatch",
+          "historical": 0.012947877869009972,
+          "e0": 0.013009804300963879,
+          "abs_diff": 6.192643195390701e-05,
+          "rel_diff": 6.192643195390701e-05,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "value_loss_mean",
+          "historical": 0.015359807712957262,
+          "e0": 0.015600075479596853,
+          "abs_diff": 0.00024026776663959096,
+          "rel_diff": 0.00024026776663959096,
+          "threshold": 1.001e-06
+        },
+        {
+          "field": "value_loss_rolling20_median",
+          "historical": 0.015359807712957262,
+          "e0": 0.015600075479596853,
+          "abs_diff": 0.00024026776663959096,
+          "rel_diff": 0.00024026776663959096,
+          "threshold": 1.001e-06
+        }
+      ],
+      "mismatched_string_fields": [],
+      "all_within_tolerance": false
+    }
+  ],
+  "historical_comparison_all_within_tolerance_iter1_12": false,
+  "training_metrics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/training_metrics.csv",
+  "reward_components_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/reward_components.csv",
+  "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/telemetry/metrics_telemetry_iteration.csv",
+  "normalizer_dims_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/telemetry/normalizer_dims.csv",
+  "diagnostics_rollout_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/diagnostics/rollout",
+  "diagnostics_minibatch_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/diagnostics/minibatch",
+  "adaptive_lr_history_json": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/adaptive_lr_history.json",
+  "timing_iteration_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/timing/iteration_timing.csv",
+  "timing_stage_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/timing/stage_resources.csv",
+  "init_checkpoint_time_s": 0.011239767074584961,
+  "total_time_s": 1.274886131286621,
+  "timing_stage_totals_s": {
+    "total_iter_s": 1.274832010269165,
+    "rollout_s": 1.1016132831573486,
+    "compute_returns_s": 0.0016193389892578125,
+    "diag_finalize_s": 0.00015616416931152344,
+    "ppo_update_s": 0.12006330490112305,
+    "diag_export_s": 0.002501249313354492,
+    "telemetry_s": 0.02233266830444336,
+    "checkpoint_s": 0.010132551193237305,
+    "hardstop_save_s": 0.009708166122436523
+  },
+  "cpu_process_peak_rss_mb": 8301.19140625,
+  "cpu_rss_mb_end": 8300.31640625,
+  "cpu_rss_hwm_mb_end": 8300.31640625,
+  "gpu_peak_allocated_mib": 31.412109375,
+  "gpu_peak_reserved_mib": 60.0,
+  "gpu_allocated_mib_end": 25.5009765625,
+  "gpu_reserved_mib_end": 60.0,
+  "cpu_count": 24,
+  "training_seed": 2001,
+  "telemetry_required_fields": [
+    "approx_kl_mean",
+    "approx_kl_max",
+    "actor_grad_norm_preclip",
+    "critic_grad_norm_preclip",
+    "actor_grad_norm_postclip",
+    "critic_grad_norm_postclip",
+    "policy_std_mean",
+    "entropy_mean",
+    "value_loss_mean",
+    "surrogate_loss_mean",
+    "learning_rate",
+    "explained_variance",
+    "actor_obs_normalizer_count",
+    "critic_obs_normalizer_count"
+  ],
+  "frozen_assets_all_ok_before": true,
+  "config_sha256": "81dfca052b477bd74e1b7c5186455cd9e7b17807298a492c94c5507a17eeb5c4",
+  "official_safety_thresholds_modified": false,
+  "reward_v1_modified": false,
+  "gae_modified": false,
+  "ppo_hyperparameters_modified": false,
+  "adaptive_lr_rules_modified": false,
+  "hardstop_thresholds_modified": false
+}

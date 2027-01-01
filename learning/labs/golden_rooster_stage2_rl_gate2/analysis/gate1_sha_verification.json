@@ -1,0 +1,88 @@
+{
+  "gate1_sha_verification": {
+    "pass": true,
+    "count": 13,
+    "files": [
+      {
+        "file": "controller_batch.py",
+        "before_sha256": "ce25aaabd5f9c02d5a64c0af3998235382a604b816a794e6a221e70a018fa7ef",
+        "after_sha256": "ce25aaabd5f9c02d5a64c0af3998235382a604b816a794e6a221e70a018fa7ef",
+        "unchanged": true
+      },
+      {
+        "file": "tests/run_original_with_trace.py",
+        "before_sha256": "43bcc3618c8a6d92b73e130f5ef037c9b53ddfba8712064011de839427b0070e",
+        "after_sha256": "43bcc3618c8a6d92b73e130f5ef037c9b53ddfba8712064011de839427b0070e",
+        "unchanged": true
+      },
+      {
+        "file": "tests/test_measurement_replay.py",
+        "before_sha256": "f1e68ccb66b02124943b0c9a94d1178fd3960e9870c08aa49503b2052646e02c",
+        "after_sha256": "f1e68ccb66b02124943b0c9a94d1178fd3960e9870c08aa49503b2052646e02c",
+        "unchanged": true
+      },
+      {
+        "file": "tests/test_state_reset.py",
+        "before_sha256": "9bb73da153d3af01440df4847bdcd87ebc6e585bcf20bf3484d81b6517cef2f0",
+        "after_sha256": "9bb73da153d3af01440df4847bdcd87ebc6e585bcf20bf3484d81b6517cef2f0",
+        "unchanged": true
+      },
+      {
+        "file": "tests/test_zero_residual_equivalence.py",
+        "before_sha256": "fd8e5ebe322362f42fed878bf34d58ee46608228f47504cbc9e84d13284166f8",
+        "after_sha256": "fd8e5ebe322362f42fed878bf34d58ee46608228f47504cbc9e84d13284166f8",
+        "unchanged": true
+      },
+      {
+        "file": "ZERO_RESIDUAL_STEP_ERRORS.csv",
+        "before_sha256": "05c126ce050dc5c5af63f5b74da5b9f7eb8a58b58d1dede2c2fca6a26b3fb066",
+        "after_sha256": "05c126ce050dc5c5af63f5b74da5b9f7eb8a58b58d1dede2c2fca6a26b3fb066",
+        "unchanged": true
+      },
+      {
+        "file": "analysis/gate1_manifest.json",
+        "before_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+        "after_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+        "unchanged": true
+      },
+      {
+        "file": "analysis/measurement_replay_summary.json",
+        "before_sha256": "56f3899d314cbab9857c4c818a43ed50cf8bbaecec43a283a31071c7c89f5ef4",
+        "after_sha256": "56f3899d314cbab9857c4c818a43ed50cf8bbaecec43a283a31071c7c89f5ef4",
+        "unchanged": true
+      },
+      {
+        "file": "analysis/state_reset_summary.json",
+        "before_sha256": "98f1d287fc7a85db1b3744e7aa8d5f7a940451e0f67afb2504c072ea8eb44667",
+        "after_sha256": "98f1d287fc7a85db1b3744e7aa8d5f7a940451e0f67afb2504c072ea8eb44667",
+        "unchanged": true
+      },
+      {
+        "file": "analysis/zero_residual_summary.json",
+        "before_sha256": "305e96e529ac18a6761ee27453577bf2d3226eab81695d61cb0828fe9b7a751d",
+        "after_sha256": "305e96e529ac18a6761ee27453577bf2d3226eab81695d61cb0828fe9b7a751d",
+        "unchanged": true
+      },
+      {
+        "file": "BATCH_CONTROLLER_IMPLEMENTATION_REPORT.md",
+        "before_sha256": "d5ecbda7173ba85f4a020cf58f5995f5d9f649447fa8685428b5ad356d84f262",
+        "after_sha256": "d5ecbda7173ba85f4a020cf58f5995f5d9f649447fa8685428b5ad356d84f262",
+        "unchanged": true
+      },
+      {
+        "file": "STATE_RESET_TEST_REPORT.md",
+        "before_sha256": "48547938b67973905277b040136de94681b9b23c947652f8677c462cdd8f6296",
+        "after_sha256": "48547938b67973905277b040136de94681b9b23c947652f8677c462cdd8f6296",
+        "unchanged": true
+      },
+      {
+        "file": "ZERO_RESIDUAL_EQUIVALENCE_REPORT.md",
+        "before_sha256": "8fae302c68c9274b63d53b2925ce96f3fdccc968dbfb56f73c8c18f14087b127",
+        "after_sha256": "8fae302c68c9274b63d53b2925ce96f3fdccc968dbfb56f73c8c18f14087b127",
+        "unchanged": true
+      }
+    ],
+    "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+    "gate1_docs_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a"
+  }
+}

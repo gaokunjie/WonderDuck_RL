@@ -1,0 +1,702 @@
+{
+  "timestamp": "2026-12-31T12:45:00.107743",
+  "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240",
+  "checkpoint_count": 3,
+  "checkpoints": [
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+      "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+      "size_bytes": 1678325,
+      "inspect": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+        "sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+        "size_bytes": 1678325,
+        "keys": [
+          "actor_state_dict",
+          "critic_state_dict",
+          "optimizer_state_dict",
+          "iter",
+          "tag",
+          "timestamp",
+          "config",
+          "env_metadata",
+          "update_counts",
+          "rng_state",
+          "probe_obs",
+          "probe_actor_output",
+          "checkpoint_format_version",
+          "adaptive_lr_state",
+          "ppo_state",
+          "rollout_state",
+          "hardstop",
+          "hardstop_reasons",
+          "training_iteration",
+          "extra"
+        ],
+        "checkpoint_format_version": "stage1_2_v1",
+        "iter": 0,
+        "tag": "initial_before_update",
+        "timestamp": "2026-12-31T12:42:57.766474",
+        "hardstop": false,
+        "hardstop_reasons": [],
+        "components": {
+          "actor_state_dict": true,
+          "critic_state_dict": true,
+          "optimizer_state_dict": true,
+          "scheduler_or_adaptive_lr": true,
+          "adaptive_lr_state": true,
+          "explicit_learning_rate_field": true,
+          "scheduler_state": false,
+          "observation_normalizer": true,
+          "observation_normalizer_keys_actor": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_keys_critic": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_count_actor": 0,
+          "observation_normalizer_count_critic": 0,
+          "rollout_training_iteration": true,
+          "rng_states": true,
+          "rng_state_keys": [
+            "numpy_random",
+            "python_random",
+            "torch_cpu",
+            "torch_cuda"
+          ],
+          "ppo_state": true,
+          "probe_obs_and_output": true,
+          "rollout_state_saved": false,
+          "rollout_state_metadata": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "update_counts": {
+            "ppo_update_calls": 0,
+            "optimizer_step_calls": 0
+          }
+        },
+        "optimizer": {
+          "param_group_count": 1,
+          "param_group_lrs": [
+            0.0003
+          ],
+          "state_nonempty_param_count": 0,
+          "state_dict_present": true
+        },
+        "config_initial_learning_rate": 0.0003,
+        "optimizer_lr_differs_from_config_initial_lr": false,
+        "adaptive_lr_state_summary": {
+          "learning_rate": 0.0003,
+          "optimizer_param_group_lrs": [
+            0.0003
+          ],
+          "optimizer_param_groups_match_scalar": true,
+          "history_available": true,
+          "update_count_total": 0
+        },
+        "ppo_state_summary": {
+          "class": "DiagnosticTelemetryPPO",
+          "learning_rate": 0.0003,
+          "counters": {
+            "ppo_update_calls": 0,
+            "optimizer_step_calls": 0
+          }
+        },
+        "missing_for_full_resume": [
+          "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+          "exact_environment_physics_state (not saved)"
+        ]
+      },
+      "restore_report": {
+        "format_version": "stage1_2_v1",
+        "checkpoint_iter": 0,
+        "checkpoint_tag": "initial_before_update",
+        "optimizer_steps_during_restore": 0,
+        "ppo_updates_during_restore": 0,
+        "actor_state_exact": true,
+        "critic_state_exact": true,
+        "optimizer_state_exact": true,
+        "normalizer": {
+          "actor": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 0,
+            "keys_equal_set": true
+          },
+          "critic": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 0,
+            "keys_equal_set": true
+          },
+          "all_exact": true
+        },
+        "normalizer_exact": true,
+        "adaptive_lr_state_present": true,
+        "adaptive_lr_state_missing_in_checkpoint": false,
+        "adaptive_lr_restored": true,
+        "adaptive_lr_consistent": true,
+        "adaptive_lr_note": null,
+        "alg_learning_rate": 0.0003,
+        "optimizer_param_group_lrs": [
+          0.0003
+        ],
+        "visited_phases_restored": true,
+        "rng_state_present": true,
+        "rng_restored": true,
+        "rng_state_exact_after_restore": true,
+        "probe_actor_output_max_abs_diff": 8.149072527885437e-10,
+        "probe_actor_output_match": true,
+        "rollout_state_saved": false,
+        "rollout_state": {
+          "saved": false,
+          "status": "UNAVAILABLE",
+          "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+          "storage_step": 0,
+          "num_envs": 64,
+          "num_transitions_per_env": 24,
+          "rollout_tensors_available": false
+        },
+        "unavailable_fields": {
+          "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+          "exact_environment_physics_state": "not_saved"
+        },
+        "restore_ok": true,
+        "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_0.pt",
+        "checkpoint_sha256": "d11a8c4c5e61c8b0b22bfdbd89d97f35d079ba4346ff763f40f02f6a38624be9",
+        "optimizer_step_calls_after_load": 0,
+        "ppo_update_calls_after_load": 0,
+        "actor_state_exact_after_load": true,
+        "critic_state_exact_after_load": true,
+        "optimizer_state_exact_after_load": true,
+        "adaptive_lr_state_in_checkpoint": {
+          "learning_rate": 0.0003,
+          "optimizer_param_group_lrs": [
+            0.0003
+          ],
+          "history_available": true,
+          "update_count_total": 0,
+          "last_kl_mean": "UNAVAILABLE",
+          "last_action": "UNAVAILABLE"
+        },
+        "ppo_state_present": true,
+        "hardstop_flag": false,
+        "hardstop_reasons": [],
+        "checkpoint_format_version": "stage1_2_v1"
+      },
+      "restore_error": null
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+      "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+      "size_bytes": 4911717,
+      "inspect": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+        "sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+        "size_bytes": 4911717,
+        "keys": [
+          "actor_state_dict",
+          "critic_state_dict",
+          "optimizer_state_dict",
+          "iter",
+          "tag",
+          "timestamp",
+          "config",
+          "env_metadata",
+          "update_counts",
+          "rng_state",
+          "probe_obs",
+          "probe_actor_output",
+          "checkpoint_format_version",
+          "adaptive_lr_state",
+          "ppo_state",
+          "rollout_state",
+          "hardstop",
+          "hardstop_reasons",
+          "training_iteration",
+          "extra"
+        ],
+        "checkpoint_format_version": "stage1_2_v1",
+        "iter": 1,
+        "tag": "iter_1",
+        "timestamp": "2026-12-31T12:42:59.026267",
+        "hardstop": false,
+        "hardstop_reasons": [],
+        "components": {
+          "actor_state_dict": true,
+          "critic_state_dict": true,
+          "optimizer_state_dict": true,
+          "scheduler_or_adaptive_lr": true,
+          "adaptive_lr_state": true,
+          "explicit_learning_rate_field": true,
+          "scheduler_state": false,
+          "observation_normalizer": true,
+          "observation_normalizer_keys_actor": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_keys_critic": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_count_actor": 1536,
+          "observation_normalizer_count_critic": 1536,
+          "rollout_training_iteration": true,
+          "rng_states": true,
+          "rng_state_keys": [
+            "numpy_random",
+            "python_random",
+            "torch_cpu",
+            "torch_cuda"
+          ],
+          "ppo_state": true,
+          "probe_obs_and_output": true,
+          "rollout_state_saved": false,
+          "rollout_state_metadata": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "update_counts": {
+            "ppo_update_calls": 1,
+            "optimizer_step_calls": 20
+          }
+        },
+        "optimizer": {
+          "param_group_count": 1,
+          "param_group_lrs": [
+            1e-05
+          ],
+          "state_nonempty_param_count": 17,
+          "state_dict_present": true
+        },
+        "config_initial_learning_rate": 0.0003,
+        "optimizer_lr_differs_from_config_initial_lr": true,
+        "adaptive_lr_state_summary": {
+          "learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "optimizer_param_groups_match_scalar": true,
+          "history_available": true,
+          "update_count_total": 20
+        },
+        "ppo_state_summary": {
+          "class": "DiagnosticTelemetryPPO",
+          "learning_rate": 1e-05,
+          "counters": {
+            "ppo_update_calls": 1,
+            "optimizer_step_calls": 20
+          }
+        },
+        "missing_for_full_resume": [
+          "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+          "exact_environment_physics_state (not saved)"
+        ]
+      },
+      "restore_report": {
+        "format_version": "stage1_2_v1",
+        "checkpoint_iter": 1,
+        "checkpoint_tag": "iter_1",
+        "optimizer_steps_during_restore": 0,
+        "ppo_updates_during_restore": 0,
+        "actor_state_exact": true,
+        "critic_state_exact": true,
+        "optimizer_state_exact": true,
+        "normalizer": {
+          "actor": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 1536,
+            "keys_equal_set": true
+          },
+          "critic": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 1536,
+            "keys_equal_set": true
+          },
+          "all_exact": true
+        },
+        "normalizer_exact": true,
+        "adaptive_lr_state_present": true,
+        "adaptive_lr_state_missing_in_checkpoint": false,
+        "adaptive_lr_restored": true,
+        "adaptive_lr_consistent": true,
+        "adaptive_lr_note": null,
+        "alg_learning_rate": 1e-05,
+        "optimizer_param_group_lrs": [
+          1e-05
+        ],
+        "visited_phases_restored": true,
+        "rng_state_present": true,
+        "rng_restored": true,
+        "rng_state_exact_after_restore": true,
+        "probe_actor_output_max_abs_diff": 1.4901161193847656e-08,
+        "probe_actor_output_match": true,
+        "rollout_state_saved": false,
+        "rollout_state": {
+          "saved": false,
+          "status": "UNAVAILABLE",
+          "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+          "storage_step": 0,
+          "num_envs": 64,
+          "num_transitions_per_env": 24,
+          "rollout_tensors_available": false
+        },
+        "unavailable_fields": {
+          "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+          "exact_environment_physics_state": "not_saved"
+        },
+        "restore_ok": true,
+        "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+        "checkpoint_sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+        "optimizer_step_calls_after_load": 20,
+        "ppo_update_calls_after_load": 1,
+        "actor_state_exact_after_load": true,
+        "critic_state_exact_after_load": true,
+        "optimizer_state_exact_after_load": true,
+        "adaptive_lr_state_in_checkpoint": {
+          "learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "history_available": true,
+          "update_count_total": 20,
+          "last_kl_mean": 0.026392534375190735,
+          "last_action": "unchanged"
+        },
+        "ppo_state_present": true,
+        "hardstop_flag": false,
+        "hardstop_reasons": [],
+        "checkpoint_format_version": "stage1_2_v1"
+      },
+      "restore_error": null
+    },
+    {
+      "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+      "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+      "size_bytes": 4913680,
+      "inspect": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+        "sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+        "size_bytes": 4913680,
+        "keys": [
+          "actor_state_dict",
+          "critic_state_dict",
+          "optimizer_state_dict",
+          "iter",
+          "tag",
+          "timestamp",
+          "config",
+          "env_metadata",
+          "update_counts",
+          "rng_state",
+          "probe_obs",
+          "probe_actor_output",
+          "checkpoint_format_version",
+          "adaptive_lr_state",
+          "ppo_state",
+          "rollout_state",
+          "hardstop",
+          "hardstop_reasons",
+          "training_iteration",
+          "extra"
+        ],
+        "checkpoint_format_version": "stage1_2_v1",
+        "iter": 1,
+        "tag": "hardstop_iter1",
+        "timestamp": "2026-12-31T12:42:59.036716",
+        "hardstop": true,
+        "hardstop_reasons": [
+          "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+        ],
+        "components": {
+          "actor_state_dict": true,
+          "critic_state_dict": true,
+          "optimizer_state_dict": true,
+          "scheduler_or_adaptive_lr": true,
+          "adaptive_lr_state": true,
+          "explicit_learning_rate_field": true,
+          "scheduler_state": false,
+          "observation_normalizer": true,
+          "observation_normalizer_keys_actor": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_keys_critic": [
+            "obs_normalizer._mean",
+            "obs_normalizer._std",
+            "obs_normalizer._var",
+            "obs_normalizer.count"
+          ],
+          "observation_normalizer_count_actor": 1536,
+          "observation_normalizer_count_critic": 1536,
+          "rollout_training_iteration": true,
+          "rng_states": true,
+          "rng_state_keys": [
+            "numpy_random",
+            "python_random",
+            "torch_cpu",
+            "torch_cuda"
+          ],
+          "ppo_state": true,
+          "probe_obs_and_output": true,
+          "rollout_state_saved": false,
+          "rollout_state_metadata": {
+            "saved": false,
+            "status": "UNAVAILABLE",
+            "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+            "storage_step": 0,
+            "num_envs": 64,
+            "num_transitions_per_env": 24,
+            "rollout_tensors_available": false
+          },
+          "update_counts": {
+            "ppo_update_calls": 1,
+            "optimizer_step_calls": 20
+          }
+        },
+        "optimizer": {
+          "param_group_count": 1,
+          "param_group_lrs": [
+            1e-05
+          ],
+          "state_nonempty_param_count": 17,
+          "state_dict_present": true
+        },
+        "config_initial_learning_rate": 0.0003,
+        "optimizer_lr_differs_from_config_initial_lr": true,
+        "adaptive_lr_state_summary": {
+          "learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "optimizer_param_groups_match_scalar": true,
+          "history_available": true,
+          "update_count_total": 20
+        },
+        "ppo_state_summary": {
+          "class": "DiagnosticTelemetryPPO",
+          "learning_rate": 1e-05,
+          "counters": {
+            "ppo_update_calls": 1,
+            "optimizer_step_calls": 20
+          }
+        },
+        "missing_for_full_resume": [
+          "rollout_storage_contents (not serialized; stock PPO.update clears storage)",
+          "exact_environment_physics_state (not saved)"
+        ]
+      },
+      "restore_report": {
+        "format_version": "stage1_2_v1",
+        "checkpoint_iter": 1,
+        "checkpoint_tag": "hardstop_iter1",
+        "optimizer_steps_during_restore": 0,
+        "ppo_updates_during_restore": 0,
+        "actor_state_exact": true,
+        "critic_state_exact": true,
+        "optimizer_state_exact": true,
+        "normalizer": {
+          "actor": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 1536,
+            "keys_equal_set": true
+          },
+          "critic": {
+            "normalizer_keys_saved": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "normalizer_keys_current": [
+              "obs_normalizer._mean",
+              "obs_normalizer._std",
+              "obs_normalizer._var",
+              "obs_normalizer.count"
+            ],
+            "present": true,
+            "exact": true,
+            "count": 1536,
+            "keys_equal_set": true
+          },
+          "all_exact": true
+        },
+        "normalizer_exact": true,
+        "adaptive_lr_state_present": true,
+        "adaptive_lr_state_missing_in_checkpoint": false,
+        "adaptive_lr_restored": true,
+        "adaptive_lr_consistent": true,
+        "adaptive_lr_note": null,
+        "alg_learning_rate": 1e-05,
+        "optimizer_param_group_lrs": [
+          1e-05
+        ],
+        "visited_phases_restored": true,
+        "rng_state_present": true,
+        "rng_restored": true,
+        "rng_state_exact_after_restore": true,
+        "probe_actor_output_max_abs_diff": 1.4901161193847656e-08,
+        "probe_actor_output_match": true,
+        "rollout_state_saved": false,
+        "rollout_state": {
+          "saved": false,
+          "status": "UNAVAILABLE",
+          "reason": "rollout storage contents are not serialized; stock PPO.update() clears storage at each iteration boundary and exact MuJoCo/environment/episode-controller state is not saved. Resume can restore params/optimizer/normalizer/adaptive LR/RNG and restart env resets, but cannot reproduce exact mid-episode physics state or in-flight rollout tensors.",
+          "storage_step": 0,
+          "num_envs": 64,
+          "num_transitions_per_env": 24,
+          "rollout_tensors_available": false
+        },
+        "unavailable_fields": {
+          "rollout_storage_contents": "not_serialized_at_iteration_boundary",
+          "exact_environment_physics_state": "not_saved"
+        },
+        "restore_ok": true,
+        "checkpoint_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+        "checkpoint_sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+        "optimizer_step_calls_after_load": 20,
+        "ppo_update_calls_after_load": 1,
+        "actor_state_exact_after_load": true,
+        "critic_state_exact_after_load": true,
+        "optimizer_state_exact_after_load": true,
+        "adaptive_lr_state_in_checkpoint": {
+          "learning_rate": 1e-05,
+          "optimizer_param_group_lrs": [
+            1e-05
+          ],
+          "history_available": true,
+          "update_count_total": 20,
+          "last_kl_mean": 0.026392534375190735,
+          "last_action": "unchanged"
+        },
+        "ppo_state_present": true,
+        "hardstop_flag": true,
+        "hardstop_reasons": [
+          "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+        ],
+        "checkpoint_format_version": "stage1_2_v1"
+      },
+      "restore_error": null
+    }
+  ],
+  "same_state_pair_comparison": {
+    "model_1_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_1.pt",
+    "model_1_sha256": "445511dad6536604411cbb300d6c7f765a097c599adac52a96c7563eb4c7c37f",
+    "hardstop_path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/checkpoints/model_hardstop_iter1.pt",
+    "hardstop_sha256": "24872c705776e2109e82c15bb8aa93b5be9cd89231a15c9802b734e632bbb9e7",
+    "same_file_bytes": false,
+    "actor_state_equal": true,
+    "critic_state_equal": true,
+    "optimizer_state_equal": true,
+    "adaptive_lr_state_equal": true,
+    "adaptive_lr_history_len_a": 20,
+    "adaptive_lr_history_len_b": 20,
+    "rng_state_dict_equal": true,
+    "probe_obs_equal": true,
+    "probe_actor_output_max_abs_diff": 0.0,
+    "tags": {
+      "model_1": "iter_1",
+      "hardstop": "hardstop_iter1"
+    },
+    "hardstop_flags": {
+      "model_1": false,
+      "hardstop": true
+    },
+    "hardstop_reasons": {
+      "model_1": [],
+      "hardstop": [
+        "historical_stage1_numerical_deviation_iter1:max_abs_diff=0.029451829249610206:max_rel_diff=0.014226114849595827"
+      ]
+    }
+  },
+  "optimizer_steps_during_restore": 0,
+  "ppo_updates_during_restore": 0,
+  "simulation_executed": false,
+  "training_executed": false
+}

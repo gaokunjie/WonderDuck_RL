@@ -1,0 +1,10 @@
+run_id=smoke_gate42c_64env_5it_seed2001_20261231_113811
+run_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811
+started_at=2026-12-31T11:38:11+08:00
+script=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/scripts/run_smoke.sh
+config=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/smoke_config.yaml
+command=scripts/run_smoke.sh 
+repo=/home/kelly/WonderDuck_RL/wonderduck_rl
+git_branch=golden-rooster-stage1
+git_commit=d68b3acc97605d966857ca95d66d26f9e3fbbcc8
+python=/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/bin/python

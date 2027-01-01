@@ -1,0 +1,21 @@
+{
+  "gate3_timeout_bootstrap_test": {
+    "pass": true,
+    "checks": {
+      "timeout_row_bootstrapped": true,
+      "safety_row_not_bootstrapped": true,
+      "dones_stored_both_done": true,
+      "timeouts_flag_distinguishes_rows": true,
+      "stored_rewards": [
+        2.490000009536743,
+        0.5
+      ],
+      "expected": [
+        2.49,
+        0.5
+      ],
+      "gamma": 0.995
+    },
+    "note": "Uses real rsl_rl 5.0.1 PPO.process_env_step: extras['time_outs']=True adds gamma*transition.values for timeout only; safety termination (dones=1, time_out=False) receives no timeout bootstrap."
+  }
+}

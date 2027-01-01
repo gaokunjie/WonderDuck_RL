@@ -1,0 +1,4 @@
+=== Stage1.2 historical phase analysis (CLI; synthetic temp output dir not part of deliverables) ===
+PHASE_ANALYSIS_HISTORICAL_DONE 150 10 {'init': 0, 'A_transfer': 0, 'A_hold': 0, 'B_transfer': 2, 'B_hold': 22, 'B_return': 0, 'A_hold2': 0, 'A_return': 0, 'center': 0}
+=== Stage1.2 read-only audit (rewrites analysis/stage1_2_audit.json only) ===
+STAGE1_2_AUDIT_WRITTEN /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_2/analysis/stage1_2_audit.json model0_sha d6f0202295c3 model5_sha 1391583d69be frozen True

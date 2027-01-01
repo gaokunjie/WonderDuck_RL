@@ -1,0 +1,54 @@
+{
+  "contact_stats": {
+    "steps_total": 780,
+    "slot_invalid_steps": 0,
+    "mask_pattern_counts": {
+      "L1_R1": 780
+    },
+    "left_contact_start": 1,
+    "left_contact_end": 0,
+    "left_contact_switch": 0,
+    "right_contact_start": 1,
+    "right_contact_end": 0,
+    "right_contact_switch": 0,
+    "left_reimpact": 0,
+    "right_reimpact": 0,
+    "contact_gate_true_steps": 780,
+    "contact_gate_true_b_hold_steps": 75,
+    "b_hold_steps": 75,
+    "all_slot_valid": true,
+    "normal_contact_mask_stable": true
+  },
+  "slot_layout": {
+    "version": "gate42_canonical_geom_slots_v1",
+    "bits": {
+      "0": "sole_ground",
+      "1": "upper_ground",
+      "2": "sole_other",
+      "3": "upper_other"
+    },
+    "left_geoms": [
+      "left_foot_collision",
+      "left_foot_upper_collision"
+    ],
+    "right_geoms": [
+      "right_foot_collision",
+      "right_foot_upper_collision"
+    ],
+    "secondary_terrain": "terrain",
+    "ordering_invariant": true,
+    "sensor_slot_dependency": false
+  },
+  "geom_ids": {
+    "terrain": 0,
+    "left_foot_collision": 52,
+    "left_foot_upper_collision": 49,
+    "right_foot_collision": 117,
+    "right_foot_upper_collision": 114
+  },
+  "source_probe": {
+    "one_env_probe_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/analysis/probe_contact_1env_summary.json",
+    "probe_raw_order_patterns": 2,
+    "note": "raw Warp contact rows are world-interleaved/reorderable; canonical geom-pair semantic slots used"
+  }
+}

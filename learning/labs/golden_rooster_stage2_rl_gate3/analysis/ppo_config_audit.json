@@ -1,0 +1,104 @@
+{
+  "gate3_ppo_config_audit": {
+    "pass": true,
+    "checks": {
+      "rsl_rl_version_5_0_1": true,
+      "num_envs_default_64": true,
+      "num_steps_per_env_24": true,
+      "actor_obs_59": true,
+      "critic_obs_78": true,
+      "action_dim_14": true,
+      "action_clip_1": true,
+      "residual_scale_0p01_rad": true,
+      "actor_hidden_512_256_128": true,
+      "critic_hidden_512_256_128": true,
+      "elu_activation": true,
+      "obs_normalization_actor_critic": true,
+      "normalizer_state_dict_present": true,
+      "gaussian_init_std_0p3": true,
+      "actor_output_init_near_zero": true,
+      "actor_output_gain_0p01_less_than_input_gain": true,
+      "gamma_0p995": true,
+      "lam_0p95": true,
+      "lr_3e_4_adaptive": true,
+      "clip_param_0p2": true,
+      "ppo_epochs_minibatches": true,
+      "no_symmetry_no_rnd": true,
+      "eval_seeds_disjoint_from_train_seed": true
+    },
+    "resolved_config": {
+      "num_envs": 64,
+      "num_steps_per_env": 24,
+      "save_interval": 5,
+      "max_iterations": 10,
+      "seed": 1001,
+      "eval_seeds": [
+        0,
+        1,
+        2
+      ],
+      "actor": {
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": true,
+        "distribution_cfg": {
+          "class_name": "GaussianDistribution",
+          "init_std": 0.3,
+          "std_type": "scalar"
+        }
+      },
+      "actor_output_init_gain": 0.01,
+      "critic": {
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": true
+      },
+      "algorithm": {
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "learning_rate": 0.0003,
+        "schedule": "adaptive",
+        "desired_kl": 0.01,
+        "gamma": 0.995,
+        "lam": 0.95,
+        "clip_param": 0.2,
+        "entropy_coef": 0.01,
+        "value_loss_coef": 1.0,
+        "use_clipped_value_loss": true,
+        "max_grad_norm": 1.0,
+        "normalize_advantage_per_mini_batch": false,
+        "optimizer": "adam"
+      },
+      "action_clip": 1.0,
+      "residual_scale_rad": 0.01,
+      "reward_target_load_bw": 15.0,
+      "reward_upper_load_bw": 25.0,
+      "reward_peak_soft_bw": 18.0,
+      "reward_rolling_soft_bw": 12.0,
+      "max_episode_steps": 780
+    },
+    "model_probe": {
+      "actor_initial_output_abs_max": 0.0008601456065662205,
+      "actor_initial_output_abs_mean": 0.0002922892163041979,
+      "actor_last_layer_weight_norm": 0.037416573613882065,
+      "actor_first_layer_weight_norm": 13.082921028137207,
+      "actor_std_param_mean": 0.30000004172325134,
+      "actor_state_dict_has_normalizer": true,
+      "critic_state_dict_has_normalizer": true
+    },
+    "notes": [
+      "Audited rsl_rl 5.0.1 PPO/MLPModel/RolloutStorage used directly; official WonderDuckOnPolicyRunner not modified.",
+      "Actor output layer orthogonal gain=0.01/bias=0 gives initial deterministic residual mean near zero (max abs < 0.001 on probe); exploration std=0.3 normalized -> ~0.003 rad residual sigma (3.3 sigma at clip1, residual scale0.01rad).",
+      "No symmetry, no RND, no expert BC in Gate 3 smoke; reward weights are initial design not training-validated.",
+      "Smoke-only CLI enforces num_envs=64 and 5-20 iterations; no 256/512/large training allowed."
+    ]
+  }
+}

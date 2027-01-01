@@ -1,0 +1,215 @@
+{
+  "gate": "Gate 4 - T15 controlled Residual PPO training protocol design and pre-audit",
+  "date": "2026-12-30",
+  "project_directory": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3",
+  "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "baseline_branch": "golden-rooster-stage1",
+  "gate1_docs_git_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a",
+  "gate2_docs_git_commit": "45da33c7b7395bc866ed80260bf564180936afa6",
+  "gate3_docs_git_commit": "a3f2fe8bb589c68ea531aee311787f15e7e5cc18",
+  "gate4_docs_git_commit": "a7d133c6c2791f7ca306d600f08423a059c163bd",
+  "required_reports": [
+    "GATE4_REWARD_AUDIT.md",
+    "GATE4_TRAINING_PROTOCOL.md",
+    "GATE4_EVALUATION_CONTRACT.md",
+    "GATE4_STOPPING_RULES.md",
+    "GATE4_RISK_REGISTER.md"
+  ],
+  "files_sha256": {
+    "GATE4_REWARD_AUDIT.md": "cf043d3f9d0d2715f8366a298517adf01fef1db4b2632e776e3b4c6b0c10f37e",
+    "GATE4_TRAINING_PROTOCOL.md": "de8e074b38429a4b98fb989883ac5bb688233ca81ff16da96c7d2ce2bac03341",
+    "GATE4_EVALUATION_CONTRACT.md": "204faf1eb5b463046f3d1babb54629a15401a71a4049ba8d8443ebac0f28febf",
+    "GATE4_STOPPING_RULES.md": "3be181f5e97e0696030768ac708e622e97830df83e2b29c761284b62014ca6f0",
+    "GATE4_RISK_REGISTER.md": "83fb0a1ba6783a8780a199e49e1a8fb42a511dda90f028afe05345603a37544d",
+    "gate4_reward_audit.py": "432aff85fda8420e8d709585001de34bd36e75392c46d19b48370b459fecf73e",
+    "gate4_log_audit.py": "62e55576466a16699e678d4ba62c94ea1dd753dc59f5d44cb29991a152faf530",
+    "analysis/gate4_reward_analysis.json": "3a548644db3316b6d9e6265a65d61d2dfbb1efb6377f6584d52ee299ca04b21e",
+    "analysis/gate4_log_audit.json": "bc3b66297b59fcc284e32fd3884329473d0cb2cf4620218f55af65b300bf5f34",
+    "analysis/gate4_evidence_before.json": "297d39e63310ae01647ad82edc7fc7bfc0c82f23c45c5b505e9a82b309112cce",
+    "analysis/gate4_evidence_after.json": "5bdf6a49900fd71f6c045ca9c988af69aa8768bb5ede3ba3221e6d8280435fae"
+  },
+  "evidence_protection": {
+    "gate1_gate2_verify_pass": true,
+    "gate1_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+    "gate2_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+    "gate3_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+    "gate3_files_checked": 42,
+    "gate3_files_changed": [],
+    "gate3_unchanged_all": true,
+    "gate4_training_or_sim_launched": false,
+    "gate4_docs_commit": "a7d133c6c2791f7ca306d600f08423a059c163bd"
+  },
+  "read_only_voice_evidence_sha256": {
+    "gate3_manifest.json": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+    "analysis/eval_smoke_model10.json": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+    "runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+    "../golden_rooster_stage2_rl/analysis/gate1_manifest.json": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+    "../golden_rooster_stage2_rl_gate2/gate2_manifest.json": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc"
+  },
+  "audit_summary": {
+    "reward_audit_pass": true,
+    "log_eval_coverage_checks": {
+      "step_log_required_metrics_present": true,
+      "iter_log_basic_stability_fields_present": true,
+      "eval_required_fields_complete_all_seeds": true,
+      "gate4_new_stability_logging_implemented": false,
+      "approx_kl_logged": false,
+      "grad_norm_logged": false,
+      "normalizer_stats_logged": false
+    },
+    "missing_gate4_stability_log_fields": [
+      "approx_kl_mean",
+      "approx_kl_max",
+      "actor_grad_norm_preclip",
+      "critic_grad_norm_preclip",
+      "actor_obs_normalizer_count",
+      "actor_obs_normalizer_mean_l2",
+      "actor_obs_normalizer_min_std",
+      "critic_obs_normalizer_count",
+      "critic_obs_normalizer_mean_l2",
+      "critic_obs_normalizer_min_std",
+      "value_loss_ema",
+      "policy_entropy_mean"
+    ],
+    "reward_conflicts_found": [
+      "load reward plateau at L<=15% with no lower-bound penalty vs T15 band 14-16%",
+      "rolling10 soft12% penalizes T15 target mean15% while lower load<=12% earns higher load+roll reward (4.0 vs 3.82 at constant15%)",
+      "steps_gt15 has no direct reward term (T15 mean15 naturally exceeds 15; diagnostic/T10 gate only)",
+      "slip reward cost near limit small relative to 1pp load reward; hover/contact quality not explicitly gated in reward",
+      "support_com constant +2 outside B_hold; posture penalty magnitude can dominate load in smoke phases"
+    ],
+    "protocol_status": "designed_only_pending_approval",
+    "proposed_T15_v1_config": {
+      "num_envs": 64,
+      "num_steps_per_env": 24,
+      "minibatch_transitions": 384,
+      "epochs": 5,
+      "learning_rate_recommendation": "fixed 1e-4 (D unapproved; adaptive oscillated 1e-5..2.56e-4 in smoke)",
+      "gamma": 0.995,
+      "lam": 0.95,
+      "clip_param": 0.2,
+      "entropy_coef": 0.01,
+      "train_seed": 2001,
+      "eval_seeds": [
+        0,
+        1,
+        2
+      ],
+      "budget_segments_iterations": [
+        250,
+        1000,
+        2000,
+        4000,
+        6000
+      ],
+      "checkpoint_interval_iter": 100,
+      "eval_interval_iter": {
+        "<=2000": 250,
+        ">2000": 500,
+        "segment_end_always": true
+      },
+      "estimated_time_per_iter_s": [
+        1.1,
+        1.6
+      ],
+      "estimated_training_time_max_h": [
+        1.7,
+        2.7
+      ]
+    },
+    "evaluation_contract": {
+      "required_eval_seeds": [
+        0,
+        1,
+        2
+      ],
+      "complete_steps": 780,
+      "T15_pass_requires": {
+        "mean_range_pct": [
+          14.0,
+          16.0
+        ],
+        "single_step_peak_lt_pct": 20.0,
+        "all_21_checks": true,
+        "complete_780": true,
+        "right_light_contact": true
+      },
+      "required_metrics": [
+        "official_21",
+        "T15_mean",
+        "single_step_peak",
+        "rolling_10step_peak",
+        "steps_gt15",
+        "contact_loss",
+        "hover",
+        "reimpact",
+        "com_margin",
+        "slip",
+        "soft_margin",
+        "torque_ratio",
+        "saturation",
+        "return_error"
+      ]
+    },
+    "stopping_rules": {
+      "hard_stop": [
+        "NaN/Inf",
+        "OOM",
+        "reset/controller anomaly",
+        "checkpoint/resume mismatch",
+        "eval incomplete/safety/21check fail",
+        "baseline evidence changed",
+        "process limit violation"
+      ],
+      "review_thresholds_D_unapproved": {
+        "policy_std": [
+          0.05,
+          1.0
+        ],
+        "approx_kl_mean_hard": 0.1,
+        "approx_kl_mean_review": 0.03,
+        "entropy_hard": [
+          1.0,
+          6.0
+        ],
+        "entropy_review": [
+          2.5,
+          4.0
+        ],
+        "value_loss_review": 2000,
+        "value_loss_hard": 10000,
+        "grad_norm_review": 10,
+        "grad_norm_hard": 100,
+        "safety_term_fraction_review": 0.05,
+        "T15_mean_degrade_pp": 1.0,
+        "single_peak_degrade_pp": 5.0,
+        "no_improve_violation_pp": 0.2
+      }
+    },
+    "no_training_or_simulation_started": true,
+    "no_new_simulation_process_started": true,
+    "gate1_gate2_gate3_evidence_unchanged": true,
+    "pending_human_decision": [
+      "approve/modify T15 reward v1 and stability logging prerequisite",
+      "approve protocol/config/segment S0 launch",
+      "approve any future T15 robustness/perturbation or later stages separately"
+    ]
+  },
+  "stop_conditions": {
+    "training_started": false,
+    "simulation_training_process_started": false,
+    "ppo_started": false,
+    "new_long_simulation_started": false,
+    "env_count_expanded": false,
+    "frozen_controller_target_ff_bam_changed": false,
+    "original_21_checks_or_thresholds_changed": false,
+    "history_run_deleted_or_overwritten": false
+  },
+  "notes": [
+    "Gate4 only audit/analysis/protocol/offline audit tools; no training or simulation process was launched.",
+    "All Gate1/Gate2/Gate3 evidence files and frozen baseline SHA verified unchanged; Gate3 smoke checkpoints and eval artifacts read-only.",
+    "Gate4 reports distinguish A tested facts, B observations, C unverified hypotheses, D unapproved recommendations.",
+    "This manifest excludes its own hash; reports contain core SHA and git commits."
+  ]
+}

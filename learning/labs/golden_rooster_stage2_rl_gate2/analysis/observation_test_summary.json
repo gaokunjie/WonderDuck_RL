@@ -1,0 +1,241 @@
+{
+  "gate2_observation_tests": {
+    "pass": true,
+    "tests": {
+      "dimensions": {
+        "actor_dim": 59,
+        "privileged_dim": 19,
+        "critic_dim": 78,
+        "term_dims": {
+          "base_ang_vel": 3,
+          "projected_gravity": 3,
+          "joint_pos_rel": 14,
+          "joint_vel": 14,
+          "last_residual": 14,
+          "phase_one_hot": 9,
+          "sA": 1,
+          "sB": 1
+        },
+        "pass": true
+      },
+      "content": {
+        "checks": {
+          "ang_vel_slice": true,
+          "gravity_slice": true,
+          "joint_pos_rel_slice": true,
+          "joint_vel_slice": true,
+          "last_residual_slice": true,
+          "phase_one_hot_slice": true,
+          "phase_sum_is_one": true,
+          "sA_sB_slice": true,
+          "encoder_bias_added_to_joint_pos": true,
+          "encoder_bias_other_slices_unchanged": true,
+          "actor_ignores_privileged_mutations": true,
+          "critic_equals_actor_plus_privileged": true,
+          "privileged_force_normalized_by_bw": true,
+          "validation_errors_raised": true
+        },
+        "all_pass": true
+      }
+    },
+    "actor_names": [
+      "base_ang_vel_x",
+      "base_ang_vel_y",
+      "base_ang_vel_z",
+      "projected_gravity_x",
+      "projected_gravity_y",
+      "projected_gravity_z",
+      "joint_pos_rel_left_hip_yaw",
+      "joint_pos_rel_left_hip_roll",
+      "joint_pos_rel_left_hip_pitch",
+      "joint_pos_rel_left_knee",
+      "joint_pos_rel_left_ankle",
+      "joint_pos_rel_neck_pitch",
+      "joint_pos_rel_head_pitch",
+      "joint_pos_rel_head_yaw",
+      "joint_pos_rel_head_roll",
+      "joint_pos_rel_right_hip_yaw",
+      "joint_pos_rel_right_hip_roll",
+      "joint_pos_rel_right_hip_pitch",
+      "joint_pos_rel_right_knee",
+      "joint_pos_rel_right_ankle",
+      "joint_vel_left_hip_yaw",
+      "joint_vel_left_hip_roll",
+      "joint_vel_left_hip_pitch",
+      "joint_vel_left_knee",
+      "joint_vel_left_ankle",
+      "joint_vel_neck_pitch",
+      "joint_vel_head_pitch",
+      "joint_vel_head_yaw",
+      "joint_vel_head_roll",
+      "joint_vel_right_hip_yaw",
+      "joint_vel_right_hip_roll",
+      "joint_vel_right_hip_pitch",
+      "joint_vel_right_knee",
+      "joint_vel_right_ankle",
+      "last_residual_left_hip_yaw",
+      "last_residual_left_hip_roll",
+      "last_residual_left_hip_pitch",
+      "last_residual_left_knee",
+      "last_residual_left_ankle",
+      "last_residual_neck_pitch",
+      "last_residual_head_pitch",
+      "last_residual_head_yaw",
+      "last_residual_head_roll",
+      "last_residual_right_hip_yaw",
+      "last_residual_right_hip_roll",
+      "last_residual_right_hip_pitch",
+      "last_residual_right_knee",
+      "last_residual_right_ankle",
+      "phase_init",
+      "phase_A_transfer",
+      "phase_A_hold",
+      "phase_B_transfer",
+      "phase_B_hold",
+      "phase_B_return",
+      "phase_A_hold2",
+      "phase_A_return",
+      "phase_center",
+      "sA",
+      "sB"
+    ],
+    "privileged_names": [
+      "base_lin_vel_x",
+      "base_lin_vel_y",
+      "base_lin_vel_z",
+      "com_rel_home_x",
+      "com_rel_home_y",
+      "com_rel_home_z",
+      "com_vel_fd_x",
+      "com_vel_fd_y",
+      "com_vel_fd_z",
+      "left_contact_count",
+      "right_contact_count",
+      "left_normal_force_bw",
+      "right_normal_force_bw",
+      "left_min_z",
+      "left_upper_min_z",
+      "right_min_z",
+      "right_upper_min_z",
+      "other_contact_count",
+      "self_collision_found"
+    ],
+    "actor_terms": [
+      {
+        "name": "base_ang_vel",
+        "dim": 3,
+        "unit": "rad/s",
+        "range": "unbounded (body-frame angular velocity)",
+        "source": "IMU/robot.data.root_link_ang_vel_b"
+      },
+      {
+        "name": "projected_gravity",
+        "dim": 3,
+        "unit": "unitless",
+        "range": "[-1, 1] (unit vector components)",
+        "source": "IMU/robot.data.projected_gravity_b"
+      },
+      {
+        "name": "joint_pos_rel",
+        "dim": 14,
+        "unit": "rad",
+        "range": "[physical_joint_limit - HOME] per joint",
+        "source": "joint encoders (bias view; minus HOME)"
+      },
+      {
+        "name": "joint_vel",
+        "dim": 14,
+        "unit": "rad/s",
+        "range": "unbounded",
+        "source": "joint velocity sensor/robot.data.joint_vel"
+      },
+      {
+        "name": "last_residual",
+        "dim": 14,
+        "unit": "normalized action",
+        "range": "[-1, 1]",
+        "source": "previous executed clipped residual u"
+      },
+      {
+        "name": "phase_one_hot",
+        "dim": 9,
+        "unit": "one-hot",
+        "range": "{0,1}; sum=1",
+        "source": "frozen phase schedule step_idx"
+      },
+      {
+        "name": "sA",
+        "dim": 1,
+        "unit": "progress",
+        "range": "[0, 1]",
+        "source": "frozen schedule sA"
+      },
+      {
+        "name": "sB",
+        "dim": 1,
+        "unit": "progress",
+        "range": "[0, 1]",
+        "source": "frozen schedule sB"
+      }
+    ],
+    "privileged_terms": [
+      {
+        "name": "base_lin_vel",
+        "dim": 3,
+        "unit": "m/s",
+        "range": "unbounded",
+        "source": "robot.data.root_link_vel_w / base linear velocity"
+      },
+      {
+        "name": "com_rel_home",
+        "dim": 3,
+        "unit": "m",
+        "range": "relative to HOME COM",
+        "source": "simulator subtree COM minus HOME COM"
+      },
+      {
+        "name": "com_vel_fd",
+        "dim": 3,
+        "unit": "m/s",
+        "range": "unbounded",
+        "source": "simulator COM finite-difference velocity"
+      },
+      {
+        "name": "foot_contact_count",
+        "dim": 2,
+        "unit": "count",
+        "range": ">=0",
+        "source": "per-foot contact sensor contact_count"
+      },
+      {
+        "name": "foot_normal_force_bw",
+        "dim": 2,
+        "unit": "BW",
+        "range": ">=0",
+        "source": "per-foot normal_force_sum / weight_n"
+      },
+      {
+        "name": "foot_min_z",
+        "dim": 4,
+        "unit": "m",
+        "range": "world z",
+        "source": "simulator mesh minimum z: left, left_upper, right, right_upper"
+      },
+      {
+        "name": "other_contact_count",
+        "dim": 1,
+        "unit": "count",
+        "range": ">=0",
+        "source": "non-foot body ground contact count"
+      },
+      {
+        "name": "self_collision_found",
+        "dim": 1,
+        "unit": "count",
+        "range": ">=0",
+        "source": "self-collision sensor found count"
+      }
+    ],
+    "normalization": "raw physical units as specified; policy uses running observation normalizer (obs_normalization=True, mean/std from training, baked into ONNX); no uninformative constant padding dimensions"
+  }
+}

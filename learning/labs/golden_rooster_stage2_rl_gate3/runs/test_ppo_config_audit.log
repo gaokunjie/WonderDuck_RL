@@ -1,0 +1,4 @@
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+PPO_CONFIG_AUDIT_PASS=True out=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/analysis/ppo_config_audit.json

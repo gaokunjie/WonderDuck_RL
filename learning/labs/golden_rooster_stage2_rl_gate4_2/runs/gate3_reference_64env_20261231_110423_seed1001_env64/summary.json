@@ -1,0 +1,104 @@
+{
+  "gate": "Gate 4.2 frozen Gate3 reference residual=0 64-env run",
+  "run_id": "gate3_reference_64env_20261231_110423_seed1001_env64",
+  "mode": "gate3_reference_64env",
+  "read_only_gate3_import": true,
+  "no_ppo_optimizer_update": true,
+  "num_envs": 64,
+  "seed": 1001,
+  "steps_executed": 780,
+  "total_time_s": 37.745465457002865,
+  "trajectory_npz": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/gate3_reference_64env_20261231_110423_seed1001_env64/trajectory_reference_gate3.npz",
+  "gate3_env_metadata": {
+    "num_envs": 64,
+    "seed": 1001,
+    "device": "cuda:0",
+    "physics_dt": 0.005,
+    "step_dt": 0.02,
+    "physics_hz": 200.0,
+    "control_hz": 50.0,
+    "max_episode_steps": 780,
+    "friction": 1.0,
+    "actuator_calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+    "weight_n": 7.655135400000001,
+    "actor_obs_dim": 59,
+    "critic_obs_dim": 78,
+    "action_dim": 14,
+    "residual_scale_rad": 0.01,
+    "action_clip": 1.0,
+    "reward_config": {
+      "num_envs": 64,
+      "num_steps_per_env": 24,
+      "save_interval": 5,
+      "max_iterations": 10,
+      "seed": 1001,
+      "eval_seeds": [
+        0,
+        1,
+        2
+      ],
+      "actor": {
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": true,
+        "distribution_cfg": {
+          "class_name": "GaussianDistribution",
+          "init_std": 0.3,
+          "std_type": "scalar"
+        }
+      },
+      "actor_output_init_gain": 0.01,
+      "critic": {
+        "hidden_dims": [
+          512,
+          256,
+          128
+        ],
+        "activation": "elu",
+        "obs_normalization": true
+      },
+      "algorithm": {
+        "num_learning_epochs": 5,
+        "num_mini_batches": 4,
+        "learning_rate": 0.0003,
+        "schedule": "adaptive",
+        "desired_kl": 0.01,
+        "gamma": 0.995,
+        "lam": 0.95,
+        "clip_param": 0.2,
+        "entropy_coef": 0.01,
+        "value_loss_coef": 1.0,
+        "use_clipped_value_loss": true,
+        "max_grad_norm": 1.0,
+        "normalize_advantage_per_mini_batch": false,
+        "optimizer": "adam"
+      },
+      "action_clip": 1.0,
+      "residual_scale_rad": 0.01,
+      "reward_target_load_bw": 15.0,
+      "reward_upper_load_bw": 25.0,
+      "reward_peak_soft_bw": 18.0,
+      "reward_rolling_soft_bw": 12.0,
+      "max_episode_steps": 780
+    },
+    "gate3_base_env_meta_keys": [
+      "base_task_source",
+      "commands",
+      "contact_sensor_maxmatch",
+      "curriculum",
+      "episode_length_s",
+      "events_kept",
+      "friction",
+      "nconmax",
+      "num_envs",
+      "rewards_count",
+      "seed",
+      "sensors",
+      "terminations"
+    ]
+  }
+}

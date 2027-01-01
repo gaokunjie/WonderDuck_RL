@@ -1,0 +1,9 @@
+run_id=stage1_64env_250it_seed2001_20261231_115110
+preflight_rc=0
+train_rc=2
+restore_rc=97
+evidence_rc=0
+report_rc=0
+final_frozen_check_rc=0
+manifest_rc=0
+finished_at=2026-12-31T11:52:04+08:00

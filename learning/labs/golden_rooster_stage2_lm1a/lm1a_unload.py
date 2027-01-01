@@ -1,0 +1,691 @@
+#!/usr/bin/env python3
+"""Stage 2 / L-M1a: left-support loading with controlled right-foot unloading.
+
+Independent experiment directory for L-M1a (does not modify L-M0 or formal code).
+
+Scheme comparison modes
+-----------------------
+A: continue increasing leftward COM shift via the double-support flat-foot IK
+   profile (same controller family as L-M0, larger nominal COM y target).
+B: keep the L-M0 left/torso posture and adjust right-leg posture to adduct it
+   toward the support side as a counterweight (right foot near ground/light
+   contact model target).
+C: combine right-leg adduction with torso/leg posture adjustments (optimized
+   static pose with improved COM margin and left_hip_roll soft-limit margin).
+
+The controller follows the L-M0 validated framework: dense CPU kinematic IK
+(or target) joint profile + outer joint-space P/I (Kp/Ki) + soft/physical
+limits + target rate limit, on the official BAM stand stack (1 env, fixed
+friction, ground contact profile, delay 3-6 physics steps).
+No PPO, no hardware, no changes to formal configs/models.
+"""
+from __future__ import annotations
+
+import os, sys, math, json, time, argparse, csv
+from pathlib import Path
+import numpy as np, torch, mujoco
+from scipy.optimize import least_squares
+from scipy.spatial import ConvexHull
+from scipy.spatial.transform import Rotation as Rot
+from datetime import datetime
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]  # /home/kelly/WonderDuck_RL
+SF_DIR = ROOT / "learning/labs/stage6_stance_left_feasibility"
+sys.path.insert(0, str(SF_DIR))
+import stance_feasibility as sf
+from mjlab_microduck.wonderduck.robot.wonderduck_constants import WONDERDUCK_HOME_BASE_HEIGHT
+
+# Scheme B/C target poses (q10 order = LEG10; qH = neck_pitch, head_pitch=..., head_yaw, head_roll)
+TARGETS = {
+    # Scheme B: L-M0 left posture + right leg adduction, head HOME
+    "B": {
+        "qL": [-0.016194121832874126, 0.33091196248641996, -0.13613891712908557, 0.48837914892218015, 0.6166155305093646],
+        "qH": [0.411106851153, 0.349747619638, 0.0, 0.0],
+        "qR": [0.271, 0.6014, 0.0401, 0.8713, 0.0655],
+    },
+    # Scheme C1/C2/C3 from constrained static optimization (right foot light contact, margin improved)
+    "C2": {
+        "qL": [-0.0107, 0.3552, -0.6125, -0.6476, -0.0197],
+        "qH": [0.62926685, 0.13158162, 0.0431, 0.2],
+        "qR": [0.2536, 0.5429, 0.5204, 1.0205, -0.6516],
+    },
+    "C3": {
+        "qL": [-0.0107, 0.3587, -0.5064, -0.413, 0.1091],
+        "qH": [0.62926685, 0.13158162, 0.0304, 0.2],
+        "qR": [0.1766, 0.5738, 0.5067, 0.8502, -0.3666],
+    },
+    "C4": {
+        "qL": [-0.107, 0.366, -0.212, 0.446, 0.643],
+        "qH": [0.346, 0.115, 0.032, 0.222],
+        "qR": [-0.030, 0.592, 0.487, -0.015, -0.390],
+    },
+    "C4B": {
+        "qL": [-0.103, 0.3321, -0.3789, 0.2837, 0.6169],
+        "qH": [0.2937, 0.0156, 0.2281, 0.1989],
+        "qR": [-0.142, 0.5608, 0.6722, 0.0368, -0.173],
+    },
+    "C4D": {
+        "qL": [-0.0743, 0.3236, -0.3213, 0.5609, 0.7168],
+        "qH": [0.4396, 0.1565, 0.332, 0.213],
+        "qR": [0.2644, 0.5684, 0.0296, 0.2216, -0.1135],
+    },
+    "C4E": {
+        "qL": [-0.107, 0.332, -0.212, 0.446, 0.643],
+        "qH": [0.346, 0.115, 0.35, 0.222],
+        "qR": [0.20, 0.54, 0.35, -0.033, -0.4045],
+    },
+    "C4F": {
+        "qL": [-0.107, 0.331, -0.212, 0.446, 0.643],
+        "qH": [0.346, 0.115, 0.35, 0.222],
+        "qR": [-0.0261, 0.5826, 0.4603, -0.0847, -0.4383],
+    },
+}
+
+
+def build_ik():
+    cpu_model, cpu_data = sf._load_cpu_model(); home_qpos = sf._read_home_qpos(cpu_model)
+    JN = [mujoco.mj_id2name(cpu_model, mujoco.mjtObj.mjOBJ_JOINT, j)
+          for j in range(cpu_model.njnt) if cpu_model.jnt_type[j] != mujoco.mjtJoint.mjJNT_FREE]
+    QA = np.array([cpu_model.jnt_qposadr[mujoco.mj_name2id(cpu_model, mujoco.mjtObj.mjOBJ_JOINT, n)] for n in JN])
+    RNG = np.array([cpu_model.jnt_range[mujoco.mj_name2id(cpu_model, mujoco.mjtObj.mjOBJ_JOINT, n)] for n in JN])
+    MID = (RNG[:, 0] + RNG[:, 1]) / 2; HALF = (RNG[:, 1] - RNG[:, 0]) / 2 * 0.9
+    SOFT = np.stack([MID - HALF, MID + HALF], 1)
+    HOMEJ = home_qpos[7:]; LEG10 = np.r_[0:5, 9:14]
+    lf = mujoco.mj_name2id(cpu_model, mujoco.mjtObj.mjOBJ_BODY, "left_foot")
+    rf = mujoco.mj_name2id(cpu_model, mujoco.mjtObj.mjOBJ_BODY, "right_foot")
+    q2R = lambda q: Rot.from_quat([q[1], q[2], q[3], q[0]]).as_matrix()
+    def R2q(Rm):
+        q = Rot.from_matrix(Rm).as_quat(); return [q[3], q[0], q[1], q[2]]
+    cpu_data.qpos[:] = home_qpos; mujoco.mj_forward(cpu_model, cpu_data)
+    lfp = cpu_data.xpos[lf].copy(); Rlf = q2R(cpu_data.xquat[lf])
+    rfp = cpu_data.xpos[rf].copy(); Rrf = q2R(cpu_data.xquat[rf])
+    H10 = HOMEJ[LEG10].copy(); lb = SOFT[LEG10, 0]; ub = SOFT[LEG10, 1]
+    def pose(q10):
+        cpu_data.qpos[:] = home_qpos; cpu_data.qpos[0:3] = 0; cpu_data.qpos[3:7] = [1, 0, 0, 0]
+        cpu_data.qpos[QA[LEG10]] = q10; mujoco.mj_kinematics(cpu_model, cpu_data)
+        prel = cpu_data.xpos[lf].copy(); Rrel = q2R(cpu_data.xquat[lf])
+        Rb = Rlf @ Rrel.T; pb = lfp - Rb @ prel
+        cpu_data.qpos[0:3] = pb; cpu_data.qpos[3:7] = R2q(Rb); mujoco.mj_forward(cpu_model, cpu_data)
+        return pb, Rb
+    def ik_res(x, ty, reg=0.05):
+        q10 = np.asarray(x); pose(q10)
+        perr = cpu_data.xpos[rf] - rfp
+        Rerr = Rot.from_matrix(Rrf.T @ q2R(cpu_data.xquat[rf])).as_rotvec()
+        com = cpu_data.subtree_com[1]; pb, Rb = pose(q10); rpy = Rot.from_matrix(Rb).as_euler('xyz')
+        return np.concatenate([perr * 20, Rerr * 2, [(com[1] - ty) * 100], [rpy[1] * 0.5, rpy[2] * 0.5], (q10 - H10) * reg])
+    def profile(y_target, n=21):
+        knots = [H10.copy()]; x0 = H10.copy()
+        for i in range(1, n):
+            s = i / (n - 1); ty = s * y_target
+            r = least_squares(lambda x: ik_res(x, ty), x0, bounds=(lb, ub),
+                              xtol=1e-10, ftol=1e-10, gtol=1e-10, max_nfev=300)
+            x0 = r.x; knots.append(r.x.copy())
+        return np.array(knots), pose
+    return dict(JN=JN, HOMEJ=HOMEJ, LEG10=LEG10, SOFT=SOFT, home_qpos=home_qpos,
+                cpu_model=cpu_model, cpu_data=cpu_data, profile=profile, pose=pose)
+
+
+
+def make_stageB_path(ik, q10_start, qH_start, q10_target, qH_target, z_arc=0.002, n=21, path_style='direct', lift_h=0.02, air_h=0.02):
+    """Dense IK path from stage-A endpoint to scheme target (left foot flat fixed).
+
+    qL and qH interpolate smoothly; the right foot body pose interpolates from
+    its HOME/start pose to the target pose with a small vertical clearance arc;
+    right-leg 5-joint IK tracks that pose (position weight 20, orientation 1,
+    small regularization to the joint interpolation).
+    """
+    cm, cd = ik["cpu_model"], ik["cpu_data"]; hq = ik["home_qpos"]
+    JN = ik["JN"]; LEG10 = ik["LEG10"]; SOFT = ik["SOFT"]
+    QA = np.array([cm.jnt_qposadr[mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_JOINT, x)] for x in JN])
+    lf = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_BODY, "left_foot")
+    rf = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_BODY, "right_foot")
+    rfg = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_GEOM, "right_foot_collision")
+    lfg = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_GEOM, "left_foot_collision")
+    def q2R(q): return Rot.from_quat([q[1], q[2], q[3], q[0]]).as_matrix()
+    def R2q(Rm):
+        q = Rot.from_matrix(Rm).as_quat(); return [q[3], q[0], q[1], q[2]]
+    def ss(u): return 6 * u ** 5 - 15 * u ** 4 + 10 * u ** 3
+    cd.qpos[:] = hq; mujoco.mj_forward(cm, cd)
+    lfp = cd.xpos[lf].copy(); Rlf = q2R(cd.xquat[lf])
+    rfp0 = cd.xpos[rf].copy(); Rrf0 = q2R(cd.xquat[rf])
+    def gwv(g):
+        mid = cm.geom_dataid[g]
+        v = cm.mesh_vert[cm.mesh_vertadr[mid]:cm.mesh_vertadr[mid] + cm.mesh_vertnum[mid]]
+        return v @ cd.geom_xmat[g].reshape(3, 3).T + cd.geom_xpos[g]
+    def set_pose_full(qL, qH, qR):
+        cd.qpos[:] = hq; cd.qpos[0:3] = 0; cd.qpos[3:7] = [1, 0, 0, 0]
+        cd.qpos[QA[0:5]] = qL; cd.qpos[QA[5:9]] = qH; cd.qpos[QA[9:14]] = qR
+        mujoco.mj_kinematics(cm, cd)
+        prel = cd.xpos[lf].copy(); Rrel = q2R(cd.xquat[lf])
+        Rb = Rlf @ Rrel.T; pb = lfp - Rb @ prel
+        cd.qpos[0:3] = pb; cd.qpos[3:7] = R2q(Rb); mujoco.mj_forward(cm, cd)
+        return pb, Rb
+    # start right-foot pose from actual profile endpoint q10_start
+    set_pose_full(q10_start[:5], qH_start, q10_start[5:10])
+    rfp_s = cd.xpos[rf].copy(); Rrf_s = q2R(cd.xquat[rf])
+    # target right foot body pose
+    set_pose_full(q10_target[:5], qH_target, q10_target[5:10])
+    rfp_t = cd.xpos[rf].copy(); Rrf_t = q2R(cd.xquat[rf])
+    Rrel_st = Rrf_s.T @ Rrf_t
+    qL0 = q10_start[:5].copy(); qH0 = qH_start.copy(); qLt = q10_target[:5].copy(); qHt = qH_target.copy()
+    knots_q10 = []; knots_qH = []; diag = []; qR_prev = None
+    for k in range(n):
+        s = k / (n - 1)
+        if path_style == "direct":
+            u = ss(s)
+            qL = qL0 * (1 - u) + qLt * u; qH = qH0 * (1 - u) + qHt * u
+            p_des = rfp_s * (1 - u) + rfp_t * u
+            p_des = p_des.copy(); p_des[2] += z_arc * math.sin(math.pi * s)
+            R_des = Rot.from_rotvec(Rot.from_matrix(Rrel_st).as_rotvec() * u).as_matrix() @ Rrf_s
+            qR_interp = q10_start[5:10] * (1 - u) + q10_target[5:10] * u
+        else:
+            # waypoint lift-adduct: 0-.25 vertical lift at start posture; .25-.75 move qL/qH and carry foot to target+air height; .75-1 lower to target
+            if s <= 0.25:
+                v = ss(s / 0.25); qL = qL0.copy(); qH = qH0.copy()
+                p_des = rfp_s.copy(); p_des[2] += lift_h * v
+                R_des = Rrf_s.copy()
+                qR_interp = q10_start[5:10].copy()
+            elif s <= 0.75:
+                v = ss((s - 0.25) / 0.50)
+                qL = qL0 * (1 - v) + qLt * v; qH = qH0 * (1 - v) + qHt * v
+                p_des = rfp_s.copy(); p_des[2] += lift_h
+                p2 = rfp_t.copy(); p2[2] += air_h
+                p_des = p_des * (1 - v) + p2 * v
+                R_des = Rot.from_rotvec(Rot.from_matrix(Rrel_st).as_rotvec() * v).as_matrix() @ Rrf_s
+                qR_interp = q10_start[5:10] * (1 - v) + q10_target[5:10] * v
+            else:
+                v = ss((s - 0.75) / 0.25); qL = qLt.copy(); qH = qHt.copy()
+                p2 = rfp_t.copy(); p2[2] += air_h
+                p_des = p2 * (1 - v) + rfp_t * v
+                R_des = Rrf_t.copy()
+                qR_interp = q10_target[5:10].copy()
+        x0 = qR_prev if qR_prev is not None else qR_interp
+        p_des = np.asarray(p_des, dtype=float).copy()
+        R_des = np.asarray(R_des, dtype=float)
+        def res(x):
+            set_pose_full(qL, qH, x)
+            p = cd.xpos[rf] - p_des
+            Rerr = Rot.from_matrix(R_des.T @ q2R(cd.xquat[rf])).as_rotvec()
+            return np.concatenate([p * 20, Rerr * 1.0, (x - qR_interp) * 0.05])
+        sol = least_squares(res, x0, bounds=(SOFT[9:14, 0], SOFT[9:14, 1]),
+                            xtol=1e-9, ftol=1e-9, gtol=1e-9, max_nfev=250)
+        qR = sol.x; qR_prev = qR
+        set_pose_full(qL, qH, qR)
+        rfz = float(gwv(rfg)[:, 2].min())
+        diag.append({"s": s, "rfz_mm": rfz * 1000, "res_cost": float(sol.cost)})
+        knots_q10.append(np.concatenate([qL, qR])); knots_qH.append(qH.copy())
+    return np.array(knots_q10), np.array(knots_qH), diag
+
+
+
+def static_ref_pose(ik, q10, qH):
+    """Return static CPU reference: base rpy deg and COM (m) for full pose."""
+    cm, cd = ik["cpu_model"], ik["cpu_data"]; hq = ik["home_qpos"]
+    JN = ik["JN"]; SOFT = ik["SOFT"]
+    QA = np.array([cm.jnt_qposadr[mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_JOINT, x)] for x in JN])
+    lf = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_BODY, "left_foot")
+    def q2R(q): return Rot.from_quat([q[1], q[2], q[3], q[0]]).as_matrix()
+    def R2q(Rm):
+        q = Rot.from_matrix(Rm).as_quat(); return [q[3], q[0], q[1], q[2]]
+    cd.qpos[:] = hq; mujoco.mj_forward(cm, cd)
+    lfp = cd.xpos[lf].copy(); Rlf = q2R(cd.xquat[lf])
+    qL = q10[:5]; qR = q10[5:10]
+    cd.qpos[:] = hq; cd.qpos[0:3] = 0; cd.qpos[3:7] = [1, 0, 0, 0]
+    cd.qpos[QA[0:5]] = qL; cd.qpos[QA[5:9]] = qH; cd.qpos[QA[9:14]] = qR
+    mujoco.mj_kinematics(cm, cd)
+    prel = cd.xpos[lf].copy(); Rrel = q2R(cd.xquat[lf])
+    Rb = Rlf @ Rrel.T; pb = lfp - Rb @ prel
+    cd.qpos[0:3] = pb; cd.qpos[3:7] = R2q(Rb); mujoco.mj_forward(cm, cd)
+    com = cd.subtree_com[1].copy(); rpy = Rot.from_matrix(Rb).as_euler("xyz", degrees=True)
+    return rpy, com
+
+
+def run(args):
+    suffix = f"{args.scheme}_{args.seed}"
+    run_dir = Path(args.out_dir).resolve() if args.out_dir else HERE / "runs" / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_lm1a_{suffix}"
+    run_dir.mkdir(parents=True, exist_ok=True)
+    os.chdir(run_dir)
+    ik = build_ik(); JN = ik["JN"]; HOMEJ = ik["HOMEJ"]; LEG10 = ik["LEG10"]; SOFT = ik["SOFT"]
+    profile, pose = ik["profile"](args.y_target)
+    # roll along stage-A profile
+    roll_knots = []
+    for i in range(len(profile)):
+        pb, Rb = pose(profile[i]); roll_knots.append(Rot.from_matrix(Rb).as_euler('xyz', degrees=True)[0])
+    def qff(s):
+        s = float(np.clip(s, 0, 1)); idx = s * (len(profile) - 1); i = int(math.floor(idx)); f = idx - i
+        if i >= len(profile) - 1:
+            return profile[-1].copy(), roll_knots[-1]
+        return profile[i] * (1 - f) + profile[i + 1] * f, roll_knots[i] * (1 - f) + roll_knots[i + 1] * f
+    # static references along A profile (COM x, pitch, roll)
+    refA_rpy = []; refA_com = []
+    for i in range(len(profile)):
+        rp, cm_ = static_ref_pose(ik, profile[i], HOMEJ[5:9])
+        refA_rpy.append(rp); refA_com.append(cm_)
+    def eval_refA(s):
+        idx = float(np.clip(s, 0, 1)) * (len(profile) - 1); i = int(math.floor(idx)); f = idx - i
+        if i >= len(profile) - 1: return refA_rpy[-1], refA_com[-1]
+        return refA_rpy[i] * (1 - f) + refA_rpy[i + 1] * f, refA_com[i] * (1 - f) + refA_com[i + 1] * f
+    # ---- scheme targets ----
+    if args.scheme == "B":
+        tg = TARGETS["B"]
+        q10_B = np.concatenate([np.array(tg["qL"]), np.array(tg["qR"])])
+        qH_B = np.array(tg["qH"])
+    elif args.scheme.startswith("C"):
+        tg = TARGETS[args.scheme]
+        q10_B = np.concatenate([np.array(tg["qL"]), np.array(tg["qR"])])
+        qH_B = np.array(tg["qH"])
+    else:
+        q10_B = None; qH_B = None
+    if q10_B is not None:
+        q10_B_end = q10_B.copy(); qH_B_end = qH_B.copy()
+        path_q10_B, path_qH_B, path_diag = make_stageB_path(
+            ik, profile[-1], HOMEJ[5:9], q10_B_end, qH_B_end,
+            z_arc=args.z_arc, n=args.path_knots, path_style=args.path_style, lift_h=args.lift_height, air_h=args.air_height)
+        print("stage-B IK path diag rfz_mm", [round(d["rfz_mm"], 2) for d in path_diag])
+    else:
+        path_q10_B = path_qH_B = path_diag = None
+    if path_q10_B is not None:
+        refB_rpy = []; refB_com = []
+        for i in range(len(path_q10_B)):
+            rp, cm_ = static_ref_pose(ik, path_q10_B[i], path_qH_B[i])
+            refB_rpy.append(rp); refB_com.append(cm_)
+        def eval_refB(sB):
+            idx = float(np.clip(sB, 0, 1)) * (len(path_q10_B) - 1); i = int(math.floor(idx)); f = idx - i
+            if i >= len(path_q10_B) - 1: return refB_rpy[-1], refB_com[-1]
+            return refB_rpy[i] * (1 - f) + refB_rpy[i + 1] * f, refB_com[i] * (1 - f) + refB_com[i + 1] * f
+    def eval_B(sB):
+        sB = float(np.clip(sB, 0, 1)); idx = sB * (len(path_q10_B) - 1)
+        i = int(math.floor(idx)); f = idx - i
+        if i >= len(path_q10_B) - 1:
+            return path_q10_B[-1].copy(), path_qH_B[-1].copy()
+        return path_q10_B[i] * (1 - f) + path_q10_B[i + 1] * f, path_qH_B[i] * (1 - f) + path_qH_B[i + 1] * f
+    # env
+    cfg, meta = sf.build_smoke_cfg(1, args.seed, friction=args.friction)
+    device = "cuda:0"
+    env = sf.ManagerBasedRlEnv(cfg=cfg, device=device)
+    robot = env.scene["robot"]; at = env.action_manager.get_term("joint_pos")
+    action_names = list(at.target_names)
+    entity_names = sf._entity_joint_order(env, robot)
+    action_idx = {n: i for i, n in enumerate(action_names)}
+    entity_idx = {n: i for i, n in enumerate(entity_names)}
+    off = at.offset; home_row = (off[0] if off.ndim == 2 else off).clone().to(device)
+    soft_lo_ent = robot.data.soft_joint_pos_limits[0, :, 0].float().cpu().numpy()
+    soft_hi_ent = robot.data.soft_joint_pos_limits[0, :, 1].float().cpu().numpy()
+    soft_by_name = {n: (float(soft_lo_ent[entity_idx[n]]), float(soft_hi_ent[entity_idx[n]])) for n in action_names}
+    soft_lo = torch.tensor([soft_by_name[n][0] for n in action_names], dtype=torch.float32, device=device)
+    soft_hi = torch.tensor([soft_by_name[n][1] for n in action_names], dtype=torch.float32, device=device)
+    phys_lo = np.array([float(env.sim.mj_model.jnt_range[sf._find_id(env.sim.mj_model, mujoco.mjtObj.mjOBJ_JOINT, n), 0]) for n in action_names])
+    phys_hi = np.array([float(env.sim.mj_model.jnt_range[sf._find_id(env.sim.mj_model, mujoco.mjtObj.mjOBJ_JOINT, n), 1]) for n in action_names])
+    phys_lo_t = torch.tensor(phys_lo, dtype=torch.float32, device=device)
+    phys_hi_t = torch.tensor(phys_hi, dtype=torch.float32, device=device)
+    leg10_idx = [action_idx[JN[k]] for k in LEG10]
+    head_idx = [action_idx[JN[k]] for k in range(5, 9)]
+    idx_la = action_idx["left_ankle"]; idx_ra = action_idx["right_ankle"]
+    idx_lh = action_idx["left_hip_pitch"]; idx_rh = action_idx["right_hip_pitch"]
+    idx_lhr = action_idx["left_hip_roll"]
+    geom_min_z = sf.GeomMinZ(env, ["left_foot_collision", "right_foot_collision",
+                                    "left_foot_upper_collision", "right_foot_upper_collision"])
+    act_cfg = cfg.scene.entities["robot"].articulation.actuators[0]
+    calib_path = Path(getattr(act_cfg, "json_path", str(sf.BAM_CALIBRATION_PATH)))
+    calib = json.loads(calib_path.read_text())
+    # support polygons
+    cm, cd = ik["cpu_model"], ik["cpu_data"]; hq = ik["home_qpos"]
+    def poly(side):
+        cd.qpos[:] = hq; mujoco.mj_forward(cm, cd)
+        gid = mujoco.mj_name2id(cm, mujoco.mjtObj.mjOBJ_GEOM, f"{side}_foot_collision")
+        mid = cm.geom_dataid[gid]
+        V = cm.mesh_vert[cm.mesh_vertadr[mid]:cm.mesh_vertadr[mid] + cm.mesh_vertnum[mid]]
+        V = V @ cd.geom_xmat[gid].reshape(3, 3).T + cd.geom_xpos[gid]
+        pts = V[V[:, 2] <= V[:, 2].min() + 1e-3][:, :2]
+        h = ConvexHull(pts); return pts[h.vertices], h
+    lpoly, lh = poly("left"); rpoly, rh = poly("right")
+    config_record = {
+        "script": str(Path(__file__).resolve()), "out_dir": str(run_dir),
+        "stage": "L-M1a", "scheme": args.scheme, "seed": int(args.seed), "num_envs": 1,
+        "friction": float(args.friction), "device": device,
+        "physics_dt_s": float(env.physics_dt), "control_dt_s": float(env.step_dt),
+        "episode_length_s": float(cfg.episode_length_s),
+        "events_kept": meta.get("events_kept"),
+        "actuator": {"calibration_path": str(calib_path),
+                     "calibration_sha256": sf._sha256(calib_path) if calib_path.is_file() else None,
+                     "vin_range": list(getattr(act_cfg, "vin_range", ()) or ()),
+                     "vin": getattr(act_cfg, "vin", None), "kp_fw": getattr(act_cfg, "kp_fw", None),
+                     "delay_min_lag": getattr(act_cfg, "delay_min_lag", None),
+                     "delay_max_lag": getattr(act_cfg, "delay_max_lag", None),
+                     "delay_update_period": getattr(act_cfg, "delay_update_period", None),
+                     "delay_per_env_phase": getattr(act_cfg, "delay_per_env_phase", None),
+                     "kt": calib.get("kt"), "R": calib.get("R")},
+        "controller": {"type": "dense IK/dense target profile + outer joint-space P/I + soft/physical clip + target rate limit",
+                       "nominal_A_y_target_m": float(args.y_target),
+                       "timings_s": {"init": args.init_s, "A_transfer": args.transfer_s, "A_hold": args.hold_a_s,
+                                     "B_transfer": args.transfer_b_s, "B_hold": args.hold_b_s,
+                                     "B_return": args.return_b_s, "A_return": args.return_s, "center": args.center_s},
+                       "outer_kp_joint": args.kp_joint, "outer_ki_joint": args.ki_joint,
+                       "outer_kd_joint": args.kd_joint, "max_comp_rad": args.max_comp,
+                       "max_target_step_rad": args.max_target_step, "soft_clip_margin_rad": 0.02,
+                       "leg_joint_names": [JN[k] for k in LEG10], "head_joint_names": JN[5:9],
+                       "profile_endpoint_q10_rad": [float(x) for x in profile[-1]],
+                       "scheme_target_q10_rad": [float(x) for x in q10_B] if q10_B is not None else None,
+                       "scheme_target_qH_rad": [float(x) for x in qH_B] if qH_B is not None else None},
+        "profile_knots_q10": [[float(x) for x in r] for r in profile],
+        "support_polygon_left_bottom1mm": [[float(a), float(b)] for a, b in lpoly],
+        "support_polygon_right_bottom1mm": [[float(a), float(b)] for a, b in rpoly],
+        "actuator_names": action_names, "entity_joint_names": entity_names,
+        "stage_B_path_q10": [[float(x) for x in r] for r in path_q10_B] if path_q10_B is not None else None,
+        "stage_B_path_qH": [[float(x) for x in r] for r in path_qH_B] if path_qH_B is not None else None,
+        "stage_B_path_diag": path_diag,
+    }
+    home_root = np.asarray([[0, 0, float(WONDERDUCK_HOME_BASE_HEIGHT), 1, 0, 0, 0]], dtype=np.float64)
+    home_jd = [{n: float(HOMEJ[JN.index(n)]) for n in entity_names}]
+    env.reset(seed=args.seed); sf._write_states(env, robot, home_root, home_jd)
+    cur = sf._measure(env, robot, geom_min_z, prev_com=None)
+    y0 = float(cur["com"][0, 1].item()); x0 = float(cur["com"][0, 0].item()); z0 = float(cur["com"][0, 2].item())
+    init_rpy = [float(v) for v in cur["rpy_deg"][0]]; init_soft = float(cur["soft_min_margin"][0])
+    init_left = cur["left_site_pos"][0].detach().cpu().numpy().copy()
+    init_right = cur["right_site_pos"][0].detach().cpu().numpy().copy()
+    print(f"START scheme={args.scheme} seed={args.seed} com=({x0*1000:.2f},{y0*1000:.2f},{z0*1000:.2f}) rpy={np.round(init_rpy,2)} softmin={init_soft:.3f}")
+    # schedule: (phase, sA, sB) ; scheme A uses only sA
+    dt = float(env.step_dt)
+    sched = []
+    def add_seg(name, dur, sA0, sA1, sB0=0.0, sB1=0.0):
+        n = max(1, round(dur / dt))
+        for i in range(n):
+            u = (i + 1) / n
+            u = 6 * u ** 5 - 15 * u ** 4 + 10 * u ** 3 if (sA0 != sA1 or sB0 != sB1) else (1.0 if (sA0 == sA1 == 1 or sB0 == sB1 == 1) else 0.0)
+            sched.append((name, sA0 + (sA1 - sA0) * u, sB0 + (sB1 - sB0) * u))
+    add_seg("init", args.init_s, 0, 0)
+    if args.scheme == "A":
+        add_seg("A_transfer", args.transfer_s, 0, 1)
+        add_seg("hold", args.hold_a_s, 1, 1)
+        add_seg("A_return", args.return_s, 1, 0)
+        add_seg("center", args.center_s, 0, 0)
+    else:
+        add_seg("A_transfer", args.transfer_s, 0, 1)
+        add_seg("A_hold", args.hold_a_s, 1, 1)
+        add_seg("B_transfer", args.transfer_b_s, 1, 1, 0, 1)
+        add_seg("B_hold", args.hold_b_s, 1, 1, 1, 1)
+        add_seg("B_return", args.return_b_s, 1, 1, 1, 0)
+        add_seg("A_hold2", args.hold_a_s, 1, 1, 0, 0)
+        add_seg("A_return", args.return_s, 1, 0, 0, 0)
+        add_seg("center", args.center_s, 0, 0, 0, 0)
+    print("total steps", len(sched))
+    # outer controller state
+    int_err = torch.zeros_like(home_row); applied_prev = home_row.clone()
+    sag_prev = 0.0; lat_prev = 0.0; prev_phase = None; anchor = None; ar_anchor = None
+    rows = []; prev_com = cur["com"]
+    for step, (phase, sA, sB) in enumerate(sched, 1):
+        qA, roll_t_deg = qff(sA)
+        if q10_B is not None and sB > 0:
+            q10, qH_t = eval_B(sB)
+        else:
+            q10 = qA
+            if args.head_mode == "D":
+                H_D = np.array([0.62926685, 0.13158162, 0.0, 0.20])
+                qH_t = HOMEJ[5:9] * (1 - sA) + H_D * sA
+            else:
+                qH_t = HOMEJ[5:9].copy()
+        target = home_row.clone()
+        for k, ai in enumerate(leg10_idx): target[ai] = float(q10[k])
+        for k, ai in enumerate(head_idx): target[ai] = float(qH_t[k])
+        com_now = cur["com"][0].detach().cpu().numpy(); com_vel = cur["com_vel_fd"][0].detach().cpu().numpy()
+        rpy_now = np.asarray(cur["rpy_deg"][0], dtype=float); ang = cur["ang_vel_b"][0].detach().cpu().numpy()
+        if args.sag_a_return and phase == "A_return" and prev_phase != "A_return":
+            rA1, cA1 = eval_refA(1.0)
+            ar_anchor = {"x": float(com_now[0]), "pitch": float(rpy_now[1]),
+                         "ref_x1": float(cA1[0]), "ref_pitch1": float(rA1[1])}
+            sag_prev = 0.0
+        in_B_phase = (path_q10_B is not None) and (phase in ("B_transfer", "B_hold", "B_return"))
+        in_B = in_B_phase
+        use_sag_A = (path_q10_B is None) or (not args.sagittal_in_b_only and not in_B_phase)
+        if in_B and prev_phase != "B_transfer" and phase == "B_transfer":
+            anchor = {"y": float(com_now[1]), "x": float(com_now[0]),
+                      "roll": float(rpy_now[0]), "pitch": float(rpy_now[1])}
+            rpyB0, comB0 = eval_refB(0.0)
+            anchor["refB0_rpy"] = rpyB0.copy(); anchor["refB0_com"] = comB0.copy()
+            if args.reset_int_b:
+                int_err.zero_()
+            sag_prev = 0.0; lat_prev = 0.0
+        if in_B and anchor is not None:
+            rpyB, comB = eval_refB(sB)
+            # target = anchor actual A_hold + static-path relative delta, plus small requested offsets
+            ref_rpy_t = np.array([anchor["roll"] + args.delta_roll_b_deg * sB,
+                                  anchor["pitch"] + (rpyB[1] - anchor["refB0_rpy"][1]),
+                                  anchor["roll"] * 0 + (rpyB[2] - anchor["refB0_rpy"][2])])
+            ref_com_t = np.array([anchor["x"] + (comB[0] - anchor["refB0_com"][0]),
+                                  anchor["y"] + args.delta_y_b * sB + (comB[1] - anchor["refB0_com"][1]),
+                                  anchor["y"] * 0 + comB[2]])
+            e_pitch = math.radians(float(rpy_now[1]) - float(ref_rpy_t[1]))
+            e_x = float(com_now[0] - ref_com_t[0])
+            sag_raw = args.kp_pitch * e_pitch + args.kd_pitch * float(ang[1]) + args.kp_x * e_x + args.kd_x * float(com_vel[0])
+            sag_c = float(np.clip(sag_raw, -args.max_sag, args.max_sag))
+            d_sag = float(np.clip(sag_c - sag_prev, -args.max_sag_step, args.max_sag_step))
+            sag_app = sag_prev + d_sag; sag_prev = sag_app
+            e_y_lat = float(ref_com_t[1] - com_now[1])
+            e_roll_lat = math.radians(float(rpy_now[0]) - float(ref_rpy_t[0]))
+            lat_raw = args.kp_lat_y * e_y_lat + args.kp_lat_roll * e_roll_lat + args.kd_lat_vy * (-float(com_vel[1]))
+            lat_c = float(np.clip(lat_raw, -args.max_lat_roll, args.max_lat_roll))
+            d_lat = float(np.clip(lat_c - lat_prev, -args.max_lat_step, args.max_lat_step))
+            lat_app = lat_prev + d_lat; lat_prev = lat_app
+            target[idx_la] += args.ankle_share * sag_app; target[idx_ra] -= args.ankle_share * sag_app
+            target[idx_lh] += args.hip_pitch_share * sag_app; target[idx_rh] -= args.hip_pitch_share * sag_app
+            target[action_idx["left_hip_roll"]] += lat_app
+            # support-leg-only lateral correction by default (right leg follows its planned target)
+        elif args.sag_a_return and phase == "A_return" and ar_anchor is not None:
+            rpyA, comA = eval_refA(sA)
+            tx = ar_anchor["x"] + (comA[0] - ar_anchor["ref_x1"])
+            tp = ar_anchor["pitch"] + (rpyA[1] - ar_anchor["ref_pitch1"])
+            e_pitch = math.radians(float(rpy_now[1]) - float(tp))
+            e_x = float(com_now[0] - tx)
+            sag_raw = args.sag_a_gain * (args.kp_pitch * e_pitch + args.kd_pitch * float(ang[1]) + args.kp_x * e_x + args.kd_x * float(com_vel[0]))
+            sag_c = float(np.clip(sag_raw, -args.max_sag, args.max_sag))
+            d_sag = float(np.clip(sag_c - sag_prev, -args.max_sag_step, args.max_sag_step))
+            sag_app = sag_prev + d_sag; sag_prev = sag_app
+            target[idx_la] += args.ankle_share * sag_app; target[idx_ra] -= args.ankle_share * sag_app
+            target[idx_lh] += args.hip_pitch_share * sag_app; target[idx_rh] -= args.hip_pitch_share * sag_app
+            lat_app = 0.0; lat_prev = 0.0
+        elif use_sag_A:
+            # sagittal feedback during A phases relative to static refA
+            rpyA, comA = eval_refA(sA)
+            e_pitch = math.radians(float(rpy_now[1]) - float(rpyA[1]))
+            e_x = float(com_now[0] - comA[0])
+            sag_raw = args.kp_pitch * e_pitch + args.kd_pitch * float(ang[1]) + args.kp_x * e_x + args.kd_x * float(com_vel[0])
+            sag_c = float(np.clip(sag_raw, -args.max_sag, args.max_sag))
+            d_sag = float(np.clip(sag_c - sag_prev, -args.max_sag_step, args.max_sag_step))
+            sag_app = sag_prev + d_sag; sag_prev = sag_app
+            target[idx_la] += args.ankle_share * sag_app; target[idx_ra] -= args.ankle_share * sag_app
+            target[idx_lh] += args.hip_pitch_share * sag_app; target[idx_rh] -= args.hip_pitch_share * sag_app
+            lat_app = 0.0; lat_prev = 0.0
+        else:
+            sag_app = 0.0; lat_app = 0.0; sag_prev = 0.0; lat_prev = 0.0
+        prev_phase = phase
+        if args.const_lat != 0.0:
+            target[action_idx["left_hip_roll"]] += args.const_lat
+        q_des_base = target.clone()
+        qact = cur["joint_pos"][0]; qvel = cur["joint_vel"][0]
+        comp = torch.zeros_like(target)
+        for ai, n in enumerate(action_names):
+            ei = entity_idx[n]
+            e = float(target[ai].item() - qact[ei].item()); v = float(qvel[ei].item())
+            int_err[ai] = float(torch.clamp(int_err[ai] + e * dt, -0.5, 0.5).item())
+            comp[ai] = args.kp_joint * e - args.kd_joint * v + args.ki_joint * float(int_err[ai].item())
+        comp = torch.clamp(comp, -args.max_comp, args.max_comp)
+        target = target + comp
+        target = torch.minimum(torch.maximum(target, soft_lo + 0.02), soft_hi - 0.02)
+        target = torch.minimum(torch.maximum(target, phys_lo_t), phys_hi_t)
+        delta = torch.clamp(target - applied_prev, -args.max_target_step, args.max_target_step)
+        applied = applied_prev + delta; applied_prev = applied
+        raw = sf._action_for_target(env, robot, applied.unsqueeze(0))
+        step_nan = bool(not torch.isfinite(raw).all().item())
+        env.step(raw)
+        m = sf._measure(env, robot, geom_min_z, prev_com=cur["com"]); cur = m
+        com = np.asarray(m["com"][0].detach().cpu().numpy()); rpy = np.asarray(m["rpy_deg"][0], dtype=float)
+        ls = float(np.linalg.norm(m["left_site_pos"][0].detach().cpu().numpy()[:2] - init_left[:2]) * 1000)
+        rs = float(np.linalg.norm(m["right_site_pos"][0].detach().cpu().numpy()[:2] - init_right[:2]) * 1000)
+        lfn = float(m["left_fn"][0]); rfn = float(m["right_fn"][0])
+        lcnt = float(m["left_count"][0]); rcnt = float(m["right_count"][0])
+        margin_mm = float(np.min(-(lh.equations[:, :2] @ com[:2] + lh.equations[:, 2])) * 1000)
+        tilt = float(np.degrees(np.arccos(np.clip(math.cos(math.radians(rpy[0])) * math.cos(math.radians(rpy[1])), -1, 1))))
+        q_act_all = m["joint_pos"][0].detach().cpu().numpy()
+        q_des_np = q_des_base.detach().cpu().numpy()
+        q_act_by_action = np.array([q_act_all[entity_idx[n]] for n in action_names])
+        qerr_all = q_act_by_action - q_des_np
+        qerr_max = float(np.max(np.abs(qerr_all)))
+        r_leg_err = [round(float(qerr_all[action_idx[n]]), 3) for n in ("right_hip_yaw", "right_hip_roll", "right_hip_pitch", "right_knee", "right_ankle")]
+        lhr_q = float(q_act_all[entity_idx["left_hip_roll"]])
+        lhr_soft = min(lhr_q - soft_by_name["left_hip_roll"][0], soft_by_name["left_hip_roll"][1] - lhr_q)
+        sm_arg = int(m["soft_margin_argmin"][0].item()) if m.get("soft_margin_per_joint") is not None else -1
+        soft_argname = entity_names[sm_arg] if 0 <= sm_arg < len(entity_names) else ""
+        finite = bool(np.isfinite(com).all() and np.isfinite(rpy).all())
+        row = dict(step=step, phase=phase, sA=round(sA, 4), sB=round(sB, 4), sag=round(sag_app, 4), lat=round(lat_app, 4), qerr_max=round(qerr_max, 3),
+                   com_y_mm=round(com[1] * 1000, 2), com_x_mm=round(com[0] * 1000, 2),
+                   com_z_mm=round(com[2] * 1000, 2), com_margin_left_mm=round(margin_mm, 3),
+                   roll=round(rpy[0], 2), pitch=round(rpy[1], 2), yaw=round(rpy[2], 2), tilt=round(tilt, 2),
+                   left_fn=round(lfn, 3), right_fn=round(rfn, 3), right_share_pct=round(100 * rfn / max(lfn + rfn, 1e-9), 2),
+                   left_cnt=lcnt, right_cnt=rcnt,
+                   right_z_mm=round(float(m["right_min_z"][0]) * 1000, 2),
+                   right_upper_z_mm=round(float(m["right_upper_min_z"][0]) * 1000, 2),
+                   left_z_mm=round(float(m["left_min_z"][0]) * 1000, 2),
+                   left_upper_z_mm=round(float(m["left_upper_min_z"][0]) * 1000, 2),
+                   soft_min=round(float(m["soft_min_margin"][0]), 4), soft_arg=soft_argname,
+                   left_hip_roll_soft=round(float(lhr_soft), 4), phys_min=round(float(m["joint_min_margin"][0]), 4),
+                   max_ratio=round(float(m["actuator_max_ratio"][0]), 3), sat99=int(m["actuator_sat99"][0]),
+                   other_cnt=round(float(m["other_count"][0]), 2), self_found=round(float(m["self_collision_found"][0]), 2),
+                   lslip=round(ls, 2), rslip=round(rs, 2), finite=finite)
+        rows.append(row)
+        if step % args.print_every == 0 or step == len(sched) or (step > 1 and rows[-2]["phase"] != phase):
+            print(f"{step:4d} {phase:10s} sA={sA:.2f} sB={sB:.2f} y={row['com_y_mm']:6.2f} x={row['com_x_mm']:6.2f} m={row['com_margin_left_mm']:5.2f} roll={row['roll']:6.2f} fn={lfn:.2f}/{rfn:.2f} ({row['right_share_pct']:4.1f}%) c={lcnt:.0f}/{rcnt:.0f} rz={row['right_z_mm']:5.2f} soft={row['soft_min']:.3f} lhr={row['left_hip_roll_soft']:.3f} rat={row['max_ratio']:.2f} oth={row['other_cnt']} sl={row['lslip']:.2f}/{row['rslip']:.2f} qerr={row['qerr_max']:.2f} lat={row['lat']:.3f} rleg_err={r_leg_err}")
+    # summary
+    weight_n = float(np.sum(env.sim.mj_model.body_mass)) * 9.81
+    min_contact_force = max(0.05 * weight_n, 1e-6)
+    hold_rows = [r for r in rows if r["phase"] in ("B_hold", "hold")]
+    center_rows = [r for r in rows if r["phase"] == "center"]
+    end = center_rows[-1] if center_rows else rows[-1]
+    init_y_mm = y0 * 1000.0; init_x_mm = x0 * 1000.0
+    def stats(rr, key):
+        vals = [r[key] for r in rr]
+        return {"mean": round(float(np.mean(vals)), 3), "min": round(float(min(vals)), 3), "max": round(float(max(vals)), 3)}
+    hold_stats = {
+        "n_steps": len(hold_rows),
+        "com_y_mm": stats(hold_rows, "com_y_mm"), "com_x_mm": stats(hold_rows, "com_x_mm"),
+        "com_margin_left_mm": stats(hold_rows, "com_margin_left_mm"),
+        "right_share_pct": stats(hold_rows, "right_share_pct"),
+        "left_fn": stats(hold_rows, "left_fn"), "right_fn": stats(hold_rows, "right_fn"),
+        "right_z_mm": stats(hold_rows, "right_z_mm"),
+        "right_cnt_min": float(min(r["right_cnt"] for r in hold_rows)),
+        "left_cnt_min": float(min(r["left_cnt"] for r in hold_rows)),
+        "roll_deg": stats(hold_rows, "roll"), "pitch_deg": stats(hold_rows, "pitch"),
+        "left_hip_roll_soft": stats(hold_rows, "left_hip_roll_soft"),
+        "soft_min": stats(hold_rows, "soft_min"),
+        "max_ratio": stats(hold_rows, "max_ratio"),
+        "max_slip": round(float(max(max(r["lslip"] for r in hold_rows), max(r["rslip"] for r in hold_rows))), 3),
+    }
+    # L-M1a acceptance checks (thresholds fixed before run)
+    right_share_mean = hold_stats["right_share_pct"]["mean"]
+    checks = {
+        "hold_right_load_lt_50pct_bw": right_share_mean < 50.0,
+        "hold_left_is_primary_support_gt_50pct": (100.0 - right_share_mean) > 50.0,
+        "hold_right_foot_in_contact_light": hold_stats["right_cnt_min"] > 0 and hold_stats["right_fn"]["mean"] > 0.0,
+        "hold_com_margin_mean_ge_1p0mm": hold_stats["com_margin_left_mm"]["mean"] >= 1.0,
+        "hold_com_margin_min_ge_0mm": hold_stats["com_margin_left_mm"]["min"] >= 0.0,
+        "left_hip_roll_soft_margin_ge_0p03rad": hold_stats["left_hip_roll_soft"]["min"] >= 0.03,
+        "all_joint_soft_margin_ge_0p03rad": hold_stats["soft_min"]["min"] >= 0.03,
+        "all_joint_soft_margin_ge_0p03rad_whole_run": min(r["soft_min"] for r in rows) >= 0.03,
+        "max_torque_ratio_le_0p30": max(r["max_ratio"] for r in rows) <= 0.30,
+        "max_slip_le_5mm": max(max(r["lslip"] for r in rows), max(r["rslip"] for r in rows)) <= 5.0,
+        "no_other_body_ground_contact": all(r["other_cnt"] == 0.0 for r in rows),
+        "no_self_collision_sensor": all(r["self_found"] == 0.0 for r in rows),
+        "no_nan_or_nonfinite": all(r["finite"] for r in rows),
+        "max_tilt_le_35deg": max(r["tilt"] for r in rows) <= 35.0,
+        "no_actuator_saturation_99": all(r["sat99"] == 0 for r in rows),
+        "min_physical_margin_gt_0": min(r["phys_min"] for r in rows) > 0.0,
+        "return_center_y_residual_le_2mm": abs(end["com_y_mm"] - init_y_mm) <= 2.0,
+        "return_center_x_residual_le_2mm": abs(end["com_x_mm"] - init_x_mm) <= 2.0,
+        "return_center_roll_le_3deg": abs(end["roll"]) <= 3.0,
+        "return_center_pitch_le_3deg": abs(end["pitch"]) <= 3.0,
+        "return_center_both_feet_contact": end["left_fn"] > min_contact_force and end["right_fn"] > min_contact_force and end["left_cnt"] > 0 and end["right_cnt"] > 0,
+    }
+    checks = {k: bool(v) for k, v in checks.items()}
+    pass_all = bool(all(checks.values()))
+    summary = {
+        "task": "L-M1a left-support loading with right-foot controlled unloading",
+        "scheme": args.scheme, "seed": int(args.seed), "pass": pass_all, "checks": checks,
+        "initial": {"com_x_mm": round(init_x_mm, 3), "com_y_mm": round(init_y_mm, 3), "com_z_mm": round(z0 * 1000, 3),
+                    "rpy_deg": init_rpy, "soft_min_margin_rad": round(init_soft, 4)},
+        "hold": hold_stats,
+        "return_center": {"end_com_y_mm": end["com_y_mm"], "end_com_x_mm": end["com_x_mm"],
+                          "y_residual_mm": round(end["com_y_mm"] - init_y_mm, 3),
+                          "x_residual_mm": round(end["com_x_mm"] - init_x_mm, 3),
+                          "end_roll_deg": end["roll"], "end_pitch_deg": end["pitch"], "end_yaw_deg": end["yaw"],
+                          "end_left_fn_n": end["left_fn"], "end_right_fn_n": end["right_fn"],
+                          "end_left_cnt": end["left_cnt"], "end_right_cnt": end["right_cnt"]},
+        "overall": {"n_steps": len(rows),
+                    "max_slip_left_mm": round(float(max(r["lslip"] for r in rows)), 3),
+                    "max_slip_right_mm": round(float(max(r["rslip"] for r in rows)), 3),
+                    "min_soft_margin_rad": round(float(min(r["soft_min"] for r in rows)), 4),
+                    "min_left_hip_roll_soft_margin_rad": round(float(min(r["left_hip_roll_soft"] for r in rows)), 4),
+                    "min_physical_margin_rad": round(float(min(r["phys_min"] for r in rows)), 4),
+                    "max_torque_ratio": round(float(max(r["max_ratio"] for r in rows)), 3),
+                    "max_other_contact_count": float(max(r["other_cnt"] for r in rows)),
+                    "max_self_collision_found": float(max(r["self_found"] for r in rows)),
+                    "max_tilt_deg": round(float(max(r["tilt"] for r in rows)), 3),
+                    "min_left_fn_n": round(float(min(r["left_fn"] for r in rows)), 3),
+                    "min_right_fn_n": round(float(min(r["right_fn"] for r in rows)), 3),
+                    "weight_n": round(weight_n, 4),
+                    "right_contact_absent_steps": int(sum(1 for r in rows if r["right_cnt"] == 0)),
+                    "right_hover_steps_z_gt_2mm": int(sum(1 for r in rows if r["right_z_mm"] > 2.0)),
+                    "max_right_z_mm": round(float(max(r["right_z_mm"] for r in rows)), 2)},
+        "thresholds": {"right_share_lt_pct": 50.0, "com_margin_mean_ge_mm": 1.0, "com_margin_min_ge_mm": 0.0,
+                       "soft_margin_ge_rad": 0.03, "max_torque_ratio": 0.30, "max_slip_mm": 5.0,
+                       "max_tilt_deg": 35.0, "return_center_residual_mm": 2.0, "return_center_roll_pitch_deg": 3.0},
+    }
+    print("HOLD stats:", json.dumps(hold_stats, ensure_ascii=False))
+    print("RETURN:", json.dumps(summary["return_center"], ensure_ascii=False, default=lambda o: o.item() if hasattr(o,"item") else str(o)))
+    print("OVERALL:", json.dumps(summary["overall"], ensure_ascii=False, default=lambda o: o.item() if hasattr(o,"item") else str(o)))
+    print("CHECKS:", json.dumps(checks, ensure_ascii=False))
+    print("PASS_LM1A", pass_all)
+    (run_dir / "config.json").write_text(json.dumps(config_record, indent=2, ensure_ascii=False, default=lambda o: o.item() if hasattr(o, "item") else str(o)))
+    (run_dir / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=lambda o: o.item() if hasattr(o, "item") else str(o)))
+    with open(run_dir / "metrics.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
+    if args.out_csv:
+        with open(args.out_csv, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--scheme", choices=["A", "B", "C2", "C3", "C4", "C4B", "C4D", "C4E", "C4F"], default="C2")
+    ap.add_argument("--y-target", type=float, default=0.022, help="stage-A nominal COM y target (scheme A: set 0.024)")
+    ap.add_argument("--seed", type=int, default=0); ap.add_argument("--friction", type=float, default=1.0)
+    ap.add_argument("--init-s", type=float, default=0.5)
+    ap.add_argument("--transfer-s", type=float, default=2.0); ap.add_argument("--hold-a-s", type=float, default=0.3)
+    ap.add_argument("--transfer-b-s", type=float, default=3.0); ap.add_argument("--hold-b-s", type=float, default=1.5)
+    ap.add_argument("--return-b-s", type=float, default=3.0); ap.add_argument("--return-s", type=float, default=3.0)
+    ap.add_argument("--center-s", type=float, default=1.0)
+    ap.add_argument("--kp-joint", type=float, default=2.0); ap.add_argument("--ki-joint", type=float, default=0.5)
+    ap.add_argument("--kd-joint", type=float, default=0.0); ap.add_argument("--max-comp", type=float, default=0.25)
+    ap.add_argument("--max-target-step", type=float, default=0.04)
+    ap.add_argument("--print-every", type=int, default=20); ap.add_argument("--out-csv", type=str, default="")
+    ap.add_argument("--out-dir", type=str, default="")
+    ap.add_argument("--z-arc", type=float, default=0.002)
+    ap.add_argument("--kp-x", type=float, default=8.0); ap.add_argument("--kd-x", type=float, default=0.6)
+    ap.add_argument("--kp-pitch", type=float, default=1.2); ap.add_argument("--kd-pitch", type=float, default=0.05)
+    ap.add_argument("--max-sag", type=float, default=0.08); ap.add_argument("--max-sag-step", type=float, default=0.006)
+    ap.add_argument("--kp-lat-y", type=float, default=12.0); ap.add_argument("--kp-lat-roll", type=float, default=1.2)
+    ap.add_argument("--kd-lat-vy", type=float, default=0.2); ap.add_argument("--max-lat-roll", type=float, default=0.08)
+    ap.add_argument("--max-lat-step", type=float, default=0.010); ap.add_argument("--reset-int-b", type=int, default=1)
+    ap.add_argument("--delta-y-b", type=float, default=0.001)
+    ap.add_argument("--delta-roll-b-deg", type=float, default=0.0)
+    ap.add_argument("--sagittal-in-b-only", type=int, default=1)
+    ap.add_argument("--sag-a-return", type=int, default=0)
+    ap.add_argument("--sag-a-gain", type=float, default=0.5)
+    ap.add_argument("--const-lat", type=float, default=0.0)
+    ap.add_argument("--head-mode", choices=["home", "D"], default="home")
+    ap.add_argument("--hold-a-default", type=float, default=1.0)
+    ap.add_argument("--ankle-share", type=float, default=0.6); ap.add_argument("--hip-pitch-share", type=float, default=0.4)
+    ap.add_argument("--path-knots", type=int, default=31)
+    ap.add_argument("--path-style", choices=["direct", "waypoint"], default="direct")
+    ap.add_argument("--lift-height", type=float, default=0.020)
+    ap.add_argument("--air-height", type=float, default=0.020)
+    args = ap.parse_args(); run(args)

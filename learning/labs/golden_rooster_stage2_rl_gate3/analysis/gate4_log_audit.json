@@ -1,0 +1,182 @@
+{
+  "gate4_log_eval_audit": {
+    "smoke_id": "smoke_gate3_64env_10it_seed1001_20261230_223734",
+    "step_csv_rows": 240,
+    "iter_csv_rows": 10,
+    "missing_step_required": [],
+    "missing_iter_basic_required": [],
+    "missing_gate4_logger_required": [
+      "approx_kl_mean",
+      "approx_kl_max",
+      "actor_grad_norm_preclip",
+      "critic_grad_norm_preclip",
+      "actor_obs_normalizer_count",
+      "actor_obs_normalizer_mean_l2",
+      "actor_obs_normalizer_min_std",
+      "critic_obs_normalizer_count",
+      "critic_obs_normalizer_mean_l2",
+      "critic_obs_normalizer_min_std",
+      "value_loss_ema",
+      "policy_entropy_mean"
+    ],
+    "eval_required_fields": [
+      "official_21",
+      "pass_21_checks",
+      "T15_mean",
+      "single_step_peak",
+      "rolling_10step_peak",
+      "steps_gt15",
+      "contact_loss",
+      "hover",
+      "reimpact",
+      "com_margin",
+      "slip",
+      "soft_margin",
+      "torque_ratio",
+      "return_error"
+    ],
+    "eval_coverage_per_seed": {
+      "0": {
+        "official_21": true,
+        "pass_21_checks": true,
+        "T15_mean": true,
+        "single_step_peak": true,
+        "rolling_10step_peak": true,
+        "steps_gt15": true,
+        "contact_loss": true,
+        "hover": true,
+        "reimpact": true,
+        "com_margin": true,
+        "slip": true,
+        "soft_margin": true,
+        "torque_ratio": true,
+        "return_error": true
+      },
+      "1": {
+        "official_21": true,
+        "pass_21_checks": true,
+        "T15_mean": true,
+        "single_step_peak": true,
+        "rolling_10step_peak": true,
+        "steps_gt15": true,
+        "contact_loss": true,
+        "hover": true,
+        "reimpact": true,
+        "com_margin": true,
+        "slip": true,
+        "soft_margin": true,
+        "torque_ratio": true,
+        "return_error": true
+      },
+      "2": {
+        "official_21": true,
+        "pass_21_checks": true,
+        "T15_mean": true,
+        "single_step_peak": true,
+        "rolling_10step_peak": true,
+        "steps_gt15": true,
+        "contact_loss": true,
+        "hover": true,
+        "reimpact": true,
+        "com_margin": true,
+        "slip": true,
+        "soft_margin": true,
+        "torque_ratio": true,
+        "return_error": true
+      }
+    },
+    "observed_smoke_iteration_stats": {
+      "action_std_mean": {
+        "count": 10,
+        "mean": 0.3040450870990753,
+        "std": 0.001155545539122061,
+        "min": 0.3020895719528198,
+        "max": 0.3055063486099243,
+        "last": 0.3055063486099243
+      },
+      "loss_value": {
+        "count": 10,
+        "mean": 282.9235053157807,
+        "std": 187.5250709386238,
+        "min": 21.058837699890137,
+        "max": 622.4438507080079,
+        "last": 497.0298446655273
+      },
+      "loss_surrogate": {
+        "count": 10,
+        "mean": -0.008952044629750163,
+        "std": 0.017805368406701,
+        "min": -0.03885433198884129,
+        "max": 0.029094145633280277,
+        "last": -0.005946276965551079
+      },
+      "loss_entropy": {
+        "count": 10,
+        "mean": 3.1855561435222626,
+        "std": 0.057040363085987256,
+        "min": 3.082834529876709,
+        "max": 3.2602149128913878,
+        "last": 3.2602149128913878
+      },
+      "learning_rate": {
+        "count": 10,
+        "mean": 5.5238281250000023e-05,
+        "std": 7.487179482148163e-05,
+        "min": 1e-05,
+        "max": 0.0002562890625000001,
+        "last": 7.593750000000002e-05
+      },
+      "reward_total_mean": {
+        "count": 10,
+        "mean": 1.6620780368645989,
+        "std": 0.6999124722299713,
+        "min": 0.5336859679470459,
+        "max": 2.718855857849121,
+        "last": 2.452474365631739
+      }
+    },
+    "proposed_monitoring_thresholds": {
+      "policy_std_hard": [
+        0.05,
+        1.0
+      ],
+      "policy_std_review": [
+        0.2,
+        0.5
+      ],
+      "approx_kl_review_mean": 0.03,
+      "approx_kl_hard_mean": 0.1,
+      "entropy_hard": [
+        1.0,
+        6.0
+      ],
+      "entropy_review": [
+        2.5,
+        4.0
+      ],
+      "value_loss_review": 2000.0,
+      "value_loss_hard": 10000.0,
+      "surrogate_abs_review": 0.5,
+      "grad_norm_preclip_review": 10.0,
+      "grad_norm_preclip_hard": 100.0,
+      "safety_term_fraction_review": 0.05,
+      "normalizer_mean_l2_rel_jump_review": 0.1
+    },
+    "checks": {
+      "step_log_required_metrics_present": true,
+      "iter_log_basic_stability_fields_present": true,
+      "eval_required_fields_complete_all_seeds": true,
+      "gate4_new_stability_logging_implemented": false,
+      "approx_kl_logged": false,
+      "grad_norm_logged": false,
+      "normalizer_stats_logged": false
+    },
+    "gaps_require_before_T15_training": [
+      "Add actual approximate KL (mean/max) per PPO update to logs (rsl_rl PPO computes KL internally for adaptive lr but Gate3 returned only value/surrogate/entropy).",
+      "Add pre-clip actor/critic gradient norm per minibatch/update to logs (nn.utils.clip_grad_norm_ return discarded).",
+      "Add actor/critic normalizer count/mean_l2/min_std/zero-std-dim count to iteration logs (checkpoints contain buffers, logs do not).",
+      "If using global value-loss/entropy/reward-scale thresholds, log rolling/EMA and per-component min/max in iteration CSV.",
+      "Ensure evaluator reports explicit T15 gate status and baseline deltas in summary (raw required fields already present)."
+    ]
+  }
+}

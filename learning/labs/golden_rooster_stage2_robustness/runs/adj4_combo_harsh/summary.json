@@ -1,0 +1,148 @@
+{
+  "task": "L-M1a left-support loading with right-foot controlled unloading",
+  "scheme": "C4",
+  "seed": 0,
+  "pass": false,
+  "checks": {
+    "hold_right_load_lt_50pct_bw": true,
+    "hold_left_is_primary_support_gt_50pct": true,
+    "hold_right_foot_in_contact_light": true,
+    "hold_com_margin_mean_ge_1p0mm": true,
+    "hold_com_margin_min_ge_0mm": true,
+    "left_hip_roll_soft_margin_ge_0p03rad": true,
+    "all_joint_soft_margin_ge_0p03rad": true,
+    "all_joint_soft_margin_ge_0p03rad_whole_run": false,
+    "max_torque_ratio_le_0p30": true,
+    "max_slip_le_5mm": true,
+    "no_other_body_ground_contact": true,
+    "no_self_collision_sensor": true,
+    "no_nan_or_nonfinite": true,
+    "max_tilt_le_35deg": true,
+    "no_actuator_saturation_99": true,
+    "min_physical_margin_gt_0": true,
+    "return_center_y_residual_le_2mm": true,
+    "return_center_x_residual_le_2mm": true,
+    "return_center_roll_le_3deg": true,
+    "return_center_pitch_le_3deg": true,
+    "return_center_both_feet_contact": true
+  },
+  "initial": {
+    "com_x_mm": -9.395,
+    "com_y_mm": -0.012,
+    "com_z_mm": 141.611,
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "soft_min_margin_rad": 0.267
+  },
+  "hold": {
+    "n_steps": 75,
+    "com_y_mm": {
+      "mean": 26.959,
+      "min": 26.86,
+      "max": 27.1
+    },
+    "com_x_mm": {
+      "mean": -7.728,
+      "min": -8.06,
+      "max": -7.23
+    },
+    "com_margin_left_mm": {
+      "mean": 2.378,
+      "min": 2.299,
+      "max": 2.499
+    },
+    "right_share_pct": {
+      "mean": 22.924,
+      "min": 16.74,
+      "max": 23.86
+    },
+    "left_fn": {
+      "mean": 5.9,
+      "min": 5.835,
+      "max": 6.506
+    },
+    "right_fn": {
+      "mean": 1.755,
+      "min": 1.294,
+      "max": 1.829
+    },
+    "right_z_mm": {
+      "mean": -0.709,
+      "min": -0.78,
+      "max": -0.64
+    },
+    "right_cnt_min": 3.0,
+    "left_cnt_min": 4.0,
+    "roll_deg": {
+      "mean": -25.725,
+      "min": -25.79,
+      "max": -25.67
+    },
+    "pitch_deg": {
+      "mean": 2.764,
+      "min": 2.61,
+      "max": 3.04
+    },
+    "left_hip_roll_soft": {
+      "mean": 0.032,
+      "min": 0.031,
+      "max": 0.033
+    },
+    "soft_min": {
+      "mean": 0.032,
+      "min": 0.031,
+      "max": 0.033
+    },
+    "max_ratio": {
+      "mean": 0.19,
+      "min": 0.179,
+      "max": 0.202
+    },
+    "max_slip": 3.29
+  },
+  "return_center": {
+    "end_com_y_mm": -1.159999966621399,
+    "end_com_x_mm": -10.25,
+    "y_residual_mm": -1.1480000019073486,
+    "x_residual_mm": -0.8550000190734863,
+    "end_roll_deg": 0.51,
+    "end_pitch_deg": 0.13,
+    "end_yaw_deg": 0.01,
+    "end_left_fn_n": 3.454,
+    "end_right_fn_n": 4.196,
+    "end_left_cnt": 4.0,
+    "end_right_cnt": 4.0
+  },
+  "overall": {
+    "n_steps": 780,
+    "max_slip_left_mm": 1.99,
+    "max_slip_right_mm": 3.5,
+    "min_soft_margin_rad": 0.027,
+    "min_left_hip_roll_soft_margin_rad": 0.027,
+    "min_physical_margin_rad": 0.063,
+    "max_torque_ratio": 0.223,
+    "max_other_contact_count": 0.0,
+    "max_self_collision_found": 0.0,
+    "max_tilt_deg": 25.96,
+    "min_left_fn_n": 3.267,
+    "min_right_fn_n": 0.376,
+    "weight_n": 7.6551,
+    "right_contact_absent_steps": 0,
+    "right_hover_steps_z_gt_2mm": 0,
+    "max_right_z_mm": -0.33
+  },
+  "thresholds": {
+    "right_share_lt_pct": 50.0,
+    "com_margin_mean_ge_mm": 1.0,
+    "com_margin_min_ge_mm": 0.0,
+    "soft_margin_ge_rad": 0.03,
+    "max_torque_ratio": 0.3,
+    "max_slip_mm": 5.0,
+    "max_tilt_deg": 35.0,
+    "return_center_residual_mm": 2.0,
+    "return_center_roll_pitch_deg": 3.0
+  }
+}

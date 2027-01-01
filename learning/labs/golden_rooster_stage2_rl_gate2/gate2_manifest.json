@@ -1,0 +1,178 @@
+{
+  "gate": "Gate 2 - Residual PPO environment interface, safety audit, observation/reward/termination and zero-residual regression",
+  "date": "2026-12-30",
+  "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "baseline_branch": "golden-rooster-stage1",
+  "gate1_docs_git_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a",
+  "gate2_docs_git_commit": "45da33c7b7395bc866ed80260bf564180936afa6",
+  "gate1_core_files_unchanged": true,
+  "gate1_core_files_verified_count": 13,
+  "gate1_sha_verification_file": "analysis/gate1_sha_verification.json",
+  "frozen_baseline_sha256": {
+    "controller_robust.py": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+    "target_trimmed_small4_adj6.json": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+    "ff_b_trimmed_small4.json": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+    "wonderduck.json": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d"
+  },
+  "gate1_controller_batch_sha256": "ce25aaabd5f9c02d5a64c0af3998235382a604b816a794e6a221e70a018fa7ef",
+  "gate2_files_sha256": {
+    "residual_controller.py": "fb3edfc30b741a010f939dc4c97010644e5911f5526eb3b551e2e1620a0aa4b5",
+    "residual_env_interface.py": "048102882c5e14490745153508bf9c81537b119ce13fc12d955c2013c48ac189",
+    "observations.py": "acde2bce8b3aa7804158d259b8ca7c4cd485700264c81632a3bac69d67d5324d",
+    "rewards.py": "e1859b6cfa98df32dbf15b1aff467d46d93aaa21a900b2f6b0e1b9e6a20d7c14",
+    "terminations.py": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+    "evaluator.py": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+    "safety_audit.py": "828bad59f30303bd42970498c4245edc001e66dee5bd6ec04d7d919baa7a811e",
+    "env_utils.py": "c88a93cb991e3bf284ec848687b22f07b3e149f735b679816266614f5a94fac7",
+    "RESIDUAL_INTERFACE_REPORT.md": "d294885ec292d280f18583d6ec4b0b7f6894a35144db155c57e65b16e6fd1f1e",
+    "RESIDUAL_SAFETY_AUDIT.md": "28cc55893a6e7a617ff9b9fbad16faf892cd073ccaab1826c65f50134caaf984",
+    "OBSERVATION_CONTRACT.md": "bc9f78ac16c5bb6a7ae513843263fd27acfdcfdfaaaa7d84a1cebde47f4d1ded",
+    "REWARD_UNIT_TEST_REPORT.md": "620c3a3c5037e62655c1c40f054024cd833d5c3f9cea795b3a1e1277869387a5",
+    "TERMINATION_UNIT_TEST_REPORT.md": "c55c7e7fa59831d698bb0fff7ef93d3a054b6da806381907411d57587ad8cbb3",
+    "ZERO_RESIDUAL_REGRESSION_REPORT.md": "08210fc59c9bf9965c23b08d26e787e3b0b556f211bc71678850de3a8a0d402f",
+    "EVALUATOR_INTERFACE_REPORT.md": "ef91c2b88eca705bc64ab210c0de28d14888d5566e0b686e06c6805132cc7812",
+    "tests/test_env_interface.py": "b6d0d753cab48901d499445f1c7b5fdb871c64a4c7c92f296ea09dd499919a45",
+    "tests/test_evaluator.py": "0cc79d4e9b0f94103055111ddaa05db8af85b9042b4c79987608d012829cd3f0",
+    "tests/test_observations.py": "fdc886b3804df8417a6c18faade264aff9c9dd527e00984687c12ca140fcc387",
+    "tests/test_residual_interface.py": "6d6cf6a7626c4dbfada0d931ca72fe0c92dde0fcdd21e7aef26799a63d7b056d",
+    "tests/test_rewards.py": "09506abb1a06ce423c665635340b1ad469d10a149f62771fc6be7e9f195185dd",
+    "tests/test_safety_audit.py": "8d74df8e442887965ad0a1d02246b054fa401c5085fa72fe6f25af8789f28ded",
+    "tests/test_terminations.py": "14f968439d68bba85ad408ee324320b34b4144594f10560de88edd9b4c658e7e",
+    "tests/test_zero_residual_regression.py": "7622a0a1f1a896a0066d78fba8b6ea0fa665fff3697ee8f3f7997d2fc996cb31",
+    "analysis/observation_test_summary.json": "0b8850ce18a435342afbd01667282d2bb8ef538c8471a3ffe607925712ac3fba",
+    "analysis/reward_test_summary.json": "142215dee41f8b0b0450b66fe3953b07b6bad803f97ad7eb4c53eb63036ab510",
+    "analysis/termination_test_summary.json": "5666e37572fda061576f89480fe5684fbb63dae0145fa4775402b6348066bad2",
+    "analysis/evaluator_test_summary.json": "63da52d9772d0a1b7035bb31b2ac011651fffd375352bf68799df7317b233437",
+    "analysis/env_interface_smoke.json": "a7fbcd8034a5ad8518bc45e22cf9f52777b227f309105e7ea8b3100824f05295",
+    "analysis/residual_interface_summary.json": "932e43f1d494c91821e1c2300e419891a703d0ecf12b0d5338ac6b87ae0e6d38",
+    "analysis/safety_boundary.json": "a0b0aa3e1acb044a9b0bf66320341e02a501645a3e1537f8c66938342b23747c",
+    "analysis/zero_residual_regression_summary.json": "9201dfc911c668b83eebf6ccdf3f37dc7d2622fa8d0b97be0ca0de251fd13e62",
+    "analysis/gate1_sha_verification.json": "6bb35ce432f573fb66a993a5e1e8059d4c694b456918bc1ff159df5cef4f7fdb",
+    "analysis/gate1_sha_before.txt": "28aac87101acedfde15f33a8ea4d59d2b95351464a9959d36b2fd18ff710a8f7",
+    "analysis/observation_rows.json": "7421d7f9d04f863b4ccf7accf5da286173049780916f2519a2a95ba816043070",
+    "analysis/observation_table.md": "b64aeb8c19f672b1aae1fe956546a8f616d7c5e274cde7edb086c82cebdf1961"
+  },
+  "report_files": [
+    "RESIDUAL_INTERFACE_REPORT.md",
+    "RESIDUAL_SAFETY_AUDIT.md",
+    "OBSERVATION_CONTRACT.md",
+    "REWARD_UNIT_TEST_REPORT.md",
+    "TERMINATION_UNIT_TEST_REPORT.md",
+    "ZERO_RESIDUAL_REGRESSION_REPORT.md",
+    "EVALUATOR_INTERFACE_REPORT.md",
+    "analysis/observation_table.md"
+  ],
+  "tests": {
+    "test_observations.py": {
+      "command": "python tests/test_observations.py",
+      "pass": true,
+      "json": "analysis/observation_test_summary.json"
+    },
+    "test_rewards.py": {
+      "command": "python tests/test_rewards.py",
+      "pass": true,
+      "count": 30,
+      "json": "analysis/reward_test_summary.json"
+    },
+    "test_terminations.py": {
+      "command": "python tests/test_terminations.py",
+      "pass": true,
+      "count": 32,
+      "json": "analysis/termination_test_summary.json"
+    },
+    "test_evaluator.py": {
+      "command": "python tests/test_evaluator.py",
+      "pass": true,
+      "json": "analysis/evaluator_test_summary.json"
+    },
+    "test_env_interface.py": {
+      "command": "python tests/test_env_interface.py",
+      "pass": true,
+      "json": "analysis/env_interface_smoke.json"
+    },
+    "test_residual_interface.py": {
+      "command": "python tests/test_residual_interface.py",
+      "pass": true,
+      "json": "analysis/residual_interface_summary.json"
+    },
+    "test_safety_audit.py": {
+      "command": "python tests/test_safety_audit.py",
+      "pass": true,
+      "json": "analysis/safety_boundary.json"
+    },
+    "test_zero_residual_regression.py": {
+      "command": "python tests/test_zero_residual_regression.py --seeds 0 1 2",
+      "pass": true,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "target_tolerance_rad": 1e-05,
+      "json": "analysis/zero_residual_regression_summary.json"
+    }
+  },
+  "safety_audit": {
+    "pass": true,
+    "blocked": false,
+    "conflict_resolution": [
+      "0.02 rad is applied to the commanded target q_after_residual before rate limiting (command-side box, frozen unchanged).",
+      "0.03 rad is evaluated on actual joint positions q_actual after BAM delay/physics (post-step operational termination and original 21-check threshold).",
+      "The target clip guarantees m_target >= 0.02 only (not 0.03); the actual check is strictly stricter (0.03 > 0.02) and catches compliance/tracking drift toward limits.",
+      "Rate limiter interpolation between two points inside the convex target box stays in the box; HOME starts inside every joint's target box.",
+      "The physical clip after soft clip is redundant for targets in the box because every joint's [S_lo+0.02, S_hi-0.02] is a subset of its physical range (verified all 14 joints).",
+      "Both constraints are retained unchanged: residual must pass through the frozen 0.02 clip AND post-step actual soft margin must stay >= 0.03; neither is deleted or relaxed."
+    ]
+  },
+  "results": {
+    "observation_dimensions": {
+      "actor": 59,
+      "privileged": 19,
+      "critic": 78
+    },
+    "safety_audit_pass": true,
+    "residual_interface_pass": true,
+    "reward_tests_pass": true,
+    "termination_tests_pass": true,
+    "evaluator_tests_pass": true,
+    "zero_residual_regression_pass": true,
+    "zero_residual_raw_max_per_seed": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "zero_residual_target_max_per_seed": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "zero_residual_applied_max_per_seed": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "zero_residual_checks_match_per_seed": {
+      "0": true,
+      "1": true,
+      "2": true
+    },
+    "gate1_core_files_unchanged": true
+  },
+  "stop_conditions": {
+    "ppo_trainer_created": false,
+    "ppo_started": false,
+    "64env_smoke_started": false,
+    "256env_pilot_started": false,
+    "formal_training_started": false,
+    "phase2_liftoff_started": false,
+    "real_robot_started": false,
+    "note": "Gate 2 completed and stopped; awaiting human review and next-stage approval."
+  },
+  "notes": [
+    "Gate1 directory files verified SHA unchanged before/after Gate2 (13 files).",
+    "No frozen baseline, official task, BAM calibration, original 21-check implementation/threshold or safety threshold modified.",
+    "Gate2 residual interface injects after q_base_pre and before frozen soft/physical clip and 0.04rad/step rate limiter.",
+    "All tests run with single active GPU process at a time; no PPO/trainer/64-env/256-env/pilot/Phase2/robot experiment launched.",
+    "This manifest excludes its own hash; reports and manifest record Gate1/Gate2 SHA and git commits."
+  ]
+}

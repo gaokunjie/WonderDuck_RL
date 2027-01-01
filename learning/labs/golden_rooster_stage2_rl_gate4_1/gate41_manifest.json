@@ -1,0 +1,223 @@
+{
+  "gate": "Gate 4.1 - independent T15 Reward v1, offline validation, PPO telemetry and stopping-rule review",
+  "date": "2026-12-30",
+  "project_directory": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1",
+  "independent_from_frozen_dirs": true,
+  "no_training_or_simulation_started": true,
+  "training_or_sim_processes_found": [],
+  "branch": "golden-rooster-stage1",
+  "head_commit": "dfed7dae1bfc2761600941bb4657eb28568df450",
+  "gate41_docs_commit": "dfed7dae1bfc2761600941bb4657eb28568df450",
+  "gate1_docs_git_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a",
+  "gate2_docs_git_commit": "45da33c7b7395bc866ed80260bf564180936afa6",
+  "gate3_docs_git_commit": "a3f2fe8bb589c68ea531aee311787f15e7e5cc18",
+  "gate4_docs_git_commit": "a7d133c6c2791f7ca306d600f08423a059c163bd",
+  "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "required_reports": [
+    "GATE41_REWARD_DESIGN.md",
+    "GATE41_OFFLINE_REWARD_VALIDATION.md",
+    "GATE41_TELEMETRY_AUDIT.md",
+    "GATE41_STOPPING_RULES.md",
+    "GATE41_REGRESSION_REPORT.md",
+    "GATE41_RISK_REGISTER.md"
+  ],
+  "files_sha256": {
+    "GATE41_OFFLINE_REWARD_VALIDATION.md": "722fea4c0c8d442ac1efbfccc75dd671a4c31197a0a11e4aae12802cca2a6498",
+    "GATE41_REGRESSION_REPORT.md": "9caeae41dec76a8b30d247a8e2287c1f47ce1bff913548501f4407f4af21f795",
+    "GATE41_REWARD_DESIGN.md": "7ba790ef1b61ed4c9e3bcde4ea45899d643dd5bd9687ec047a9211a1f173b391",
+    "GATE41_RISK_REGISTER.md": "7590bbf270424e2d8f193bc18137c88c5045f64893bd2cb9e57d63456f8c4327",
+    "GATE41_STOPPING_RULES.md": "33102b0a7063358a9d84200835bca1ffe62066e2cd317378d1a4c552da6cc92c",
+    "GATE41_TELEMETRY_AUDIT.md": "6cd98fa701290cbb7888d1d8a199b97bd71ab30ab6c78941988f5e9375618714",
+    "analysis/figures/gate41_load_candidates.png": "eaf1dc76a74904121a9d017a0671d9cfe7f7f44384f9d25096010ded3d5cba2b",
+    "analysis/figures/gate41_slip_barrier.png": "e263fc083db52c374de479af18c5da6b5ccddad03a3a78633b45dec48c6b93e7",
+    "analysis/gate41_evidence_after.json": "ed2986b3e551a7bd2499c975392ad5b27e366e6925d0ef33394caea608c0b8aa",
+    "analysis/gate41_evidence_before.json": "5b74a78a34907fa1dae2365c47c43cbe363b18aed6bd57b90ab953ca1f24646c",
+    "analysis/gate41_load_candidates.csv": "abc841eec17da1438131ca11c7363baf04e51e038c0d20498cb187a4df016985",
+    "analysis/gate41_offline_validation.json": "4c866cd4d34d2fed21a149413279f8a311305aa2900f80eb5e0b5583efc8a4d3",
+    "analysis/gate41_rolling_peak_table.csv": "5a92264751230e9c6974f1a0d1cc5a1cccb3437e60a59a0a5a66683c7c40742b",
+    "analysis/gate41_slip_table.csv": "bf70b73af6290ae2cc9c28f3c11a82054cd270535b0e5aa9acb30b0b8c8bd9e8",
+    "analysis/gate41_synthetic_cases.csv": "ab4e74030c869ab293b31f4eeaeceb00261676544ea0c3b62a475f9efddc225c",
+    "analysis/offline_run.log": "76dae92df5b4df5fcbd19c4f5a5820081b779d50da31cc90d19616499c4c63d3",
+    "gate41_evidence.py": "be676487b853ceea6d6aa0386181baf4662bc58ff0262a11055af3702b23c893",
+    "gate41_make_manifest.py": "0dd8b5355b762226f952205022ca56dbb403a3d0840d2497e3d409a7497236c0",
+    "gate41_offline_validation.py": "d3c4bb3d6b6fda668ab31a4be0c443c8b7ab65cfde6556d4e3b660d060f1d38c",
+    "ppo_telemetry.py": "f35c948322d0fda82778079d2ccf8bbb90c491942193e00960cf1b323f3f7b87",
+    "reward_v1.py": "95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03",
+    "tests/test_frozen_sha_regression.py": "07587cbce1bb8997ee76f4e308b3e7e87f6205d912354b5655b9bbd89bd7b474",
+    "tests/test_offline_validation.py": "929d7b3eab0ef11b9894758d3a06b4cd29289c10a49750ee692580fb149fe4bb",
+    "tests/test_ppo_telemetry.py": "1a08d81d41b033b55fbe9337e987b402e0d9521a571825e8775c8b2bb2a1c72c",
+    "tests/test_reward_v1.py": "2774a6131f28931c28a122ad850f899169992494fcaa4164b8be9e8f98f6ed94"
+  },
+  "files_size_bytes": {
+    "GATE41_OFFLINE_REWARD_VALIDATION.md": 15859,
+    "GATE41_REGRESSION_REPORT.md": 10701,
+    "GATE41_REWARD_DESIGN.md": 25239,
+    "GATE41_RISK_REGISTER.md": 10276,
+    "GATE41_STOPPING_RULES.md": 17984,
+    "GATE41_TELEMETRY_AUDIT.md": 14050,
+    "analysis/figures/gate41_load_candidates.png": 135799,
+    "analysis/figures/gate41_slip_barrier.png": 69166,
+    "analysis/gate41_evidence_after.json": 7317,
+    "analysis/gate41_evidence_before.json": 5994,
+    "analysis/gate41_load_candidates.csv": 1201,
+    "analysis/gate41_offline_validation.json": 144957,
+    "analysis/gate41_rolling_peak_table.csv": 995,
+    "analysis/gate41_slip_table.csv": 1279,
+    "analysis/gate41_synthetic_cases.csv": 3742,
+    "analysis/offline_run.log": 3334,
+    "gate41_evidence.py": 4916,
+    "gate41_make_manifest.py": 9087,
+    "gate41_offline_validation.py": 52314,
+    "ppo_telemetry.py": 33076,
+    "reward_v1.py": 35476,
+    "tests/test_frozen_sha_regression.py": 3261,
+    "tests/test_offline_validation.py": 5770,
+    "tests/test_ppo_telemetry.py": 12810,
+    "tests/test_reward_v1.py": 21093
+  },
+  "evidence_protection": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 100,
+    "frozen_baseline_bam": {
+      "controller_robust.py": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/controller_robust.py",
+        "expected": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+        "actual": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+        "ok": true
+      },
+      "target_trimmed_small4_adj6.json": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/target_trimmed_small4_adj6.json",
+        "expected": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+        "actual": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+        "ok": true
+      },
+      "ff_b_trimmed_small4.json": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/ff_b_trimmed_small4.json",
+        "expected": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+        "actual": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+        "ok": true
+      },
+      "wonderduck.json": {
+        "path": "/home/kelly/WonderDuck_RL/wonderduck_rl/src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+        "expected": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "actual": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "ok": true
+      }
+    },
+    "gate1_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+    "gate2_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+    "gate3_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+    "gate4_manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+    "before_snapshot": "analysis/gate41_evidence_before.json",
+    "before_snapshot_sha256": "5b74a78a34907fa1dae2365c47c43cbe363b18aed6bd57b90ab953ca1f24646c",
+    "after_snapshot": "analysis/gate41_evidence_after.json",
+    "after_snapshot_sha256": "ed2986b3e551a7bd2499c975392ad5b27e366e6925d0ef33394caea608c0b8aa",
+    "gate3_42_files_unchanged": true,
+    "gate4_11_files_unchanged": true
+  },
+  "tests": {
+    "command": "cd /home/kelly/WonderDuck_RL/wonderduck_rl && uv run --with pytest pytest /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/tests -q --disable-warnings",
+    "total": 33,
+    "passed": 33,
+    "failed": 0,
+    "by_file": {
+      "tests/test_reward_v1.py": 18,
+      "tests/test_ppo_telemetry.py": 7,
+      "tests/test_offline_validation.py": 4,
+      "tests/test_frozen_sha_regression.py": 4
+    }
+  },
+  "reward_v1": {
+    "module": "reward_v1.py",
+    "load_candidate_selected": "A piecewise linear band [14,16]%, R=4.0, slopes ±0.5/pp, B_hold only; candidate B smooth quadratic also implemented/compared",
+    "rolling10": "symmetric band [14,16]%, scale2/weight0.5, complete10 only, B_hold only, no padding",
+    "peak_single": "retained soft18/scale5/weight1, phase weights B_hold1/B_transfer.25/B_return.5",
+    "contact_gate": "both cnt>0, z<=2mm, no reimpact, slot mask unchanged when supplied; fail-closed if enforce=True and masks missing",
+    "slip": "base .10/.15 + cubic barrier from3.75mm weights1.5/2.0; official5mm limit unchanged",
+    "support_com": "B_hold only; positive x safe x contact gate; non-B_hold zero",
+    "posture": "B_hold weight1/ref/sigma unchanged; non-B_hold weights reduced 0.10-0.20",
+    "terminal": "20-check explicit fail-closed checklist; dense/bonus gated by safe/contact; evaluator authoritative",
+    "all_12_synthetic_cases_expected_ok": true,
+    "all_cross_checks_ok": true,
+    "offline_validation_json_sha256": "4c866cd4d34d2fed21a149413279f8a311305aa2900f80eb5e0b5583efc8a4d3"
+  },
+  "telemetry": {
+    "module": "ppo_telemetry.py",
+    "fields": [
+      "approx_kl_mean",
+      "approx_kl_max",
+      "actor_grad_norm_preclip",
+      "critic_grad_norm_preclip",
+      "actor_grad_norm_postclip",
+      "critic_grad_norm_postclip",
+      "policy_std_mean/min/max",
+      "entropy_mean",
+      "value_loss_mean",
+      "value_loss_ema",
+      "surrogate_loss_mean",
+      "policy_loss_mean",
+      "learning_rate",
+      "explained_variance",
+      "actor_obs_normalizer_count/mean_l2/min_std/per-dim",
+      "critic_obs_normalizer_count/mean_l2/min_std/per-dim",
+      "safety_termination_count",
+      "safety_termination_rate_per_env_step",
+      "safety_termination_rate_per_done_episode",
+      "termination_reason_counts/rates/fractions/dominant"
+    ],
+    "csv": "metrics_telemetry_iteration.csv + normalizer_dims.csv",
+    "tensorboard": "Telemetry/<field> + per-phase normalizer std; real SummaryWriter tested",
+    "unvisited_phase_std_zero_not_numeric_anomaly": true,
+    "ppo_math_invariance_fixed_adaptive": {
+      "actor_state_max_diff": 0.0,
+      "critic_state_max_diff": 0.0,
+      "loss_abs_tol": 1e-12,
+      "optimizer_state_equal": true,
+      "learning_rate_equal": true
+    },
+    "no_frozen_code_modified": true
+  },
+  "stopping_rules_review": {
+    "report": "GATE41_STOPPING_RULES.md",
+    "gate4_rules_reviewed": true,
+    "all_numeric_thresholds_still_provisional_D": true,
+    "thresholds_validated_by_existing_data": 0,
+    "clarified_fields": [
+      "approx_kl_mean/max",
+      "grad_norm_preclip/postclip",
+      "normalizer min_std_nonphase",
+      "safety_termination_rate_per_env_step vs per_done_episode",
+      "value_loss_ema/rolling20"
+    ],
+    "official_21_checks_or_safety_thresholds_changed": false
+  },
+  "offline_validation_summary": {
+    "baseline_adj6_b_hold_old_total_mean": 2.125978328254488,
+    "baseline_adj6_b_hold_new_total_mean": 1.2985493497053782,
+    "baseline_adj6_all_old_total_mean": 2.166436343657601,
+    "baseline_adj6_all_new_total_mean": 0.04169251413689529,
+    "model10_b_hold_old_total_mean_with_soft_proxy": 1.737500079870224,
+    "model10_b_hold_new_total_mean_with_soft_proxy": 1.030309234658877,
+    "baseline_gate_b_hold_true_per_seed": [
+      75,
+      75,
+      75
+    ],
+    "model10_gate_b_hold_true_per_seed": [
+      75,
+      75,
+      75
+    ],
+    "slot_masks_available_in_existing_logs": false,
+    "caveats": "No simulation/training; frozen trace field edits only; model10 angle/residual/soft proxies; old reward synthetic uses safe_mask=true; not acceptance evidence"
+  },
+  "deliverables_present": {
+    "GATE41_REWARD_DESIGN.md": true,
+    "GATE41_OFFLINE_REWARD_VALIDATION.md": true,
+    "GATE41_TELEMETRY_AUDIT.md": true,
+    "GATE41_STOPPING_RULES.md": true,
+    "GATE41_REGRESSION_REPORT.md": true,
+    "GATE41_RISK_REGISTER.md": true,
+    "gate41_manifest.json": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "num_envs": 64,
+  "num_steps_per_env": 24,
+  "save_interval": 50,
+  "max_iterations": 250,
+  "seed": 2001,
+  "eval_seeds": [
+    0,
+    1,
+    2
+  ],
+  "actor": {
+    "hidden_dims": [
+      512,
+      256,
+      128
+    ],
+    "activation": "elu",
+    "obs_normalization": true,
+    "distribution_cfg": {
+      "class_name": "GaussianDistribution",
+      "init_std": 0.3,
+      "std_type": "scalar"
+    }
+  },
+  "actor_output_init_gain": 0.01,
+  "critic": {
+    "hidden_dims": [
+      512,
+      256,
+      128
+    ],
+    "activation": "elu",
+    "obs_normalization": true
+  },
+  "algorithm": {
+    "num_learning_epochs": 5,
+    "num_mini_batches": 4,
+    "learning_rate": 0.0003,
+    "schedule": "adaptive",
+    "desired_kl": 0.01,
+    "gamma": 0.995,
+    "lam": 0.95,
+    "clip_param": 0.2,
+    "entropy_coef": 0.01,
+    "value_loss_coef": 1.0,
+    "use_clipped_value_loss": true,
+    "max_grad_norm": 1.0,
+    "normalize_advantage_per_mini_batch": false,
+    "optimizer": "adam"
+  },
+  "action_clip": 1.0,
+  "residual_scale_rad": 0.01,
+  "reward_target_load_bw": 15.0,
+  "reward_upper_load_bw": 25.0,
+  "reward_peak_soft_bw": 18.0,
+  "reward_rolling_soft_bw": 12.0,
+  "max_episode_steps": 780,
+  "training_seed": 2001,
+  "checkpoint_interval": 50,
+  "eval_interval": 50,
+  "device": "cuda:0",
+  "gate": "stage1_64env_250it_seed2001",
+  "stage": "stage1_approved_250it",
+  "reward_version": "gate41_reward_v1",
+  "telemetry_enabled": true,
+  "ppo_implementation": "rsl_rl_5.0.1"
+}

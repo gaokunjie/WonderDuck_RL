@@ -1,0 +1,159 @@
+{
+  "checklist_keys": [
+    "complete_780",
+    "timeout_not_safety_termination",
+    "both_feet_contact_force_final",
+    "com_xy_residual_le_2mm",
+    "roll_pitch_le_3deg_final",
+    "whole_soft_margin_ge_0p03",
+    "hold_left_hip_roll_soft_ge_0p03",
+    "physical_margin_gt_0",
+    "max_torque_ratio_le_0p30",
+    "sat99_count_zero",
+    "other_body_contact_zero",
+    "self_collision_zero",
+    "finite_all_steps",
+    "tilt_max_le_35deg",
+    "slip_left_le_5mm",
+    "slip_right_le_5mm",
+    "no_contact_loss_whole",
+    "no_reimpact_whole",
+    "hold_com_margin_min_ge_0mm",
+    "hold_com_margin_mean_ge_1mm"
+  ],
+  "mapping": {
+    "complete_780": [],
+    "timeout_not_safety_termination": [],
+    "both_feet_contact_force_final": [
+      "return_center_both_feet_contact"
+    ],
+    "com_xy_residual_le_2mm": [
+      "return_center_x_residual_le_2mm",
+      "return_center_y_residual_le_2mm"
+    ],
+    "roll_pitch_le_3deg_final": [
+      "return_center_roll_le_3deg",
+      "return_center_pitch_le_3deg"
+    ],
+    "whole_soft_margin_ge_0p03": [
+      "all_joint_soft_margin_ge_0p03rad_whole_run"
+    ],
+    "hold_left_hip_roll_soft_ge_0p03": [
+      "left_hip_roll_soft_margin_ge_0p03rad"
+    ],
+    "physical_margin_gt_0": [
+      "min_physical_margin_gt_0"
+    ],
+    "max_torque_ratio_le_0p30": [
+      "max_torque_ratio_le_0p30"
+    ],
+    "sat99_count_zero": [
+      "no_actuator_saturation_99"
+    ],
+    "other_body_contact_zero": [
+      "no_other_body_ground_contact"
+    ],
+    "self_collision_zero": [
+      "no_self_collision_sensor"
+    ],
+    "finite_all_steps": [
+      "no_nan_or_nonfinite"
+    ],
+    "tilt_max_le_35deg": [
+      "max_tilt_le_35deg"
+    ],
+    "slip_left_le_5mm": [
+      "max_slip_le_5mm"
+    ],
+    "slip_right_le_5mm": [
+      "max_slip_le_5mm"
+    ],
+    "no_contact_loss_whole": [],
+    "no_reimpact_whole": [],
+    "hold_com_margin_min_ge_0mm": [
+      "hold_com_margin_min_ge_0mm"
+    ],
+    "hold_com_margin_mean_ge_1mm": [
+      "hold_com_margin_mean_ge_1p0mm"
+    ]
+  },
+  "official21_not_in_checklist": [
+    "hold_right_load_lt_50pct_bw",
+    "hold_left_is_primary_support_gt_50pct",
+    "hold_right_foot_in_contact_light",
+    "all_joint_soft_margin_ge_0p03rad"
+  ],
+  "checklist_not_in_official21": [
+    "complete_780",
+    "timeout_not_safety_termination",
+    "no_contact_loss_whole",
+    "no_reimpact_whole"
+  ],
+  "mapping_notes": {
+    "complete_780": "episode integrity prerequisite; evaluator exposes step_count_matches_expected, original-21 are false if incomplete",
+    "timeout_not_safety_termination": "evaluator complete_780/terminated_safety fields, not one of original 21 check names",
+    "no_contact_loss_whole": "safety termination criterion unexpected_contact_loss and T15 contact-loss diagnostics; no original-21 check",
+    "no_reimpact_whole": "safety termination criterion reimpact; no original-21 check",
+    "slip_left_le_5mm": "official max_slip_le_5mm is max(left,right)<=5; checklist splits left/right",
+    "slip_right_le_5mm": "official max_slip_le_5mm is max(left,right)<=5; checklist splits left/right",
+    "com_xy_residual_le_2mm": "combines official x_residual and y_residual <=2mm",
+    "roll_pitch_le_3deg_final": "combines official roll and pitch <=3deg",
+    "whole_soft_margin_ge_0p03": "official whole-run min soft; implies hold soft check all_joint_soft_margin_ge_0p03rad",
+    "all_joint_soft_margin_ge_0p03rad": "hold soft check; implied by whole_soft_margin_ge_0p03 (not a separate checklist item)",
+    "hold_right_load_lt_50pct_bw": "performance check (feet-share load) deliberately not in return-safety terminal bonus checklist; T15 evaluated separately",
+    "hold_left_is_primary_support_gt_50pct": "performance check (feet-share primary support) deliberately not in terminal bonus checklist",
+    "hold_right_foot_in_contact_light": "performance/contact check not in checklist; no_contact_loss_whole and both_feet_contact_force_final are different safety items"
+  },
+  "baseline_frozen_rows_comparison": [
+    {
+      "seed": 0,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    },
+    {
+      "seed": 1,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    },
+    {
+      "seed": 2,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    }
+  ],
+  "model10_rows_comparison": [
+    {
+      "seed": 0,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    },
+    {
+      "seed": 1,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    },
+    {
+      "seed": 2,
+      "all_20_true": true,
+      "mismatches": [],
+      "official_21_pass": true
+    }
+  ],
+  "real_64env_comparison": {
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_110923_seed1001_env64",
+    "evaluated_envs": 64,
+    "mismatches": [],
+    "all_match": true,
+    "online_terminal_pass_envs": 64,
+    "online_terminal_pass": 64
+  },
+  "synthetic_failure_fail_closed": {
+    "test_file": "tests/test_terminal_checklist.py",
+    "verified": "each of 20 checks can independently fail; missing key/False denies reward_v1 terminal bonus; online accumulator matches row function"
+  }
+}

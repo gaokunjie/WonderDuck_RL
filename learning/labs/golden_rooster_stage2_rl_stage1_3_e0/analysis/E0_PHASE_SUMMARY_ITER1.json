@@ -1,0 +1,48 @@
+{
+  "num_samples": 1536,
+  "phases_present": [
+    "init"
+  ],
+  "metrics_requested": [
+    "reward_total",
+    "reward_load",
+    "reward_peak_single",
+    "reward_peak_roll10",
+    "reward_support_com",
+    "reward_posture",
+    "reward_angvel",
+    "reward_soft_margin",
+    "reward_slip",
+    "reward_torque_sat",
+    "reward_residual_smooth",
+    "reward_return",
+    "value_prediction",
+    "return_target",
+    "advantage"
+  ],
+  "metrics_available": [
+    "reward_total",
+    "reward_load",
+    "reward_peak_single",
+    "reward_peak_roll10",
+    "reward_support_com",
+    "reward_posture",
+    "reward_angvel",
+    "reward_soft_margin",
+    "reward_slip",
+    "reward_torque_sat",
+    "reward_residual_smooth",
+    "reward_return",
+    "value_prediction",
+    "return_target",
+    "advantage",
+    "reward_for_gae",
+    "advantage_unnormalized"
+  ],
+  "metrics_unavailable": [],
+  "correlation_caveat": "Pearson r is a descriptive association only and does NOT imply causation. reward_load and reward_support_com are both gated by contact_gate and are both functions of shared physical state (right foot load and left-support CoM margin); reward design/collinearity and common cause variables can produce near-perfect correlation without one causing the other.",
+  "source_npz_files": [
+    "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_3_e0/runs/e0_stage1_repro_13it_seed2001_20261231_124240/diagnostics/rollout/rollout_samples_iter0001.npz"
+  ],
+  "note": "E0 run stopped at iteration 1; all 1536 samples are phase=init, episode_step 1-24."
+}

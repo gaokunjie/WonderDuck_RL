@@ -1,0 +1,269 @@
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/entity/entity.py:149: UserWarning: Actuator config matched 14 joint(s) but the same expressions also match 4 site(s): imu, left_foot, mouth_tip, right_foot. Add a separate config with transmission_type=TransmissionType.SITE if those should be actuated too.
+  self._add_actuators()
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:65: UserWarning: Entity 'robot' has non-default <option> fields (integrator, timestep) that will not be propagated by MjSpec.attach(). Use MujocoCfg instead.
+  self._add_entities()
+WARNING: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:71: UserWarning: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+  return self._spec.compile()
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+Setting seed: 0
+Warp 1.12.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "CPU"
+     "cuda:0"   : "NVIDIA RTX A4000" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/kelly/.cache/warp/1.12.0
+Warp DeprecationWarning: The symbol `warp.context.runtime` will soon be removed from the public API. It can still be accessed from `warp._src.context.runtime` but might be changed or removed without notice.
+Module mujoco_warp._src.smooth 95a0b8b load on device 'cuda:0' took 2.36 ms  (cached)
+Module mujoco_warp._src.collision_driver 88f7770 load on device 'cuda:0' took 0.28 ms  (cached)
+Module _nxn_broadphase__locals__kernel_e73b1315 e73b131 load on device 'cuda:0' took 0.33 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_079dfa94 079dfa9 load on device 'cuda:0' took 1.61 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_b282a07a b282a07 load on device 'cuda:0' took 0.57 ms  (cached)
+Module mujoco_warp._src.constraint 27c5750 load on device 'cuda:0' took 1.60 ms  (cached)
+Module _efc_contact_init__locals__kernel_fda71e14 fda71e1 load on device 'cuda:0' took 0.32 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_7974b597 cc0fc30 load on device 'cuda:0' took 0.39 ms  (cached)
+Module _efc_contact_update__locals__kernel_90315d53 90315d5 load on device 'cuda:0' took 0.37 ms  (cached)
+Module mujoco_warp._src.sensor 7fc0378 load on device 'cuda:0' took 1.81 ms  (cached)
+Module mujoco_warp._src.forward f60f76d load on device 'cuda:0' took 0.98 ms  (cached)
+Module mujoco_warp._src.passive 1a5e55c load on device 'cuda:0' took 0.74 ms  (cached)
+Module mujoco_warp._src.forward 8ebfcb1 load on device 'cuda:0' took 0.99 ms  (cached)
+Module mujoco_warp._src.support dd3f924 load on device 'cuda:0' took 0.32 ms  (cached)
+Module _tile_cholesky_factorize_solve__locals__cholesky_factorize_solve_b16bf393 b7e5d5f load on device 'cuda:0' took 22.44 ms  (cached)
+Module mujoco_warp._src.solver b116efb load on device 'cuda:0' took 1.51 ms  (cached)
+Module solve_init_jaref__locals__kernel_5208712d 5208712 load on device 'cuda:0' took 0.31 ms  (cached)
+Module mul_m_dense__locals___mul_m_dense_b66df345 b66df34 load on device 'cuda:0' took 0.34 ms  (cached)
+Module update_constraint_efc__locals__kernel_32935e9d 32935e9 load on device 'cuda:0' took 0.42 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_baf8e129 baf8e12 load on device 'cuda:0' took 0.33 ms  (cached)
+Module update_gradient_JTDAJ_dense_tiled__locals__kernel_9404d42c b63011f load on device 'cuda:0' took 0.54 ms  (cached)
+Module update_gradient_cholesky__locals__kernel_5ee47d83 324a2ff load on device 'cuda:0' took 23.34 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_7bf09094 7bf0909 load on device 'cuda:0' took 0.36 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_97347d38 97347d3 load on device 'cuda:0' took 0.33 ms  (cached)
+Module update_constraint_efc__locals__kernel_3c1a9816 3c1a981 load on device 'cuda:0' took 0.35 ms  (cached)
+Module _contact_sort__locals__contact_sort_53bebbc3 2b12f7b load on device 'cuda:0' took 0.36 ms  (cached)
+Module mujoco_warp._src.derivative d0e2fd7 load on device 'cuda:0' took 0.64 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_e7898c5c e7898c5 load on device 'cuda:0' took 0.31 ms  (cached)
+Module reset_data__locals__reset_qM_10d3c793 10d3c79 load on device 'cuda:0' took 0.25 ms  (cached)
+Module reset_data__locals__reset_mocap_ff71f630 ff71f63 load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_contact_df686d47 df686d4 load on device 'cuda:0' took 0.25 ms  (cached)
+Module reset_data__locals__reset_nworld_6e0d904e 6e0d904 load on device 'cuda:0' took 0.30 ms  (cached)
+[BamActuator] model='m6' joints=14 kt=0.3787 R=2.6939 vin=range=(6.5, 8.2) drop_gain_range=(0.0, 0.2) force_limit=±1.15Nm friction_base=0.0114 friction_viscous=0.0017 envs=1 device=cuda:0
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 1      |
+| Environment device     | cuda:0 |
+| Environment seed       | 0      |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 1 active terms.
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-------+-------------------------------+
+| Index | Name                          |
++-------+-------------------------------+
+|   0   | foot_friction                 |
+|   1   | encoder_bias                  |
+|   2   | expand_bam_friction_fields    |
++-------+-------------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | dof_frictionloss    |
+|   2   | dof_damping         |
++-------+---------------------+
+
+[INFO] <CommandManager> contains 3 active terms.
++------------------------------------------------+
+|              Active Command Terms              |
++-------+-----------+----------------------------+
+| Index | Name      |            Type            |
++-------+-----------+----------------------------+
+|   0   | twist     | VelocityCommandCommandOnly |
+|   1   | head_pose |     UniformPoseCommand     |
+|   2   | body_pose |     UniformPoseCommand     |
++-------+-----------+----------------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 14) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          14 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (61,)) |
++-----------+----------------------------------+------------+
+|   Index   | Name                             |   Shape    |
++-----------+----------------------------------+------------+
+|     0     | base_ang_vel                     |    (3,)    |
+|     1     | projected_gravity                |    (3,)    |
+|     2     | joint_pos                        |   (14,)    |
+|     3     | joint_vel                        |   (14,)    |
+|     4     | actions                          |   (14,)    |
+|     5     | command                          |    (3,)    |
+|     6     | head_command                     |    (4,)    |
+|     7     | body_command                     |    (6,)    |
++-----------+----------------------------------+------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (74,)) |
++----------+------------------------------------+------------+
+|  Index   | Name                               |   Shape    |
++----------+------------------------------------+------------+
+|    0     | base_lin_vel                       |    (3,)    |
+|    1     | base_ang_vel                       |    (3,)    |
+|    2     | projected_gravity                  |    (3,)    |
+|    3     | joint_pos                          |   (14,)    |
+|    4     | joint_vel                          |   (14,)    |
+|    5     | actions                            |   (14,)    |
+|    6     | command                            |    (3,)    |
+|    7     | foot_air_time                      |    (2,)    |
+|    8     | foot_contact                       |    (2,)    |
+|    9     | foot_contact_forces                |    (6,)    |
+|    10    | head_command                       |    (4,)    |
+|    11    | body_command                       |    (6,)    |
++----------+------------------------------------+------------+
+
+[INFO] <TerminationManager> contains 0 active terms.
++--------------------------+
+| Active Termination Terms |
++-------+------+-----------+
+| Index | Name |  Time Out |
++-------+------+-----------+
++-------+------+-----------+
+/home/kelly/WonderDuck_RL/learning/labs/stage6_stance_left_feasibility/stance_feasibility.py:880: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  left_site_pos = torch.as_tensor(
+
+[INFO] <RewardManager> contains 22 active terms.
++------------------------------------------------------+
+|                 Active Reward Terms                  |
++-------+-------------------------------------+--------+
+| Index | Name                                | Weight |
++-------+-------------------------------------+--------+
+|   0   | body_ang_vel                        |  -0.05 |
+|   1   | angular_momentum                    |  -0.02 |
+|   2   | dof_pos_limits                      |   -1.0 |
+|   3   | action_rate_l2                      |   -0.1 |
+|   4   | pose_stand_legs                     |    2.0 |
+|   5   | head_pose_tracking                  |   0.75 |
+|   6   | head_pose_bias                      |    0.0 |
+|   7   | pose_stand_l1                       |   1.25 |
+|   8   | height_stand                        |    1.0 |
+|   9   | height_stand_sharp                  |    1.0 |
+|   10  | height_stand_l1                     |    7.5 |
+|   11  | com_upward_velocity                 |   0.75 |
+|   12  | gentle_rise                         |  0.005 |
+|   13  | arrival_damping                     |    0.0 |
+|   14  | upright_linear                      |    1.5 |
+|   15  | upright_sharp                       |    1.5 |
+|   16  | standing_composite                  |   3.75 |
+|   17  | body_pose_tracking                  |    0.0 |
+|   18  | joint_torque_rate_l2                |    0.0 |
+|   19  | self_collisions                     |   -1.0 |
+|   20  | head_impact_and_frontal_first_touch |    0.0 |
+|   21  | prone_trunk_impact                  |  -10.0 |
++-------+-------------------------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 15 active terms.
++-----------------------------------------------+
+|              Active Metrics Terms             |
++-------+---------------------------------------+
+| Index | Name                                  |
++-------+---------------------------------------+
+|   0   | mean_action_acc                       |
+|   1   | head_protection_samples               |
+|   2   | head_protection_head_cost_s           |
+|   3   | head_protection_head_impulse_ns       |
+|   4   | head_protection_head_peak_n           |
+|   5   | head_protection_frontal_impulse_ns    |
+|   6   | head_protection_frontal_peak_n        |
+|   7   | head_protection_first_touches         |
+|   8   | head_protection_frontal_first_touches |
+|   9   | head_protection_sensor_overflow       |
+|   10  | head_protection_falls                 |
+|   11  | head_protection_active_s              |
+|   12  | head_protection_recovery_ends         |
+|   13  | prone_recovery_scope                  |
+|   14  | prone_trunk_impact_samples            |
++-------+---------------------------------------+
+
+[INFO] <NullRecorderManager> (inactive)
+Setting seed: 0
+GXPOS_ATTR True True
+STEP 1 phase init cnt 2.0 2.0 raw_left_ids [0, 2, 4] raw_right_ids [1, 3, 5, 6, 7] local_L [[-0.008748, 0.015263, 0.014739], [-0.0085, 0.005523, 0.020124], [-0.008122, 0.009833, -0.017879]] local_R [[-0.008148, -0.017447, -0.012455], [-0.008386, -0.009901, 0.018387], [-0.008501, -0.01471, 0.014954], [-0.008151, -0.010929, -0.016809], [-0.008143, -0.012737, -0.014762]]
+STEP 2 phase init cnt 3.0 4.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.006761, -0.018382, -0.011242], [-0.006533, -0.016941, -0.018512], [-0.007551, -0.014141, 0.016672], [-0.008, 0.009837, -0.017875]] local_R [[-0.006742, 0.017874, -0.011372], [-0.007929, -0.017911, -0.012784], [-0.008344, -0.012751, 0.018496], [-0.008017, -0.010934, -0.016806]]
+STEP 10 phase init cnt 3.0 4.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.006739, -0.018582, -0.012947], [-0.006872, -0.019197, 0.012682], [-0.006816, -0.014625, -0.020203], [-0.008414, 0.014124, 0.011058]] local_R [[-0.007858, -0.017553, -0.014511], [-0.007893, -0.016652, 0.014347], [-0.007403, -0.007884, 0.023246], [-0.008124, -0.013936, -0.010643]]
+STEP 100 phase A_transfer cnt 4.0 4.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.006578, -0.018051, 0.017593], [-0.006443, -0.015929, -0.019621], [-0.006628, -0.017073, 0.018752], [-0.008198, 0.014045, -0.011406]] local_R [[-0.00805, -0.015688, -0.017024], [-0.008032, -0.016646, 0.014347], [-0.007981, -0.007926, 0.021721], [-0.008327, -0.014783, -0.00976]]
+STEP 400 phase B_return cnt 4.0 4.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.00633, -0.019202, 0.01671], [-0.007855, 0.014788, -0.018473], [-0.006424, -0.014737, -0.020564], [-0.008328, 0.014136, 0.011059]] local_R [[-0.008163, -0.015759, 0.015995], [-0.00832, -0.01677, -0.012809], [-0.008173, -0.007864, -0.01833], [-0.008334, -0.013717, 0.013342]]
+STEP 700 phase A_return cnt 4.0 3.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.006752, -0.019357, 0.012524], [-0.006642, -0.018579, -0.012946], [-0.006803, -0.017081, 0.018751], [-0.008281, 0.014039, -0.011406]] local_R [[-0.007924, -0.016649, 0.014347], [-0.007672, -0.005134, 0.021766], [-0.007592, -0.007608, 0.022796], [-0.008163, -0.013929, -0.010643]]
+STEP 780 phase center cnt 4.0 4.0 raw_left_ids [0, 2, 4, 6] raw_right_ids [1, 3, 5, 7] local_L [[-0.007998, 0.017663, -0.014801], [-0.008235, 0.016824, 0.014058], [-0.007867, 0.008948, 0.022893], [-0.008301, 0.014056, -0.010927]] local_R [[-0.006571, 0.017788, 0.016595], [-0.006532, 0.017968, -0.015277], [-0.006565, 0.016413, 0.018972], [-0.00814, -0.013935, -0.010398]]
+ORDER_PATTERNS 2 [{'key': [4, 4, [0, 2, 4, 6], [1, 3, 5, 7]], 'count': 778}, {'key': [3, 5, [0, 2, 4], [1, 3, 5, 6, 7]], 'count': 2}]
+SLOT_PATTERNS {'left': {'(0, 1, 2)': 2, '(0, 1, 2, 3)': 778}, 'right': {'(0, 1, 2, 3)': 716, '(0, 1, 2)': 64}}
+LOCAL_STATS {
+ "left": {
+  "n_contacts": 3118,
+  "min": [
+   -0.008748,
+   -0.019835,
+   -0.021609
+  ],
+  "max": [
+   -0.006277,
+   0.018675,
+   0.02298
+  ],
+  "mean": [
+   -0.007475807889672874,
+   0.0012819294419499777,
+   2.7226427196920345e-05
+  ],
+  "std": [
+   0.0007312013816506883,
+   0.01478731893979941,
+   0.01737172877109592
+  ]
+ },
+ "right": {
+  "n_contacts": 3122,
+  "min": [
+   -0.008614,
+   -0.017911,
+   -0.021486
+  ],
+  "max": [
+   -0.006155,
+   0.019959,
+   0.023246
+  ],
+  "mean": [
+   -0.007764073030108905,
+   -0.0057273619474695735,
+   0.0023329385009609603
+  ],
+  "std": [
+   0.0006324045003521921,
+   0.012758968021063594,
+   0.016092760757922233
+  ]
+ }
+}
+WROTE /home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/analysis/probe_contact_1env_summary.json

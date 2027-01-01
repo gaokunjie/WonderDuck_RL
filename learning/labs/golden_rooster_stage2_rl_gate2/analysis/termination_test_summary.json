@@ -1,0 +1,232 @@
+{
+  "gate2_termination_unit_tests": {
+    "pass": true,
+    "test_count": 32,
+    "tests": {
+      "baseline_safe_no_termination": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "tilt_gt_35": {
+        "pass": true,
+        "reasons": [
+          "tilt_gt_35deg"
+        ],
+        "expected": "tilt_gt_35deg"
+      },
+      "tilt_eq_35_safe": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "tilt_computed_from_rpy": {
+        "pass": true,
+        "reasons": [
+          "tilt_gt_35deg"
+        ],
+        "expected": "tilt_gt_35deg"
+      },
+      "non_foot_body_ground_contact": {
+        "pass": true,
+        "reasons": [
+          "non_foot_body_ground_contact"
+        ],
+        "expected": "non_foot_body_ground_contact"
+      },
+      "self_collision": {
+        "pass": true,
+        "reasons": [
+          "self_collision"
+        ],
+        "expected": "self_collision"
+      },
+      "left_contact_loss": {
+        "pass": true,
+        "reasons": [
+          "unexpected_contact_loss"
+        ],
+        "expected": "unexpected_contact_loss"
+      },
+      "right_contact_loss": {
+        "pass": true,
+        "reasons": [
+          "unexpected_contact_loss"
+        ],
+        "expected": "unexpected_contact_loss"
+      },
+      "reimpact_count_0_to_positive": {
+        "pass": true,
+        "reasons": [
+          "reimpact"
+        ],
+        "expected": "reimpact"
+      },
+      "reimpact_force_tiny_to_gt_5pctBW": {
+        "pass": true,
+        "reasons": [
+          "reimpact"
+        ],
+        "expected": "reimpact"
+      },
+      "no_reimpact_when_contact_persistent": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "physical_joint_limit_eq0_violation": {
+        "pass": true,
+        "reasons": [
+          "physical_joint_limit_violation"
+        ],
+        "expected": "physical_joint_limit_violation"
+      },
+      "physical_joint_limit_negative": {
+        "pass": true,
+        "reasons": [
+          "physical_joint_limit_violation"
+        ],
+        "expected": "physical_joint_limit_violation"
+      },
+      "soft_margin_lt_0p03": {
+        "pass": true,
+        "reasons": [
+          "soft_margin_lt_0p03rad"
+        ],
+        "expected": "soft_margin_lt_0p03rad"
+      },
+      "soft_margin_eq_0p03_safe": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "soft_margin_per_joint_min": {
+        "pass": true,
+        "reasons": [
+          "soft_margin_lt_0p03rad"
+        ],
+        "expected": "soft_margin_lt_0p03rad"
+      },
+      "b_hold_left_com_margin_negative": {
+        "pass": true,
+        "reasons": [
+          "b_hold_left_com_margin_lt_0mm"
+        ],
+        "expected": "b_hold_left_com_margin_lt_0mm"
+      },
+      "a_hold_left_only_margin_negative_allowed": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "b_hold_left_com_margin_zero_safe": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "nonfinite_nan_joint": {
+        "pass": true,
+        "reasons": [
+          "nonfinite_state"
+        ],
+        "expected": "nonfinite_state"
+      },
+      "nonfinite_inf_com": {
+        "pass": true,
+        "reasons": [
+          "nonfinite_state"
+        ],
+        "expected": "nonfinite_state"
+      },
+      "nonfinite_flag_false": {
+        "pass": true,
+        "reasons": [
+          "nonfinite_state"
+        ],
+        "expected": "nonfinite_state"
+      },
+      "torque_ratio_gt_0p30": {
+        "pass": true,
+        "reasons": [
+          "torque_ratio_gt_0p30"
+        ],
+        "expected": "torque_ratio_gt_0p30"
+      },
+      "torque_ratio_eq_0p30_safe": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "saturation_99": {
+        "pass": true,
+        "reasons": [
+          "saturation_99"
+        ],
+        "expected": "saturation_99"
+      },
+      "slip_left_gt_5mm": {
+        "pass": true,
+        "reasons": [
+          "slip_gt_5mm"
+        ],
+        "expected": "slip_gt_5mm"
+      },
+      "slip_right_gt_5mm": {
+        "pass": true,
+        "reasons": [
+          "slip_gt_5mm"
+        ],
+        "expected": "slip_gt_5mm"
+      },
+      "slip_eq_5mm_safe": {
+        "pass": true,
+        "reasons": [],
+        "expected": null
+      },
+      "normal_timeout_at_780": {
+        "pass": true,
+        "step779_reasons": [],
+        "step780_reasons": [
+          "time_out_780"
+        ]
+      },
+      "multiple_reasons_combined": {
+        "pass": true,
+        "reasons": [
+          "tilt_gt_35deg",
+          "saturation_99"
+        ]
+      },
+      "thresholds_recorded": {
+        "pass": true,
+        "thresholds": {
+          "tilt_limit_deg": 35.0,
+          "soft_margin_min_rad": 0.03,
+          "physical_margin_min": 0.0,
+          "b_hold_com_margin_min_mm": 0.0,
+          "torque_ratio_max": 0.3,
+          "sat99_max": 0,
+          "slip_max_mm": 5.0,
+          "reimpact_force_fraction": 0.05,
+          "max_steps": 780,
+          "phase1_both_feet_contact": true
+        }
+      },
+      "phase2_contact_schedule_not_implemented": {
+        "pass": true
+      }
+    },
+    "threshold_constants": {
+      "TILT_LIMIT_DEG": 35.0,
+      "SOFT_MARGIN_MIN_RAD": 0.03,
+      "PHYSICAL_MARGIN_MIN": 0.0,
+      "B_HOLD_COM_MARGIN_MIN_MM": 0.0,
+      "TORQUE_RATIO_MAX": 0.3,
+      "SAT99_MAX": 0,
+      "SLIP_MAX_MM": 5.0,
+      "REIMPACT_FORCE_FRACTION": 0.05,
+      "MAX_STEPS_DEFAULT": 780
+    },
+    "note": "Phase 1 both-feet contact only; Phase 2 intentional lift-off not implemented; no threshold modified."
+  }
+}

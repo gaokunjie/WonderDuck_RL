@@ -1,0 +1,230 @@
+{
+  "learning_rate_final": 1e-05,
+  "optimizer_param_group_lrs": [
+    1e-05
+  ],
+  "history_count": 20,
+  "history": [
+    {
+      "iteration": 1,
+      "update_index": 0,
+      "epoch": 0,
+      "minibatch_index": 0,
+      "kl_mean": 1.7759701222530566e-05,
+      "lr_before": 0.0003,
+      "lr_after": 0.00045,
+      "action": "increase",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 1,
+      "epoch": 0,
+      "minibatch_index": 1,
+      "kl_mean": 0.0003725921269506216,
+      "lr_before": 0.00045,
+      "lr_after": 0.000675,
+      "action": "increase",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 2,
+      "epoch": 0,
+      "minibatch_index": 2,
+      "kl_mean": 0.0013546370901167393,
+      "lr_before": 0.000675,
+      "lr_after": 0.0010125,
+      "action": "increase",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 3,
+      "epoch": 0,
+      "minibatch_index": 3,
+      "kl_mean": 0.0036771062295883894,
+      "lr_before": 0.0010125,
+      "lr_after": 0.00151875,
+      "action": "increase",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 4,
+      "epoch": 1,
+      "minibatch_index": 0,
+      "kl_mean": 0.009170105680823326,
+      "lr_before": 0.00151875,
+      "lr_after": 0.00151875,
+      "action": "unchanged",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 5,
+      "epoch": 1,
+      "minibatch_index": 1,
+      "kl_mean": 0.019850119948387146,
+      "lr_before": 0.00151875,
+      "lr_after": 0.00151875,
+      "action": "unchanged",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 6,
+      "epoch": 1,
+      "minibatch_index": 2,
+      "kl_mean": 0.023890182375907898,
+      "lr_before": 0.00151875,
+      "lr_after": 0.0010125,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 7,
+      "epoch": 1,
+      "minibatch_index": 3,
+      "kl_mean": 0.0255108829587698,
+      "lr_before": 0.0010125,
+      "lr_after": 0.0006749999999999999,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 8,
+      "epoch": 2,
+      "minibatch_index": 0,
+      "kl_mean": 0.02653784118592739,
+      "lr_before": 0.0006749999999999999,
+      "lr_after": 0.00044999999999999993,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 9,
+      "epoch": 2,
+      "minibatch_index": 1,
+      "kl_mean": 0.02753317914903164,
+      "lr_before": 0.00044999999999999993,
+      "lr_after": 0.0003,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 10,
+      "epoch": 2,
+      "minibatch_index": 2,
+      "kl_mean": 0.027811240404844284,
+      "lr_before": 0.0003,
+      "lr_after": 0.00019999999999999998,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 11,
+      "epoch": 2,
+      "minibatch_index": 3,
+      "kl_mean": 0.02704004943370819,
+      "lr_before": 0.00019999999999999998,
+      "lr_after": 0.0001333333333333333,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 12,
+      "epoch": 3,
+      "minibatch_index": 0,
+      "kl_mean": 0.026899635791778564,
+      "lr_before": 0.0001333333333333333,
+      "lr_after": 8.888888888888888e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 13,
+      "epoch": 3,
+      "minibatch_index": 1,
+      "kl_mean": 0.02692672237753868,
+      "lr_before": 8.888888888888888e-05,
+      "lr_after": 5.925925925925925e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 14,
+      "epoch": 3,
+      "minibatch_index": 2,
+      "kl_mean": 0.027239536866545677,
+      "lr_before": 5.925925925925925e-05,
+      "lr_after": 3.9506172839506166e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 15,
+      "epoch": 3,
+      "minibatch_index": 3,
+      "kl_mean": 0.026546407490968704,
+      "lr_before": 3.9506172839506166e-05,
+      "lr_after": 2.6337448559670777e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 16,
+      "epoch": 4,
+      "minibatch_index": 0,
+      "kl_mean": 0.02652854286134243,
+      "lr_before": 2.6337448559670777e-05,
+      "lr_after": 1.7558299039780518e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 17,
+      "epoch": 4,
+      "minibatch_index": 1,
+      "kl_mean": 0.026637915521860123,
+      "lr_before": 1.7558299039780518e-05,
+      "lr_after": 1.1705532693187011e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 18,
+      "epoch": 4,
+      "minibatch_index": 2,
+      "kl_mean": 0.027027174830436707,
+      "lr_before": 1.1705532693187011e-05,
+      "lr_after": 1e-05,
+      "action": "decrease",
+      "bounds_hit": false
+    },
+    {
+      "iteration": 1,
+      "update_index": 19,
+      "epoch": 4,
+      "minibatch_index": 3,
+      "kl_mean": 0.026392534375190735,
+      "lr_before": 1e-05,
+      "lr_after": 1e-05,
+      "action": "unchanged",
+      "bounds_hit": false
+    }
+  ],
+  "note": "Full per-minibatch adaptive LR history as recorded by DiagnosticTelemetryPPO.update()."
+}

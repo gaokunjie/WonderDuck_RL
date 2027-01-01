@@ -1,0 +1,6 @@
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+phase counts {'init': 25, 'A_transfer': 100, 'A_hold': 15, 'B_transfer': 150, 'B_hold': 75, 'B_return': 200, 'A_hold2': 15, 'A_return': 150, 'center': 50}
+peak_roll10 all {'mean': 0.0, 'std': 0.0, 'min': 0.0, 'max': 0.0, 'sum_per_episode': 0.0, 'n': 780} bhold {'mean': 0.0, 'std': 0.0, 'min': 0.0, 'max': 0.0, 'sum_per_episode': 0.0, 'n': 75}
+nonzero (0.0, 0.0)

@@ -1,0 +1,18 @@
+== Stage 1 authorized runner ==
+working_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1 stage_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1 repo=/home/kelly/WonderDuck_RL/wonderduck_rl python=/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/bin/python config=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_config.yaml
+run_id=stage1_64env_250it_seed2001_20261231_115110 run_dir=/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110
+preflight_rc=0
+train_rc=2
+ITER 7 reward=-0.5067 bhold_steps=0 bhold_total= bhold_load= kl=0.00879/0.05021 gpre=35.455 std=0.3028 vloss=13.81 safe_rate=0.00000 lr=0.000256 ppo_updates=7 opt_steps=140 review=['grad_norm_preclip_review', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 8 reward=-0.0650 bhold_steps=0 bhold_total= bhold_load= kl=0.01250/0.07471 gpre=2.391 std=0.3029 vloss=0.27 safe_rate=0.00000 lr=0.000256 ppo_updates=8 opt_steps=160 review=['normalizer_min_std_nonphase_critic'] hard=[]
+ITER 9 reward=-0.0988 bhold_steps=0 bhold_total= bhold_load= kl=0.01750/0.12335 gpre=6.662 std=0.3029 vloss=0.41 safe_rate=0.00000 lr=5.06e-05 ppo_updates=9 opt_steps=180 review=['approx_kl_review', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 10 reward=-0.1103 bhold_steps=0 bhold_total= bhold_load= kl=0.02281/0.08921 gpre=3.942 std=0.3029 vloss=0.80 safe_rate=0.00000 lr=1e-05 ppo_updates=10 opt_steps=200 review=['normalizer_min_std_nonphase_critic'] hard=[]
+ITER 11 reward=-0.1281 bhold_steps=0 bhold_total= bhold_load= kl=0.00639/0.02739 gpre=11.165 std=0.3030 vloss=1.11 safe_rate=0.00000 lr=1e-05 ppo_updates=11 opt_steps=220 review=['grad_norm_preclip_review', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 12 reward=-0.2173 bhold_steps=0 bhold_total= bhold_load= kl=0.01122/0.03569 gpre=23.717 std=0.3031 vloss=3.50 safe_rate=0.00000 lr=5.06e-05 ppo_updates=12 opt_steps=240 review=['grad_norm_preclip_review', 'normalizer_min_std_nonphase_critic'] hard=[]
+ITER 13 reward=3.6390 bhold_steps=1408 bhold_total=3.994149392301386 bhold_load=2.6210927854884756 kl=0.01201/0.07285 gpre=447.770 std=0.3037 vloss=1292.51 safe_rate=0.00000 lr=0.000256 ppo_updates=13 opt_steps=260 review=['grad_norm_preclip_review', 'normalizer_min_std_nonphase_critic'] hard=['grad_norm_preclip_hard']
+STAGE1_TRAIN_SUMMARY {"status": "stopped_or_failed", "completed_iterations": 13, "ppo_update_calls": 13, "optimizer_step_calls": 260, "actor_params_changed": true, "critic_params_changed": true, "final_checkpoint": null, "final_checkpoint_sha256": null, "hard_stop": true, "hard_stop_reasons": ["grad_norm_preclip_hard"]}
+restore_rc=97
+report_rc=0
+final_frozen_check_rc=0
+manifest_rc=0
+STAGE1 FAILED (train=2 restore=97 final=0 manifest=0)

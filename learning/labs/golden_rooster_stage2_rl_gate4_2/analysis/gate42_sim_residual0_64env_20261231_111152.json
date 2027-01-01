@@ -1,0 +1,706 @@
+{
+  "gate": "Gate 4.2 real simulation integration result",
+  "run_id": "residual0_64env_20261231_111152_seed1001_env64",
+  "mode": "residual0_64env",
+  "no_ppo_optimizer_update": true,
+  "ppo_update_calls": 0,
+  "optimizer_step_calls": 0,
+  "actor_params_unchanged": true,
+  "critic_params_unchanged": true,
+  "optimizer_state_unchanged": true,
+  "actor_state_sha256_before": "28623710f8e43e1b6ac7ad1a43ca05e023e2d543d17ceb279d469baf34504016",
+  "actor_state_sha256_after": "28623710f8e43e1b6ac7ad1a43ca05e023e2d543d17ceb279d469baf34504016",
+  "critic_state_sha256_before": "4e5671ad0f509123fc143c4a508bf3c72642f2b04a02b9afaca703ee509931b6",
+  "critic_state_sha256_after": "4e5671ad0f509123fc143c4a508bf3c72642f2b04a02b9afaca703ee509931b6",
+  "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_after": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "num_envs": 64,
+  "seed": 1001,
+  "steps_executed": 5,
+  "aborted": false,
+  "abort_reason": null,
+  "all_envs_complete_780": false,
+  "completed_episodes": 0,
+  "all_21_checks_pass_all_envs": false,
+  "per_env_21_checks": {
+    "0": {
+      "env_id": 0,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "1": {
+      "env_id": 1,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "2": {
+      "env_id": 2,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "3": {
+      "env_id": 3,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "4": {
+      "env_id": 4,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "5": {
+      "env_id": 5,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "6": {
+      "env_id": 6,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "7": {
+      "env_id": 7,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "8": {
+      "env_id": 8,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "9": {
+      "env_id": 9,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "10": {
+      "env_id": 10,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "11": {
+      "env_id": 11,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "12": {
+      "env_id": 12,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "13": {
+      "env_id": 13,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "14": {
+      "env_id": 14,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "15": {
+      "env_id": 15,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "16": {
+      "env_id": 16,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "17": {
+      "env_id": 17,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "18": {
+      "env_id": 18,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "19": {
+      "env_id": 19,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "20": {
+      "env_id": 20,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "21": {
+      "env_id": 21,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "22": {
+      "env_id": 22,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "23": {
+      "env_id": 23,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "24": {
+      "env_id": 24,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "25": {
+      "env_id": 25,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "26": {
+      "env_id": 26,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "27": {
+      "env_id": 27,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "28": {
+      "env_id": 28,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "29": {
+      "env_id": 29,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "30": {
+      "env_id": 30,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "31": {
+      "env_id": 31,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "32": {
+      "env_id": 32,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "33": {
+      "env_id": 33,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "34": {
+      "env_id": 34,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "35": {
+      "env_id": 35,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "36": {
+      "env_id": 36,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "37": {
+      "env_id": 37,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "38": {
+      "env_id": 38,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "39": {
+      "env_id": 39,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "40": {
+      "env_id": 40,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "41": {
+      "env_id": 41,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "42": {
+      "env_id": 42,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "43": {
+      "env_id": 43,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "44": {
+      "env_id": 44,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "45": {
+      "env_id": 45,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "46": {
+      "env_id": 46,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "47": {
+      "env_id": 47,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "48": {
+      "env_id": 48,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "49": {
+      "env_id": 49,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "50": {
+      "env_id": 50,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "51": {
+      "env_id": 51,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "52": {
+      "env_id": 52,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "53": {
+      "env_id": 53,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "54": {
+      "env_id": 54,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "55": {
+      "env_id": 55,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "56": {
+      "env_id": 56,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "57": {
+      "env_id": 57,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "58": {
+      "env_id": 58,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "59": {
+      "env_id": 59,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "60": {
+      "env_id": 60,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "61": {
+      "env_id": 61,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "62": {
+      "env_id": 62,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    },
+    "63": {
+      "env_id": 63,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    }
+  },
+  "terminal_checklist_mismatches": [],
+  "terminal_checks_evaluated_count": 0,
+  "terminal_checklist_all_match_evaluator": false,
+  "contact_slot_audit": {
+    "contact_stats": {
+      "steps_total": 320,
+      "slot_invalid_steps": 0,
+      "mask_pattern_counts": {
+        "L1_R1": 320
+      },
+      "left_contact_start": 64,
+      "left_contact_end": 0,
+      "left_contact_switch": 0,
+      "right_contact_start": 64,
+      "right_contact_end": 0,
+      "right_contact_switch": 0,
+      "left_reimpact": 0,
+      "right_reimpact": 0,
+      "contact_gate_true_steps": 320,
+      "contact_gate_true_b_hold_steps": 0,
+      "b_hold_steps": 0,
+      "all_slot_valid": true,
+      "normal_contact_mask_stable": true
+    },
+    "slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "source_probe": {
+      "one_env_probe_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/analysis/probe_contact_1env_summary.json",
+      "probe_raw_order_patterns": 2,
+      "note": "raw Warp contact rows are world-interleaved/reorderable; canonical geom-pair semantic slots used"
+    }
+  },
+  "reward_summary": {
+    "all_finite": true,
+    "components": {
+      "load": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "peak_single": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "peak_roll10": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "support_com": {
+        "mean_all": 0.0,
+        "min_all": 0.0,
+        "max_all": 0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "posture": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "angvel": {
+        "mean_all": -0.040178864490530944,
+        "min_all": -0.24826045334339142,
+        "max_all": -6.319482781691477e-05,
+        "mean_by_phase": {
+          "init": -0.040178864490530944
+        },
+        "nonzero_sample_count": 320
+      },
+      "soft_margin": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "slip": {
+        "mean_all": -0.0015696916005254024,
+        "min_all": -0.00250355526804924,
+        "max_all": -0.0008333029691129923,
+        "mean_by_phase": {
+          "init": -0.0015696916005254024
+        },
+        "nonzero_sample_count": 320
+      },
+      "torque_sat": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "residual_smooth": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "return": {
+        "mean_all": 0.0,
+        "min_all": 0.0,
+        "max_all": 0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "total": {
+        "mean_all": -0.04174855623641634,
+        "min_all": -0.2497713267803192,
+        "max_all": -0.0015097522409632802,
+        "mean_by_phase": {
+          "init": -0.04174855623641634
+        },
+        "nonzero_sample_count": 320
+      }
+    }
+  },
+  "telemetry_availability": {
+    "mode": "no_ppo_update_integration",
+    "ppo_update_calls": 0,
+    "ppo_act_calls": 0,
+    "ppo_process_env_step_calls": 0,
+    "ppo_compute_returns_calls": 0,
+    "optimizer_step_calls": 0,
+    "actor_params_unchanged": true,
+    "critic_params_unchanged": true,
+    "optimizer_state_unchanged": true,
+    "actor_state_sha256_before": "28623710f8e43e1b6ac7ad1a43ca05e023e2d543d17ceb279d469baf34504016",
+    "actor_state_sha256_now": "28623710f8e43e1b6ac7ad1a43ca05e023e2d543d17ceb279d469baf34504016",
+    "critic_state_sha256_before": "4e5671ad0f509123fc143c4a508bf3c72642f2b04a02b9afaca703ee509931b6",
+    "critic_state_sha256_now": "4e5671ad0f509123fc143c4a508bf3c72642f2b04a02b9afaca703ee509931b6",
+    "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "optimizer_state_sha256_now": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "available_fields": {
+      "policy_std_mean/min/max": "actor forward-only distribution std (no optimizer/update)",
+      "entropy_mean/policy_entropy_mean": "actor forward-only Gaussian entropy",
+      "learning_rate": "initial configured PPO learning rate (no update/adaptation performed)",
+      "actor_obs_normalizer_* / critic_obs_normalizer_*": "read-only per-dim snapshot; count remains 0 because update_normalization is not called without PPO update",
+      "termination reasons": "real env step logs per rollout chunk",
+      "safety_termination_rate_per_env_step / per_done_episode": "real env step logs per rollout chunk"
+    },
+    "unavailable_fields": {
+      "approx_kl_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_min": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_preclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_postclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_ema": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_rolling20_median": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "surrogate_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "policy_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "explained_variance": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "normalizer_update": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update"
+    },
+    "note": "No PPO.update / backward / clip / optimizer.step / normalizer.update called; unavailable fields are recorded as literal 'unavailable', never zeros or fabricated values."
+  },
+  "resources": {
+    "run_id": "residual0_64env_20261231_111152_seed1001_env64",
+    "mode": "residual0_64env",
+    "num_envs": 64,
+    "seed": 1001,
+    "steps_attempted": 5,
+    "max_steps": 5,
+    "total_time_s": 6.613517646008404,
+    "step_time_mean_s": 0.05366243941243738,
+    "step_time_max_s": 0.08245954100857489,
+    "env_steps_per_s": 48.385748270156405,
+    "cpu_process_peak_rss_mb": 8353.61328125,
+    "gpu_peak_allocated_mib": 19.9423828125,
+    "gpu_peak_reserved_mib": 30.0,
+    "gpu_mem_get_info_after": [
+      14952366080.0,
+      16752181248.0
+    ],
+    "aborted": false,
+    "abort_reason": null,
+    "safety_terminations_pre780": 0,
+    "early_termination_steps": [],
+    "auto_reset_after_loop_state": {
+      "episode_step_after_last_step": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "last_residual_max_abs_after_last_step": 0.0,
+      "controller_step_idx_after_last_step": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "contact_tracker_has_prev_after_last_step": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "terminal_acc_step_count_after_last_step": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  },
+  "files": {
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64",
+    "diagnostics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/reward_diagnostics_per_env_step.csv",
+    "trajectory_npz": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/trajectory.npz",
+    "episodes_json": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/episodes.json",
+    "episodes_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/episodes.csv",
+    "per_env_21_checks_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/per_env_21_checks.csv",
+    "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/telemetry/metrics_telemetry_iteration.csv",
+    "telemetry_normalizer_long_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/telemetry/normalizer_dims.csv",
+    "contact_slot_audit": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/contact_slot_audit.json",
+    "reward_components_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/reward_components_summary.json",
+    "resources": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_64env_20261231_111152_seed1001_env64/resources.json"
+  },
+  "env_metadata": {
+    "gate": "Gate 4.2 integrated ResidualVectorEnv (reward_v1 + canonical contact slots + online terminal checklist)",
+    "num_envs": 64,
+    "seed": 1001,
+    "device": "cuda:0",
+    "physics_dt": 0.005,
+    "step_dt": 0.02,
+    "physics_hz": 200.0,
+    "control_hz": 50.0,
+    "max_episode_steps": 780,
+    "friction": 1.0,
+    "actuator_calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+    "weight_n": 7.655135400000001,
+    "weight_n_reward_v1_default": 7.6551,
+    "right_load_bw_pct_formula": "100 * right_fn_newtons / weight_n where weight_n=sum(body_mass)*9.81",
+    "weight_n_diff_rel": 4.62436806843606e-06,
+    "actor_obs_dim": 59,
+    "critic_obs_dim": 78,
+    "action_dim": 14,
+    "residual_scale_rad": 0.01,
+    "action_clip": 1.0,
+    "reward_module": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/reward_v1.py",
+    "reward_module_sha256": "95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03",
+    "contact_slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "contact_slot_geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "terminal_checklist_keys": [
+      "complete_780",
+      "timeout_not_safety_termination",
+      "both_feet_contact_force_final",
+      "com_xy_residual_le_2mm",
+      "roll_pitch_le_3deg_final",
+      "whole_soft_margin_ge_0p03",
+      "hold_left_hip_roll_soft_ge_0p03",
+      "physical_margin_gt_0",
+      "max_torque_ratio_le_0p30",
+      "sat99_count_zero",
+      "other_body_contact_zero",
+      "self_collision_zero",
+      "finite_all_steps",
+      "tilt_max_le_35deg",
+      "slip_left_le_5mm",
+      "slip_right_le_5mm",
+      "no_contact_loss_whole",
+      "no_reimpact_whole",
+      "hold_com_margin_min_ge_0mm",
+      "hold_com_margin_mean_ge_1mm"
+    ],
+    "gate4_frozen_controller_injection": "controller.compute_step(measure, residual_u) -> raw action; env.step unchanged"
+  }
+}

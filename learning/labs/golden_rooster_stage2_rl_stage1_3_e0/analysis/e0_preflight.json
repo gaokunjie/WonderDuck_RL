@@ -1,0 +1,244 @@
+{
+  "timestamp": "2026-12-31T12:41:51.699955",
+  "preflight_ok": true,
+  "config_parity": {
+    "allowed_top_level_differences": [
+      "checkpoint_interval",
+      "diagnostic_minibatch_enabled",
+      "diagnostic_rollout_enabled",
+      "eval_interval",
+      "gate",
+      "historical_comparison_guard_tolerance",
+      "max_iterations",
+      "source_stage1_config",
+      "source_stage1_run_dir",
+      "source_stage1_telemetry_csv",
+      "stage"
+    ],
+    "unexpected_differences": {},
+    "e0_matches_stage1_expected_values": true,
+    "stage1_matches_expected_values": true,
+    "e0_config_sha256": "81dfca052b477bd74e1b7c5186455cd9e7b17807298a492c94c5507a17eeb5c4",
+    "stage1_config_sha256": "0c577d40b6263798bcb3b392c5e4c0316d7ecb0cc6d3ebd67cf3ab4cb87db5f2"
+  },
+  "historical_references": {
+    "stage1_model0": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt",
+    "stage1_model0_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+    "stage1_model0_expected_sha256": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+    "stage1_telemetry": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/telemetry/metrics_telemetry_iteration.csv",
+    "stage1_telemetry_sha256": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+    "stage1_telemetry_expected_sha256": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216"
+  },
+  "frozen_verification": {
+    "frozen_assets_all_ok": true,
+    "manifest_file_entries_checked": 542,
+    "manifests": {
+      "gate1": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl/analysis/gate1_manifest.json",
+        "manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+        "expected_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+        "manifest_matches_expected": true,
+        "files_checked": 12,
+        "files_changed": []
+      },
+      "gate2": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate2/gate2_manifest.json",
+        "manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+        "expected_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+        "manifest_matches_expected": true,
+        "files_checked": 35,
+        "files_changed": []
+      },
+      "gate3": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate3_manifest.json",
+        "manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+        "expected_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+        "manifest_matches_expected": true,
+        "files_checked": 42,
+        "files_changed": []
+      },
+      "gate4": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/gate4_manifest.json",
+        "manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+        "expected_manifest_sha256": "4099a39428497ad145472e0f7f2faca67237fe701f46c439873c3db4e7d29dd4",
+        "manifest_matches_expected": true,
+        "files_checked": 11,
+        "files_changed": []
+      },
+      "gate41": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/gate41_manifest.json",
+        "manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+        "expected_manifest_sha256": "d1ffac9e48d010dc6a5857dbea114881051f9d576be16b900061842d855107a3",
+        "manifest_matches_expected": true,
+        "files_checked": 25,
+        "files_changed": []
+      },
+      "gate42": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/gate42_manifest.json",
+        "manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+        "expected_manifest_sha256": "43d0e2ed3b4c59fbe06c5cfe5e2629a0b7133d9f6081303c4efa108b00258d5d",
+        "manifest_matches_expected": true,
+        "files_checked": 246,
+        "files_changed": []
+      },
+      "gate42c": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/gate42c_manifest.json",
+        "manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+        "expected_manifest_sha256": "1824bfcdc2e7b95981540991b769ac7564549c1e2aaa21dc5b6a038ab080cc8a",
+        "manifest_matches_expected": true,
+        "files_checked": 92,
+        "files_changed": []
+      },
+      "stage1": {
+        "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/stage1_manifest.json",
+        "manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+        "expected_manifest_sha256": "51d650a9cf4ea1633a195d41035821a754cdc1677991c19493b4ad208a1a50df",
+        "manifest_matches_expected": true,
+        "files_checked": 79,
+        "files_changed": []
+      }
+    },
+    "frozen_baseline": {
+      "controller_robust.py": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/controller_robust.py",
+        "expected": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+        "actual": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+        "ok": true
+      },
+      "target_trimmed_small4_adj6.json": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/target_trimmed_small4_adj6.json",
+        "expected": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+        "actual": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+        "ok": true
+      },
+      "ff_b_trimmed_small4.json": {
+        "path": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_lm1b/baseline_freeze/ff_b_trimmed_small4.json",
+        "expected": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+        "actual": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+        "ok": true
+      },
+      "wonderduck.json": {
+        "path": "/home/kelly/WonderDuck_RL/wonderduck_rl/src/mjlab_microduck/wonderduck/robot/wonderduck/mujoco/actuators/wonderduck.json",
+        "expected": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "actual": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+        "ok": true
+      }
+    },
+    "smoke_artifacts": {
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_5.pt": {
+        "expected": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+        "actual": "923f165195d00dd4a05d1674e27ead449fb4ce0c31a2aa88d635e7526645d7e8",
+        "ok": true
+      },
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/runs/smoke_gate3_64env_10it_seed1001_20261230_223734/checkpoints/model_10.pt": {
+        "expected": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+        "actual": "8193ec2f99611a173bcf9e1dc72c62880d31d7c2652a010ecbacbd8f13ef2f24",
+        "ok": true
+      },
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate3/analysis/eval_smoke_model10.json": {
+        "expected": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+        "actual": "9595453503b5d5e46148cd45037b5220381223740f3bdbb2184d7c42b805dc85",
+        "ok": true
+      },
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2c/runs/smoke_gate42c_64env_5it_seed2001_20261231_113811/checkpoints/model_5.pt": {
+        "expected": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+        "actual": "1391583d69be7c3d4297184e76ccb72d5d7c9920b8e8fcab1187ac5cee7e6211",
+        "ok": true
+      },
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/checkpoints/model_0.pt": {
+        "expected": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+        "actual": "d6f0202295c3b4864a079ff072a37b5e62832cde333cf8ffa0b4ef7ef2b8b304",
+        "ok": true
+      },
+      "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1/runs/stage1_64env_250it_seed2001_20261231_115110/STOP_REASON.json": {
+        "expected": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+        "actual": "83fad74f339bba0d296be8768581767ce63dded8181dd5a3d00108af4d23ae60",
+        "ok": true
+      }
+    },
+    "stage1_1_preserved": {
+      "manifest": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_stage1_1/stage1_1_manifest.json",
+      "exists": true,
+      "sha256": "26e22f69179170117b3cf56c8882eacbe53a29b01fd19cd3f1c4d45507d4ad80",
+      "expected_sha256": "26e22f69179170117b3cf56c8882eacbe53a29b01fd19cd3f1c4d45507d4ad80",
+      "ok": true,
+      "files_checked": 17,
+      "files_changed": []
+    },
+    "stage1_historical_run_artifacts": {
+      "summary.json": {
+        "expected": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+        "actual": "23914c5d56e2aa7fbf5a766fd02437eee608cba85ad1f701923d5cd6c3e7735e",
+        "ok": true
+      },
+      "STAGE1_TRAINING_METRICS.csv": {
+        "expected": "c04d1afdf0fcc0cefa4279b2a362bc615f62df45e43cf149eaf03d21f425882a",
+        "actual": "c04d1afdf0fcc0cefa4279b2a362bc615f62df45e43cf149eaf03d21f425882a",
+        "ok": true
+      },
+      "STAGE1_REWARD_COMPONENTS.csv": {
+        "expected": "e649cfb8410b9183d633ddf064c8a208798d522ccffdd595e8a34486e632559e",
+        "actual": "e649cfb8410b9183d633ddf064c8a208798d522ccffdd595e8a34486e632559e",
+        "ok": true
+      },
+      "STAGE1_T15_PROGRESS.csv": {
+        "expected": "ceaa294f000a6e62cb674e17525a85c6a924764ea999e22a909fb048a36233c3",
+        "actual": "ceaa294f000a6e62cb674e17525a85c6a924764ea999e22a909fb048a36233c3",
+        "ok": true
+      },
+      "STAGE1_TRAINING_REPORT.md": {
+        "expected": "ff253878f09732a5496b102505a44b3c8438a455779228dee83df22ec34d881c",
+        "actual": "ff253878f09732a5496b102505a44b3c8438a455779228dee83df22ec34d881c",
+        "ok": true
+      },
+      "STAGE1_EVALUATION_REPORT.md": {
+        "expected": "303161adede2d7584094880830b2be10173095a9df56a999555f8d936dc99cfe",
+        "actual": "303161adede2d7584094880830b2be10173095a9df56a999555f8d936dc99cfe",
+        "ok": true
+      },
+      "STAGE1_RISK_REGISTER.md": {
+        "expected": "02d0f9c6c9d87cf14d0a280b91b29644375dfbf62720caf85be05a17ee06b979",
+        "actual": "02d0f9c6c9d87cf14d0a280b91b29644375dfbf62720caf85be05a17ee06b979",
+        "ok": true
+      },
+      "telemetry/metrics_telemetry_iteration.csv": {
+        "expected": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+        "actual": "4a3a4b38d37c4e0f91112b28e7d9b513b667f84535ca964eabc836e5f3a01216",
+        "ok": true
+      },
+      "telemetry/normalizer_dims.csv": {
+        "expected": "c2a2aa594246937f549cba24f4d95b017074693e54995c3de26d9c5913707043",
+        "actual": "c2a2aa594246937f549cba24f4d95b017074693e54995c3de26d9c5913707043",
+        "ok": true
+      },
+      "logs/metrics_step.csv": {
+        "expected": "e2be55ad0ef351cc23b31e5acb70a347179b691ea2a960e644106260c117a954",
+        "actual": "e2be55ad0ef351cc23b31e5acb70a347179b691ea2a960e644106260c117a954",
+        "ok": true
+      }
+    },
+    "original_21_checks_files": {
+      "evaluator.py": {
+        "manifest": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "actual": "24517cdeb4307fe1d542c0b47ec08e3fb6b2ff17da77ce57b729d20c4133779d",
+        "ok": true
+      },
+      "terminations.py": {
+        "manifest": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "actual": "d070866ae7c0ef774fd1722e1b0aa5ec6ea8e5eaf2c3bcc37c8ed5719a7090b6",
+        "ok": true
+      }
+    },
+    "historical_artifacts_present": {
+      "gate3_smoke_run_dir_exists": true,
+      "gate1_original_seed0_trace_exists": true,
+      "lm1b_repro_seed0_exists": true,
+      "gate42_main_run_exists": true,
+      "gate42c_smoke_run_exists": true,
+      "stage1_run_exists": true,
+      "stage11_dir_exists": true
+    }
+  },
+  "process_scan_matches": [],
+  "note": "Read-only preflight; does not construct env/model or start training."
+}

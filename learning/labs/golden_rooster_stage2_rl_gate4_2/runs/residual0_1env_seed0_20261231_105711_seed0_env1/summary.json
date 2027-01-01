@@ -1,0 +1,369 @@
+{
+  "gate": "Gate 4.2 real simulation integration result",
+  "run_id": "residual0_1env_seed0_20261231_105711_seed0_env1",
+  "mode": "residual0_1env_seed0",
+  "no_ppo_optimizer_update": true,
+  "ppo_update_calls": 0,
+  "optimizer_step_calls": 0,
+  "actor_params_unchanged": true,
+  "critic_params_unchanged": true,
+  "optimizer_state_unchanged": true,
+  "actor_state_sha256_before": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+  "actor_state_sha256_after": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+  "critic_state_sha256_before": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+  "critic_state_sha256_after": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+  "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "optimizer_state_sha256_after": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+  "num_envs": 1,
+  "seed": 0,
+  "steps_executed": 780,
+  "aborted": false,
+  "abort_reason": null,
+  "all_envs_complete_780": true,
+  "completed_episodes": 1,
+  "all_21_checks_pass_all_envs": false,
+  "per_env_21_checks": {
+    "0": {
+      "env_id": 0,
+      "evaluator_error": "ValueError('no B_hold rows')"
+    }
+  },
+  "terminal_checklist_mismatches": [],
+  "terminal_checklist_all_match_evaluator": true,
+  "contact_slot_audit": {
+    "contact_stats": {
+      "steps_total": 780,
+      "slot_invalid_steps": 0,
+      "mask_pattern_counts": {
+        "L1_R1": 780
+      },
+      "left_contact_start": 1,
+      "left_contact_end": 0,
+      "left_contact_switch": 0,
+      "right_contact_start": 1,
+      "right_contact_end": 0,
+      "right_contact_switch": 0,
+      "left_reimpact": 0,
+      "right_reimpact": 0,
+      "contact_gate_true_steps": 780,
+      "contact_gate_true_b_hold_steps": 0,
+      "b_hold_steps": 0,
+      "all_slot_valid": true,
+      "normal_contact_mask_stable": true
+    },
+    "slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "source_probe": {
+      "one_env_probe_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/analysis/probe_contact_1env_summary.json",
+      "probe_raw_order_patterns": 2,
+      "note": "raw Warp contact rows are world-interleaved/reorderable; canonical geom-pair semantic slots used"
+    }
+  },
+  "reward_summary": {
+    "all_finite": true,
+    "components": {
+      "load": {
+        "mean_all": 0.18595846004975147,
+        "min_all": -2.2953433990478516,
+        "max_all": 3.551302909851074,
+        "mean_by_phase": {
+          "init": 0.18595846004975147
+        },
+        "nonzero_sample_count": 75
+      },
+      "peak_single": {
+        "mean_all": -0.1995474920472714,
+        "min_all": -5.375700950622559,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": -0.1995474920472714
+        },
+        "nonzero_sample_count": 238
+      },
+      "peak_roll10": {
+        "mean_all": -0.23208211618356214,
+        "min_all": -8.22602367401123,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": -0.23208211618356214
+        },
+        "nonzero_sample_count": 66
+      },
+      "support_com": {
+        "mean_all": 0.22098799974490435,
+        "min_all": 0.0,
+        "max_all": 2.3308887481689453,
+        "mean_by_phase": {
+          "init": 0.22098799974490435
+        },
+        "nonzero_sample_count": 75
+      },
+      "posture": {
+        "mean_all": -0.03572918893846399,
+        "min_all": -0.3455089330673218,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": -0.03572918893846399
+        },
+        "nonzero_sample_count": 555
+      },
+      "angvel": {
+        "mean_all": -0.00349485483625322,
+        "min_all": -0.1787697672843933,
+        "max_all": -4.989716639869357e-09,
+        "mean_by_phase": {
+          "init": -0.00349485483625322
+        },
+        "nonzero_sample_count": 780
+      },
+      "soft_margin": {
+        "mean_all": -0.01733687981143773,
+        "min_all": -0.05553833395242691,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": -0.01733687981143773
+        },
+        "nonzero_sample_count": 517
+      },
+      "slip": {
+        "mean_all": -0.05139439901066884,
+        "min_all": -0.31052154302597046,
+        "max_all": -0.0007951323641464114,
+        "mean_by_phase": {
+          "init": -0.05139439901066884
+        },
+        "nonzero_sample_count": 780
+      },
+      "torque_sat": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "residual_smooth": {
+        "mean_all": 0.0,
+        "min_all": -0.0,
+        "max_all": -0.0,
+        "mean_by_phase": {
+          "init": 0.0
+        },
+        "nonzero_sample_count": 0
+      },
+      "return": {
+        "mean_all": 0.16060235221627536,
+        "min_all": 0.0,
+        "max_all": 6.793222427368164,
+        "mean_by_phase": {
+          "init": 0.16060235221627536
+        },
+        "nonzero_sample_count": 114
+      },
+      "total": {
+        "mean_all": 0.027963885657477358,
+        "min_all": -9.369909286499023,
+        "max_all": 6.790460586547852,
+        "mean_by_phase": {
+          "init": 0.027963885657477358
+        },
+        "nonzero_sample_count": 780
+      }
+    }
+  },
+  "telemetry_availability": {
+    "mode": "no_ppo_update_integration",
+    "ppo_update_calls": 0,
+    "ppo_act_calls": 0,
+    "ppo_process_env_step_calls": 0,
+    "ppo_compute_returns_calls": 0,
+    "optimizer_step_calls": 0,
+    "actor_params_unchanged": true,
+    "critic_params_unchanged": true,
+    "optimizer_state_unchanged": true,
+    "actor_state_sha256_before": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+    "actor_state_sha256_now": "0aa71663b59b87fa6eeb9b99b84a978a4b436efb0182f82aa91802d60d22e746",
+    "critic_state_sha256_before": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+    "critic_state_sha256_now": "1a3ec097cb0932b3cbb119aab391fec5baf7347aa79049c822c0f26314260da2",
+    "optimizer_state_sha256_before": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "optimizer_state_sha256_now": "2f9dcbe4fbb50b1141c53ded14c19d95346ede2d94e9d78b374028ef3a5738ba",
+    "available_fields": {
+      "policy_std_mean/min/max": "actor forward-only distribution std (no optimizer/update)",
+      "entropy_mean/policy_entropy_mean": "actor forward-only Gaussian entropy",
+      "learning_rate": "initial configured PPO learning rate (no update/adaptation performed)",
+      "actor_obs_normalizer_* / critic_obs_normalizer_*": "read-only per-dim snapshot; count remains 0 because update_normalization is not called without PPO update",
+      "termination reasons": "real env step logs per rollout chunk",
+      "safety_termination_rate_per_env_step / per_done_episode": "real env step logs per rollout chunk"
+    },
+    "unavailable_fields": {
+      "approx_kl_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "approx_kl_min": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_preclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "actor_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "critic_grad_norm_postclip": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_preclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "grad_norm_postclip_max": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_ema": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "value_loss_rolling20_median": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "surrogate_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "policy_loss_mean": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "explained_variance": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update",
+      "normalizer_update": "no_ppo_update_no_backward_no_optimizer_step_no_normalizer_update"
+    },
+    "note": "No PPO.update / backward / clip / optimizer.step / normalizer.update called; unavailable fields are recorded as literal 'unavailable', never zeros or fabricated values."
+  },
+  "resources": {
+    "run_id": "residual0_1env_seed0_20261231_105711_seed0_env1",
+    "mode": "residual0_1env_seed0",
+    "num_envs": 1,
+    "seed": 0,
+    "steps_attempted": 780,
+    "max_steps": 780,
+    "total_time_s": 28.7865569589776,
+    "step_time_mean_s": 0.027870705318174517,
+    "step_time_max_s": 0.05958088501938619,
+    "env_steps_per_s": 27.095980985553158,
+    "cpu_process_peak_rss_mb": 7964.2265625,
+    "gpu_peak_allocated_mib": 13.1982421875,
+    "gpu_peak_reserved_mib": 26.0,
+    "gpu_mem_get_info_after": [
+      15277555712.0,
+      16752181248.0
+    ],
+    "aborted": false,
+    "abort_reason": null,
+    "safety_terminations_pre780": 0,
+    "early_termination_steps": [],
+    "auto_reset_after_loop_state": {
+      "episode_step_after_last_step": [
+        0
+      ],
+      "last_residual_max_abs_after_last_step": 0.0,
+      "controller_step_idx_after_last_step": [
+        0
+      ],
+      "contact_tracker_has_prev_after_last_step": [
+        false
+      ],
+      "terminal_acc_step_count_after_last_step": [
+        0
+      ]
+    }
+  },
+  "files": {
+    "run_dir": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1",
+    "diagnostics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/reward_diagnostics_per_env_step.csv",
+    "trajectory_npz": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/trajectory.npz",
+    "episodes_json": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/episodes.json",
+    "episodes_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/episodes.csv",
+    "per_env_21_checks_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/per_env_21_checks.csv",
+    "telemetry_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/telemetry/metrics_telemetry_iteration.csv",
+    "telemetry_normalizer_long_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/telemetry/normalizer_dims.csv",
+    "contact_slot_audit": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/contact_slot_audit.json",
+    "reward_components_summary": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/reward_components_summary.json",
+    "resources": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/resources.json"
+  },
+  "env_metadata": {
+    "gate": "Gate 4.2 integrated ResidualVectorEnv (reward_v1 + canonical contact slots + online terminal checklist)",
+    "num_envs": 1,
+    "seed": 0,
+    "device": "cuda:0",
+    "physics_dt": 0.005,
+    "step_dt": 0.02,
+    "physics_hz": 200.0,
+    "control_hz": 50.0,
+    "max_episode_steps": 780,
+    "friction": 1.0,
+    "actuator_calibration_sha256": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d",
+    "weight_n": 7.655135400000001,
+    "weight_n_reward_v1_default": 7.6551,
+    "right_load_bw_pct_formula": "100 * right_fn_newtons / weight_n where weight_n=sum(body_mass)*9.81",
+    "weight_n_diff_rel": 4.62436806843606e-06,
+    "actor_obs_dim": 59,
+    "critic_obs_dim": 78,
+    "action_dim": 14,
+    "residual_scale_rad": 0.01,
+    "action_clip": 1.0,
+    "reward_module": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_1/reward_v1.py",
+    "reward_module_sha256": "95242991c1a3156ccb6966e7b3fb0a73b3d4901131e9acfef761d39e245a5e03",
+    "contact_slot_layout": {
+      "version": "gate42_canonical_geom_slots_v1",
+      "bits": {
+        "0": "sole_ground",
+        "1": "upper_ground",
+        "2": "sole_other",
+        "3": "upper_other"
+      },
+      "left_geoms": [
+        "left_foot_collision",
+        "left_foot_upper_collision"
+      ],
+      "right_geoms": [
+        "right_foot_collision",
+        "right_foot_upper_collision"
+      ],
+      "secondary_terrain": "terrain",
+      "ordering_invariant": true,
+      "sensor_slot_dependency": false
+    },
+    "contact_slot_geom_ids": {
+      "terrain": 0,
+      "left_foot_collision": 52,
+      "left_foot_upper_collision": 49,
+      "right_foot_collision": 117,
+      "right_foot_upper_collision": 114
+    },
+    "terminal_checklist_keys": [
+      "complete_780",
+      "timeout_not_safety_termination",
+      "both_feet_contact_force_final",
+      "com_xy_residual_le_2mm",
+      "roll_pitch_le_3deg_final",
+      "whole_soft_margin_ge_0p03",
+      "hold_left_hip_roll_soft_ge_0p03",
+      "physical_margin_gt_0",
+      "max_torque_ratio_le_0p30",
+      "sat99_count_zero",
+      "other_body_contact_zero",
+      "self_collision_zero",
+      "finite_all_steps",
+      "tilt_max_le_35deg",
+      "slip_left_le_5mm",
+      "slip_right_le_5mm",
+      "no_contact_loss_whole",
+      "no_reimpact_whole",
+      "hold_com_margin_min_ge_0mm",
+      "hold_com_margin_mean_ge_1mm"
+    ],
+    "gate4_frozen_controller_injection": "controller.compute_step(measure, residual_u) -> raw action; env.step unchanged"
+  }
+}

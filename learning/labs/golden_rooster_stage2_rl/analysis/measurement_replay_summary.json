@@ -1,0 +1,128 @@
+{
+  "measurement_replay_isolation": {
+    "pass": true,
+    "note": "Original frozen measurements replayed into batch controller without simulation dynamics; isolates controller target-generation math from MuJoCo/Warp physics numerical drift.",
+    "per_seed": [
+      {
+        "seed": 0,
+        "n_steps": 780,
+        "max_abs": {
+          "raw": 0.0,
+          "target_final": 0.0,
+          "applied": 0.0,
+          "q_des_base": 0.0,
+          "int_pre": 0.0,
+          "int_err": 0.0,
+          "comp_preclip": 0.0,
+          "comp_clipped": 0.0,
+          "encoder_bias": 0.0,
+          "sag_app": 0.0,
+          "lat_app": 0.0,
+          "sag_prev": 0.0,
+          "lat_prev": 0.0,
+          "anchor": 0.0,
+          "ar_anchor": 0.0
+        },
+        "max_abs_step": {
+          "raw": 1,
+          "target_final": 1,
+          "applied": 1,
+          "q_des_base": 1,
+          "int_pre": 1,
+          "int_err": 1,
+          "comp_preclip": 1,
+          "comp_clipped": 1,
+          "encoder_bias": 1,
+          "sag_app": 1,
+          "lat_app": 1,
+          "sag_prev": 1,
+          "lat_prev": 1,
+          "anchor": 1,
+          "ar_anchor": 1
+        },
+        "target_tolerance_rad": 1e-05,
+        "pass": true
+      },
+      {
+        "seed": 1,
+        "n_steps": 780,
+        "max_abs": {
+          "raw": 0.0,
+          "target_final": 0.0,
+          "applied": 0.0,
+          "q_des_base": 0.0,
+          "int_pre": 0.0,
+          "int_err": 0.0,
+          "comp_preclip": 0.0,
+          "comp_clipped": 0.0,
+          "encoder_bias": 0.0,
+          "sag_app": 0.0,
+          "lat_app": 0.0,
+          "sag_prev": 0.0,
+          "lat_prev": 0.0,
+          "anchor": 0.0,
+          "ar_anchor": 0.0
+        },
+        "max_abs_step": {
+          "raw": 1,
+          "target_final": 1,
+          "applied": 1,
+          "q_des_base": 1,
+          "int_pre": 1,
+          "int_err": 1,
+          "comp_preclip": 1,
+          "comp_clipped": 1,
+          "encoder_bias": 1,
+          "sag_app": 1,
+          "lat_app": 1,
+          "sag_prev": 1,
+          "lat_prev": 1,
+          "anchor": 1,
+          "ar_anchor": 1
+        },
+        "target_tolerance_rad": 1e-05,
+        "pass": true
+      },
+      {
+        "seed": 2,
+        "n_steps": 780,
+        "max_abs": {
+          "raw": 0.0,
+          "target_final": 0.0,
+          "applied": 0.0,
+          "q_des_base": 0.0,
+          "int_pre": 0.0,
+          "int_err": 0.0,
+          "comp_preclip": 0.0,
+          "comp_clipped": 0.0,
+          "encoder_bias": 0.0,
+          "sag_app": 0.0,
+          "lat_app": 0.0,
+          "sag_prev": 0.0,
+          "lat_prev": 0.0,
+          "anchor": 0.0,
+          "ar_anchor": 0.0
+        },
+        "max_abs_step": {
+          "raw": 1,
+          "target_final": 1,
+          "applied": 1,
+          "q_des_base": 1,
+          "int_pre": 1,
+          "int_err": 1,
+          "comp_preclip": 1,
+          "comp_clipped": 1,
+          "encoder_bias": 1,
+          "sag_app": 1,
+          "lat_app": 1,
+          "sag_prev": 1,
+          "lat_prev": 1,
+          "anchor": 1,
+          "ar_anchor": 1
+        },
+        "target_tolerance_rad": 1e-05,
+        "pass": true
+      }
+    ]
+  }
+}

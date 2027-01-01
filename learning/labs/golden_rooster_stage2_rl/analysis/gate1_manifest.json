@@ -1,0 +1,60 @@
+{
+  "gate": "Gate 1 residual PPO - read-only batch adj6 port and equivalence tests",
+  "date": "2026-12-30",
+  "baseline_git_commit": "dbe5707ae5b47ce327db9d3dead10b46402d0695",
+  "baseline_branch": "golden-rooster-stage1",
+  "gate1_docs_git_commit": "1fcdb6a0edd1d2ebb74d514b85bfa6c4429c0c0a",
+  "frozen_baseline_sha256": {
+    "controller_robust.py": "4cfbfb21bc8fb52e89068eb94a2155876b73aeb5bf41297b922cfb477e09606f",
+    "target_trimmed_small4_adj6.json": "0cec7e07d6e830545d6e9b0ad76ee5a0567324c2302c2e70f3e3bb6bbfbe2e29",
+    "ff_b_trimmed_small4.json": "2062bea4d4cb1c9689bdc99a9607c21fbd25ede1a1a5445d27c77b5c8e711440",
+    "wonderduck.json": "dc24ebc614f8ff7572848aab0976abe4362aab098e5a7c4d75680a21c02ba58d"
+  },
+  "files_sha256": {
+    "controller_batch.py": "ce25aaabd5f9c02d5a64c0af3998235382a604b816a794e6a221e70a018fa7ef",
+    "tests/run_original_with_trace.py": "43bcc3618c8a6d92b73e130f5ef037c9b53ddfba8712064011de839427b0070e",
+    "tests/test_zero_residual_equivalence.py": "fd8e5ebe322362f42fed878bf34d58ee46608228f47504cbc9e84d13284166f8",
+    "tests/test_measurement_replay.py": "f1e68ccb66b02124943b0c9a94d1178fd3960e9870c08aa49503b2052646e02c",
+    "tests/test_state_reset.py": "9bb73da153d3af01440df4847bdcd87ebc6e585bcf20bf3484d81b6517cef2f0",
+    "BATCH_CONTROLLER_IMPLEMENTATION_REPORT.md": "d5ecbda7173ba85f4a020cf58f5995f5d9f649447fa8685428b5ad356d84f262",
+    "ZERO_RESIDUAL_EQUIVALENCE_REPORT.md": "8fae302c68c9274b63d53b2925ce96f3fdccc968dbfb56f73c8c18f14087b127",
+    "STATE_RESET_TEST_REPORT.md": "48547938b67973905277b040136de94681b9b23c947652f8677c462cdd8f6296",
+    "ZERO_RESIDUAL_STEP_ERRORS.csv": "05c126ce050dc5c5af63f5b74da5b9f7eb8a58b58d1dede2c2fca6a26b3fb066",
+    "analysis/zero_residual_summary.json": "305e96e529ac18a6761ee27453577bf2d3226eab81695d61cb0828fe9b7a751d",
+    "analysis/measurement_replay_summary.json": "56f3899d314cbab9857c4c818a43ed50cf8bbaecec43a283a31071c7c89f5ef4",
+    "analysis/state_reset_summary.json": "98f1d287fc7a85db1b3744e7aa8d5f7a940451e0f67afb2504c072ea8eb44667"
+  },
+  "results": {
+    "zero_residual_equivalence_pass": true,
+    "measurement_replay_pass": true,
+    "state_reset_pass": true,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "target_tolerance_rad": 1e-05,
+    "raw_max_abs_per_seed": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "target_final_max_abs_per_seed": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "checks_21_pass_per_seed": {
+      "0": true,
+      "1": true,
+      "2": true
+    },
+    "state_reset_failed_tests": []
+  },
+  "notes": [
+    "No PPO/training/new formal simulation/robot runs were launched.",
+    "Frozen baseline files, official tasks, BAM calibration and all thresholds were not modified.",
+    "Equivalence runs isolate each eval seed in a fresh subprocess because sequential MuJoCo Warp context creation showed tiny numerical contact drift; open-loop measurement replay proves controller target-generation error is 0.0.",
+    "This manifest excludes its own hash; reports include core file hashes and both git commits."
+  ]
+}

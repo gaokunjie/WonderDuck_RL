@@ -1,0 +1,129 @@
+{
+  "components": {
+    "load": {
+      "mean_all": 0.18595846004975147,
+      "min_all": -2.2953433990478516,
+      "max_all": 3.551302909851074,
+      "mean_by_phase": {
+        "init": 0.18595846004975147
+      },
+      "nonzero_sample_count": 75
+    },
+    "peak_single": {
+      "mean_all": -0.1995474920472714,
+      "min_all": -5.375700950622559,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": -0.1995474920472714
+      },
+      "nonzero_sample_count": 238
+    },
+    "peak_roll10": {
+      "mean_all": -0.23208211618356214,
+      "min_all": -8.22602367401123,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": -0.23208211618356214
+      },
+      "nonzero_sample_count": 66
+    },
+    "support_com": {
+      "mean_all": 0.22098799974490435,
+      "min_all": 0.0,
+      "max_all": 2.3308887481689453,
+      "mean_by_phase": {
+        "init": 0.22098799974490435
+      },
+      "nonzero_sample_count": 75
+    },
+    "posture": {
+      "mean_all": -0.03572918893846399,
+      "min_all": -0.3455089330673218,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": -0.03572918893846399
+      },
+      "nonzero_sample_count": 555
+    },
+    "angvel": {
+      "mean_all": -0.00349485483625322,
+      "min_all": -0.1787697672843933,
+      "max_all": -4.989716639869357e-09,
+      "mean_by_phase": {
+        "init": -0.00349485483625322
+      },
+      "nonzero_sample_count": 780
+    },
+    "soft_margin": {
+      "mean_all": -0.01733687981143773,
+      "min_all": -0.05553833395242691,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": -0.01733687981143773
+      },
+      "nonzero_sample_count": 517
+    },
+    "slip": {
+      "mean_all": -0.05139439901066884,
+      "min_all": -0.31052154302597046,
+      "max_all": -0.0007951323641464114,
+      "mean_by_phase": {
+        "init": -0.05139439901066884
+      },
+      "nonzero_sample_count": 780
+    },
+    "torque_sat": {
+      "mean_all": 0.0,
+      "min_all": -0.0,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": 0.0
+      },
+      "nonzero_sample_count": 0
+    },
+    "residual_smooth": {
+      "mean_all": 0.0,
+      "min_all": -0.0,
+      "max_all": -0.0,
+      "mean_by_phase": {
+        "init": 0.0
+      },
+      "nonzero_sample_count": 0
+    },
+    "return": {
+      "mean_all": 0.16060235221627536,
+      "min_all": 0.0,
+      "max_all": 6.793222427368164,
+      "mean_by_phase": {
+        "init": 0.16060235221627536
+      },
+      "nonzero_sample_count": 114
+    },
+    "total": {
+      "mean_all": 0.027963885657477358,
+      "min_all": -9.369909286499023,
+      "max_all": 6.790460586547852,
+      "mean_by_phase": {
+        "init": 0.027963885657477358
+      },
+      "nonzero_sample_count": 780
+    }
+  },
+  "all_finite": true,
+  "component_names": [
+    "load",
+    "peak_single",
+    "peak_roll10",
+    "support_com",
+    "posture",
+    "angvel",
+    "soft_margin",
+    "slip",
+    "torque_sat",
+    "residual_smooth",
+    "return",
+    "total"
+  ],
+  "diagnostics_csv": "/home/kelly/WonderDuck_RL/learning/labs/golden_rooster_stage2_rl_gate4_2/runs/residual0_1env_seed0_20261231_105711_seed0_env1/reward_diagnostics_per_env_step.csv",
+  "diagnostics_rows": 780
+}

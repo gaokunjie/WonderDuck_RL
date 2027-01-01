@@ -1,0 +1,786 @@
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/tyro/_resolver.py:600: TyroWarning: <class 'list'> does not match any type in Union: [<class 'str'>, <class 'tuple'>, <class 'NoneType'>]
+  warnings.warn(
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/entity/entity.py:149: UserWarning: Actuator config matched 14 joint(s) but the same expressions also match 4 site(s): imu, left_foot, mouth_tip, right_foot. Add a separate config with transmission_type=TransmissionType.SITE if those should be actuated too.
+  self._add_actuators()
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:65: UserWarning: Entity 'robot' has non-default <option> fields (integrator, timestep) that will not be propagated by MjSpec.attach(). Use MujocoCfg instead.
+  self._add_entities()
+WARNING: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+
+/home/kelly/WonderDuck_RL/wonderduck_rl/.venv/lib/python3.12/site-packages/mjlab/scene/scene.py:71: UserWarning: Attach conflict when attaching 'biped_training' to 'mjlab scene', policy is 'warning'
+timestep: parent has 0.002, child has 0.005, keeping parent value
+integrator: parent has 0, child has 3, keeping parent value
+  return self._spec.compile()
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+[INFO] Training with: device=cuda:0, seed=42, rank=0
+[INFO] Logging experiment in directory: logs/rsl_rl/wonderduck_velocity/2026-12-28_22-13-44_velocity
+Setting seed: 42
+Warp 1.12.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "CPU"
+     "cuda:0"   : "NVIDIA RTX A4000" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/kelly/.cache/warp/1.12.0
+Warp DeprecationWarning: The symbol `warp.context.runtime` will soon be removed from the public API. It can still be accessed from `warp._src.context.runtime` but might be changed or removed without notice.
+Module mujoco_warp._src.smooth 95a0b8b load on device 'cuda:0' took 2.41 ms  (cached)
+Module mujoco_warp._src.collision_driver 88f7770 load on device 'cuda:0' took 0.30 ms  (cached)
+Module _nxn_broadphase__locals__kernel_e73b1315 e73b131 load on device 'cuda:0' took 0.33 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_079dfa94 079dfa9 load on device 'cuda:0' took 2.01 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_b282a07a b282a07 load on device 'cuda:0' took 0.58 ms  (cached)
+Module mujoco_warp._src.constraint 27c5750 load on device 'cuda:0' took 1.58 ms  (cached)
+Module _efc_contact_init__locals__kernel_fda71e14 fda71e1 load on device 'cuda:0' took 0.32 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_7974b597 cc0fc30 load on device 'cuda:0' took 0.38 ms  (cached)
+Module _efc_contact_update__locals__kernel_90315d53 90315d5 load on device 'cuda:0' took 0.37 ms  (cached)
+Module mujoco_warp._src.sensor 7fc0378 load on device 'cuda:0' took 1.82 ms  (cached)
+Module mujoco_warp._src.forward f60f76d load on device 'cuda:0' took 1.00 ms  (cached)
+Module mujoco_warp._src.passive 1a5e55c load on device 'cuda:0' took 0.72 ms  (cached)
+Module mujoco_warp._src.forward 8ebfcb1 load on device 'cuda:0' took 1.01 ms  (cached)
+Module mujoco_warp._src.support dd3f924 load on device 'cuda:0' took 0.34 ms  (cached)
+Module _tile_cholesky_factorize_solve__locals__cholesky_factorize_solve_b16bf393 b7e5d5f load on device 'cuda:0' took 22.83 ms  (cached)
+Module mujoco_warp._src.solver b116efb load on device 'cuda:0' took 1.60 ms  (cached)
+Module solve_init_jaref__locals__kernel_5208712d 5208712 load on device 'cuda:0' took 0.34 ms  (cached)
+Module mul_m_dense__locals___mul_m_dense_b66df345 b66df34 load on device 'cuda:0' took 0.31 ms  (cached)
+Module update_constraint_efc__locals__kernel_32935e9d 32935e9 load on device 'cuda:0' took 0.36 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_baf8e129 baf8e12 load on device 'cuda:0' took 0.32 ms  (cached)
+Module update_gradient_JTDAJ_dense_tiled__locals__kernel_9404d42c b63011f load on device 'cuda:0' took 0.53 ms  (cached)
+Module update_gradient_cholesky__locals__kernel_5ee47d83 324a2ff load on device 'cuda:0' took 23.31 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_7bf09094 7bf0909 load on device 'cuda:0' took 0.36 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_97347d38 97347d3 load on device 'cuda:0' took 0.34 ms  (cached)
+Module update_constraint_efc__locals__kernel_3c1a9816 3c1a981 load on device 'cuda:0' took 0.34 ms  (cached)
+Module _contact_sort__locals__contact_sort_304c86df 6c97b35 load on device 'cuda:0' took 0.33 ms  (cached)
+Module mujoco_warp._src.derivative d0e2fd7 load on device 'cuda:0' took 0.65 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_e7898c5c e7898c5 load on device 'cuda:0' took 0.30 ms  (cached)
+Module reset_data__locals__reset_qM_10d3c793 10d3c79 load on device 'cuda:0' took 0.24 ms  (cached)
+Module reset_data__locals__reset_mocap_ff71f630 ff71f63 load on device 'cuda:0' took 0.26 ms  (cached)
+Module reset_data__locals__reset_contact_df686d47 df686d4 load on device 'cuda:0' took 0.25 ms  (cached)
+Module reset_data__locals__reset_nworld_6e0d904e 6e0d904 load on device 'cuda:0' took 0.29 ms  (cached)
+[BamActuator] model='m6' joints=14 kt=0.3787 R=2.6939 vin=range=(6.5, 8.2) drop_gain_range=(0.0, 0.2) force_limit=±1.15Nm friction_base=0.0114 friction_viscous=0.0017 envs=256 device=cuda:0
+Module mujoco_warp._src.render_util 94fd13e load on device 'cuda:0' took 0.48 ms  (cached)
+Module mujoco_warp._src.bvh 08f985a load on device 'cuda:0' took 0.82 ms  (cached)
+Module mujoco_warp._src.ray c8f2bb3 load on device 'cuda:0' took 0.84 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 256    |
+| Environment device     | cuda:0 |
+| Environment seed       | 42     |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 3 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++-------+-----------------------------+
+| Index | Name                        |
++-------+-----------------------------+
+|   0   | reset_base                  |
+|   1   | reset_robot_joints          |
+|   2   | reset_action_history        |
+|   3   | randomize_com               |
+|   4   | randomize_head_com          |
+|   5   | randomize_joint_friction    |
+|   6   | randomize_armature          |
++-------+-----------------------------+
++----------------------------------------------+
+|    Active Event Terms in Mode: 'interval'    |
++-------+------------+-------------------------+
+| Index | Name       | Interval time range (s) |
++-------+------------+-------------------------+
+|   0   | push_robot |        (3.0, 6.0)       |
++-------+------------+-------------------------+
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-------+-------------------------------+
+| Index | Name                          |
++-------+-------------------------------+
+|   0   | foot_friction                 |
+|   1   | encoder_bias                  |
+|   2   | base_com                      |
+|   3   | expand_bam_friction_fields    |
+|   4   | randomize_mass_inertia        |
+|   5   | ground_contact_alignment      |
++-------+-------------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | body_ipos           |
+|   2   | body_subtreemass    |
+|   3   | dof_invweight0      |
+|   4   | body_invweight0     |
+|   5   | tendon_length0      |
+|   6   | tendon_invweight0   |
+|   7   | dof_frictionloss    |
+|   8   | dof_damping         |
+|   9   | body_mass           |
+|   10  | body_inertia        |
+|   11  | body_iquat          |
+|   12  | dof_armature        |
++-------+---------------------+
+
+Module repeat_array_kernel_39317a34 b712927 load on device 'cuda:0' took 0.35 ms  (cached)
+Module repeat_array_kernel_39317a34 18fcc7e load on device 'cuda:0' took 0.35 ms  (cached)
+Module repeat_array_kernel_39317a34 5cde7e8 load on device 'cuda:0' took 0.34 ms  (cached)
+Module repeat_array_kernel_39317a34 0fe3117 load on device 'cuda:0' took 0.36 ms  (cached)
+[INFO] <CommandManager> contains 3 active terms.
++-------------------------------------------+
+|            Active Command Terms           |
++-------+-----------+-----------------------+
+| Index | Name      |          Type         |
++-------+-----------+-----------------------+
+|   0   | twist     | MotionSequenceCommand |
+|   1   | head_pose |   UniformPoseCommand  |
+|   2   | body_pose |   UniformPoseCommand  |
++-------+-----------+-----------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 14) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          14 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (61,)) |
++-----------+----------------------------------+------------+
+|   Index   | Name                             |   Shape    |
++-----------+----------------------------------+------------+
+|     0     | base_ang_vel                     |    (3,)    |
+|     1     | projected_gravity                |    (3,)    |
+|     2     | joint_pos                        |   (14,)    |
+|     3     | joint_vel                        |   (14,)    |
+|     4     | actions                          |   (14,)    |
+|     5     | command                          |    (3,)    |
+|     6     | head_command                     |    (4,)    |
+|     7     | body_command                     |    (6,)    |
++-----------+----------------------------------+------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (76,)) |
++----------+------------------------------------+------------+
+|  Index   | Name                               |   Shape    |
++----------+------------------------------------+------------+
+|    0     | base_lin_vel                       |    (3,)    |
+|    1     | base_ang_vel                       |    (3,)    |
+|    2     | projected_gravity                  |    (3,)    |
+|    3     | joint_pos                          |   (14,)    |
+|    4     | joint_vel                          |   (14,)    |
+|    5     | actions                            |   (14,)    |
+|    6     | command                            |    (3,)    |
+|    7     | foot_height                        |    (2,)    |
+|    8     | foot_air_time                      |    (2,)    |
+|    9     | foot_contact                       |    (2,)    |
+|    10    | foot_contact_forces                |    (6,)    |
+|    11    | head_command                       |    (4,)    |
+|    12    | body_command                       |    (6,)    |
++----------+------------------------------------+------------+
+
+[INFO] <TerminationManager> contains 4 active terms.
++------------------------------------------+
+|         Active Termination Terms         |
++-------+-----------------------+----------+
+| Index | Name                  | Time Out |
++-------+-----------------------+----------+
+|   0   | time_out              |   True   |
+|   1   | fell_over             |  False   |
+|   2   | out_of_terrain_bounds |   True   |
+|   3   | nan_state             |  False   |
++-------+-----------------------+----------+
+
+[INFO] <RewardManager> contains 19 active terms.
++-----------------------------------------+
+|           Active Reward Terms           |
++-------+------------------------+--------+
+| Index | Name                   | Weight |
++-------+------------------------+--------+
+|   0   | track_linear_velocity  |    2.0 |
+|   1   | track_angular_velocity |    2.0 |
+|   2   | upright                |    2.0 |
+|   3   | pose                   |    1.0 |
+|   4   | body_ang_vel           |  -0.05 |
+|   5   | angular_momentum       |  -0.02 |
+|   6   | dof_pos_limits         |   -1.0 |
+|   7   | action_rate_l2         |   -0.1 |
+|   8   | air_time               |    3.0 |
+|   9   | foot_clearance         |   -2.0 |
+|   10  | foot_swing_height      |  -0.25 |
+|   11  | foot_slip              |   -0.1 |
+|   12  | self_collisions        |   -1.0 |
+|   13  | head_pose_tracking     |    2.0 |
+|   14  | body_pose_tracking     |    0.0 |
+|   15  | head_pose_bias         |    0.0 |
+|   16  | speed_progress         |    2.0 |
+|   17  | feet_heading           |    0.0 |
+|   18  | straight_yaw_bias      |    0.0 |
++-------+------------------------+--------+
+
+[INFO] <CurriculumManager> contains 9 active terms.
++----------------------------------+
+|     Active Curriculum Terms      |
++-------+--------------------------+
+| Index | Name                     |
++-------+--------------------------+
+|   0   | action_rate_weight       |
+|   1   | standing_envs            |
+|   2   | head_pose_range          |
+|   3   | body_pose_range          |
+|   4   | com_range                |
+|   5   | head_com_range           |
+|   6   | head_pose_bias_weight    |
+|   7   | straight_yaw_bias_weight |
+|   8   | feet_heading_weight      |
++-------+--------------------------+
+
+[INFO] <MetricsManager> contains 2 active terms.
++-----------------------------------------+
+|           Active Metrics Terms          |
++-------+---------------------------------+
+| Index | Name                            |
++-------+---------------------------------+
+|   0   | mean_action_acc                 |
+|   1   | standing_self_collision_samples |
++-------+---------------------------------+
+
+[INFO] <NullRecorderManager> (inactive)
+Module mjlab_microduck.wonderduck.tasks.plane_mesh_contact 761ba39 load on device 'cuda:0' took 0.61 ms  (cached)
+Module mujoco_warp._src.io 4b387a0 load on device 'cuda:0' took 1.29 ms  (cached)
+Module _tile_cholesky_factorize__locals__cholesky_factorize_a02b7349 3d3b894 load on device 'cuda:0' took 19.11 ms  (cached)
+Module _tile_cholesky_solve__locals__cholesky_solve_8c82e9f1 95f6085 load on device 'cuda:0' took 18.65 ms  (cached)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=61, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=14, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=76, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Storing git diff for 'WonderDuck_RL' in: logs/rsl_rl/wonderduck_velocity/2026-12-28_22-13-44_velocity/git/WonderDuck_RL.diff
+################################################################################
+[1m                             Learning iteration 0/5                             [0m 
+
+                               Run name: velocity
+                            Total steps: 6144 
+                       Steps per second: 1805 
+                        Collection time: 3.285s 
+                          Learning time: 0.117s 
+                        Mean value loss: 0.1223
+                    Mean surrogate loss: -0.0096
+                      Mean entropy loss: 19.8486
+                     Mean symmetry loss: 0.0253
+                            Mean reward: -0.65
+                    Mean episode length: 21.24
+                        Mean action std: 1.00
+   Episode_Reward/track_linear_velocity: 0.0092
+  Episode_Reward/track_angular_velocity: 0.0019
+                 Episode_Reward/upright: 0.0080
+                    Episode_Reward/pose: 0.0021
+            Episode_Reward/body_ang_vel: -0.0136
+        Episode_Reward/angular_momentum: -0.0000
+          Episode_Reward/dof_pos_limits: -0.0003
+          Episode_Reward/action_rate_l2: -0.0257
+                Episode_Reward/air_time: 0.0019
+          Episode_Reward/foot_clearance: -0.0001
+       Episode_Reward/foot_swing_height: -0.0090
+               Episode_Reward/foot_slip: -0.0000
+         Episode_Reward/self_collisions: -0.0007
+      Episode_Reward/head_pose_tracking: 0.0158
+      Episode_Reward/body_pose_tracking: 0.0000
+          Episode_Reward/head_pose_bias: 0.0000
+          Episode_Reward/speed_progress: 0.0020
+            Episode_Reward/feet_heading: 0.0000
+       Episode_Reward/straight_yaw_bias: 0.0000
+        Episode_Metrics/mean_action_acc: 1.4186
+Episode_Metrics/standing_self_collision_samples: 0.0210
+          Curriculum/action_rate_weight: -0.1000
+               Curriculum/standing_envs: 0.0200
+             Curriculum/head_pose_range: 0.0700
+             Curriculum/body_pose_range: 0.0500
+                   Curriculum/com_range: 0.0030
+              Curriculum/head_com_range: 0.0030
+       Curriculum/head_pose_bias_weight: 0.0000
+    Curriculum/straight_yaw_bias_weight: 0.0000
+         Curriculum/feet_heading_weight: 0.0000
+             Metrics/twist/error_vel_xy: 0.0059
+            Metrics/twist/error_vel_yaw: 0.0600
+           Episode_Termination/time_out: 0.7500
+          Episode_Termination/fell_over: 2.6667
+Episode_Termination/out_of_terrain_bounds: 0.0000
+          Episode_Termination/nan_state: 0.0000
+        Metrics/lateral_body_added_cost: 4.7871
+          Metrics/angular_momentum_mean: 0.0144
+      Metrics/target_training_limit_deg: 15.0000
+    Metrics/target_acceptance_limit_deg: 20.0000
+Metrics/target_controls_above_acceptance_fraction: 1.0000
+         Metrics/large_target_step_cost: 0.0000
+   Metrics/onset_target_active_fraction: 0.0000
+        Metrics/onset_target_added_cost: 0.0000
+ Metrics/onset_target_excess_multiplier: 5.0000
+ Metrics/release_target_active_fraction: 0.0000
+      Metrics/release_target_added_cost: 0.0000
+Metrics/release_target_excess_multiplier: 5.0000
+       Metrics/motion_target_added_cost: 0.0000
+Metrics/motion_target_excess_multiplier: 3.0000
+            Metrics/refinement_fraction: 0.0000
+                  Metrics/air_time_mean: 0.0643
+      Metrics/lateral_air_time_discount: 0.0000
+            Metrics/low_edge_added_cost: 0.0000
+           Metrics/sole_tilt_added_cost: 0.0000
+        Metrics/sole_training_minimum_m: 0.0100
+              Metrics/sole_swing_peak_m: 0.0046
+Metrics/sole_swings_below_10mm_fraction: 0.8477
+          Metrics/sole_completed_swings: 57.4348
+    Metrics/sole_height_required_swings: 39.8261
+        Metrics/sole_stop_exempt_swings: 16.8261
+      Metrics/startup_first_swing_count: 0.0000
+     Metrics/startup_first_swing_peak_m: 0.0000
+Metrics/startup_first_swing_below10_fraction: 0.0000
+ Metrics/startup_first_swing_added_cost: 0.0000
+ Metrics/startup_first_swing_multiplier: 3.0000
+  Metrics/motion_swing_lower_added_cost: 0.0000
+  Metrics/motion_swing_lower_multiplier: 2.0000
+             Metrics/slip_velocity_mean: 0.1634
+       Metrics/foot_pair_proximity_cost: 0.0000
+   Metrics/foot_pair_minimum_gap_mean_m: 0.0421
+        Metrics/foot_pair_near_fraction: 0.0650
+     Metrics/retained_self_contact_cost: 0.0698
+Metrics/head_roll_instant_abs_error_deg: 9.8327
+         Metrics/head_roll_instant_cost: 0.0000
+       Metrics/sustained_speed_progress: 0.0463
+          Metrics/reward_speed_progress: 0.0622
+Metrics/release_progress_active_fraction: 0.0000
+   Metrics/stable_lateral_progress_gain: 1.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 3.40s
+                           Time elapsed: 00:00:03
+                                    ETA: 00:00:13
+
+################################################################################
+[1m                             Learning iteration 1/5                             [0m 
+
+                               Run name: velocity
+                            Total steps: 12288 
+                       Steps per second: 5335 
+                        Collection time: 1.084s 
+                          Learning time: 0.068s 
+                        Mean value loss: 0.1295
+                    Mean surrogate loss: -0.0195
+                      Mean entropy loss: 19.8419
+                     Mean symmetry loss: 0.0240
+                            Mean reward: -0.86
+                    Mean episode length: 32.68
+                        Mean action std: 1.00
+   Episode_Reward/track_linear_velocity: 0.0266
+  Episode_Reward/track_angular_velocity: 0.0074
+                 Episode_Reward/upright: 0.0203
+                    Episode_Reward/pose: 0.0041
+            Episode_Reward/body_ang_vel: -0.0420
+        Episode_Reward/angular_momentum: -0.0000
+          Episode_Reward/dof_pos_limits: -0.0013
+          Episode_Reward/action_rate_l2: -0.0865
+                Episode_Reward/air_time: 0.0094
+          Episode_Reward/foot_clearance: -0.0005
+       Episode_Reward/foot_swing_height: -0.0332
+               Episode_Reward/foot_slip: -0.0001
+         Episode_Reward/self_collisions: -0.0021
+      Episode_Reward/head_pose_tracking: 0.0494
+      Episode_Reward/body_pose_tracking: 0.0000
+          Episode_Reward/head_pose_bias: 0.0000
+          Episode_Reward/speed_progress: 0.0049
+            Episode_Reward/feet_heading: 0.0000
+       Episode_Reward/straight_yaw_bias: 0.0000
+        Episode_Metrics/mean_action_acc: 1.9172
+Episode_Metrics/standing_self_collision_samples: 0.0414
+          Curriculum/action_rate_weight: -0.1000
+               Curriculum/standing_envs: 0.0200
+             Curriculum/head_pose_range: 0.0700
+             Curriculum/body_pose_range: 0.0500
+                   Curriculum/com_range: 0.0030
+              Curriculum/head_com_range: 0.0030
+       Curriculum/head_pose_bias_weight: 0.0000
+    Curriculum/straight_yaw_bias_weight: 0.0000
+         Curriculum/feet_heading_weight: 0.0000
+             Metrics/twist/error_vel_xy: 0.0230
+            Metrics/twist/error_vel_yaw: 0.2086
+           Episode_Termination/time_out: 0.0417
+          Episode_Termination/fell_over: 8.7917
+Episode_Termination/out_of_terrain_bounds: 0.0000
+          Episode_Termination/nan_state: 0.0000
+        Metrics/lateral_body_added_cost: 5.6155
+          Metrics/angular_momentum_mean: 0.0146
+      Metrics/target_training_limit_deg: 15.0000
+    Metrics/target_acceptance_limit_deg: 20.0000
+Metrics/target_controls_above_acceptance_fraction: 1.0000
+         Metrics/large_target_step_cost: 0.0000
+   Metrics/onset_target_active_fraction: 0.0000
+        Metrics/onset_target_added_cost: 0.0000
+ Metrics/onset_target_excess_multiplier: 5.0000
+ Metrics/release_target_active_fraction: 0.0000
+      Metrics/release_target_added_cost: 0.0000
+Metrics/release_target_excess_multiplier: 5.0000
+       Metrics/motion_target_added_cost: 0.0000
+Metrics/motion_target_excess_multiplier: 3.0000
+            Metrics/refinement_fraction: 0.0000
+                  Metrics/air_time_mean: 0.0625
+      Metrics/lateral_air_time_discount: 0.0000
+            Metrics/low_edge_added_cost: 0.0000
+           Metrics/sole_tilt_added_cost: 0.0000
+        Metrics/sole_training_minimum_m: 0.0100
+              Metrics/sole_swing_peak_m: 0.0049
+Metrics/sole_swings_below_10mm_fraction: 0.8539
+          Metrics/sole_completed_swings: 54.0435
+    Metrics/sole_height_required_swings: 39.8696
+        Metrics/sole_stop_exempt_swings: 13.8261
+      Metrics/startup_first_swing_count: 0.0000
+     Metrics/startup_first_swing_peak_m: 0.0000
+Metrics/startup_first_swing_below10_fraction: 0.0000
+ Metrics/startup_first_swing_added_cost: 0.0000
+ Metrics/startup_first_swing_multiplier: 3.0000
+  Metrics/motion_swing_lower_added_cost: 0.0000
+  Metrics/motion_swing_lower_multiplier: 2.0000
+             Metrics/slip_velocity_mean: 0.1671
+       Metrics/foot_pair_proximity_cost: 0.0000
+   Metrics/foot_pair_minimum_gap_mean_m: 0.0419
+        Metrics/foot_pair_near_fraction: 0.0513
+     Metrics/retained_self_contact_cost: 0.0720
+Metrics/head_roll_instant_abs_error_deg: 9.5953
+         Metrics/head_roll_instant_cost: 0.0000
+       Metrics/sustained_speed_progress: 0.0763
+          Metrics/reward_speed_progress: 0.0896
+Metrics/release_progress_active_fraction: 0.0000
+   Metrics/stable_lateral_progress_gain: 1.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.15s
+                           Time elapsed: 00:00:04
+                                    ETA: 00:00:06
+
+################################################################################
+[1m                             Learning iteration 2/5                             [0m 
+
+                               Run name: velocity
+                            Total steps: 18432 
+                       Steps per second: 5521 
+                        Collection time: 1.044s 
+                          Learning time: 0.069s 
+                        Mean value loss: 0.1241
+                    Mean surrogate loss: -0.0212
+                      Mean entropy loss: 19.8239
+                     Mean symmetry loss: 0.0245
+                            Mean reward: -0.97
+                    Mean episode length: 33.10
+                        Mean action std: 1.00
+   Episode_Reward/track_linear_velocity: 0.0274
+  Episode_Reward/track_angular_velocity: 0.0074
+                 Episode_Reward/upright: 0.0206
+                    Episode_Reward/pose: 0.0042
+            Episode_Reward/body_ang_vel: -0.0435
+        Episode_Reward/angular_momentum: -0.0000
+          Episode_Reward/dof_pos_limits: -0.0013
+          Episode_Reward/action_rate_l2: -0.0880
+                Episode_Reward/air_time: 0.0075
+          Episode_Reward/foot_clearance: -0.0005
+       Episode_Reward/foot_swing_height: -0.0348
+               Episode_Reward/foot_slip: -0.0001
+         Episode_Reward/self_collisions: -0.0018
+      Episode_Reward/head_pose_tracking: 0.0504
+      Episode_Reward/body_pose_tracking: 0.0000
+          Episode_Reward/head_pose_bias: 0.0000
+          Episode_Reward/speed_progress: 0.0053
+            Episode_Reward/feet_heading: 0.0000
+       Episode_Reward/straight_yaw_bias: 0.0000
+        Episode_Metrics/mean_action_acc: 1.9242
+Episode_Metrics/standing_self_collision_samples: 0.0331
+          Curriculum/action_rate_weight: -0.1000
+               Curriculum/standing_envs: 0.0200
+             Curriculum/head_pose_range: 0.0700
+             Curriculum/body_pose_range: 0.0500
+                   Curriculum/com_range: 0.0030
+              Curriculum/head_com_range: 0.0030
+       Curriculum/head_pose_bias_weight: 0.0000
+    Curriculum/straight_yaw_bias_weight: 0.0000
+         Curriculum/feet_heading_weight: 0.0000
+             Metrics/twist/error_vel_xy: 0.0227
+            Metrics/twist/error_vel_yaw: 0.2127
+           Episode_Termination/time_out: 0.0000
+          Episode_Termination/fell_over: 8.8333
+Episode_Termination/out_of_terrain_bounds: 0.0000
+          Episode_Termination/nan_state: 0.0000
+        Metrics/lateral_body_added_cost: 6.0110
+          Metrics/angular_momentum_mean: 0.0154
+      Metrics/target_training_limit_deg: 15.0000
+    Metrics/target_acceptance_limit_deg: 20.0000
+Metrics/target_controls_above_acceptance_fraction: 1.0000
+         Metrics/large_target_step_cost: 0.0000
+   Metrics/onset_target_active_fraction: 0.0000
+        Metrics/onset_target_added_cost: 0.0000
+ Metrics/onset_target_excess_multiplier: 5.0000
+ Metrics/release_target_active_fraction: 0.0000
+      Metrics/release_target_added_cost: 0.0000
+Metrics/release_target_excess_multiplier: 5.0000
+       Metrics/motion_target_added_cost: 0.0000
+Metrics/motion_target_excess_multiplier: 3.0000
+            Metrics/refinement_fraction: 0.0000
+                  Metrics/air_time_mean: 0.0646
+      Metrics/lateral_air_time_discount: 0.0000
+            Metrics/low_edge_added_cost: 0.0000
+           Metrics/sole_tilt_added_cost: 0.0000
+        Metrics/sole_training_minimum_m: 0.0100
+              Metrics/sole_swing_peak_m: 0.0052
+Metrics/sole_swings_below_10mm_fraction: 0.8507
+          Metrics/sole_completed_swings: 55.4783
+    Metrics/sole_height_required_swings: 40.0435
+        Metrics/sole_stop_exempt_swings: 14.6957
+      Metrics/startup_first_swing_count: 0.0000
+     Metrics/startup_first_swing_peak_m: 0.0000
+Metrics/startup_first_swing_below10_fraction: 0.0000
+ Metrics/startup_first_swing_added_cost: 0.0000
+ Metrics/startup_first_swing_multiplier: 3.0000
+  Metrics/motion_swing_lower_added_cost: 0.0000
+  Metrics/motion_swing_lower_multiplier: 2.0000
+             Metrics/slip_velocity_mean: 0.1657
+       Metrics/foot_pair_proximity_cost: 0.0000
+   Metrics/foot_pair_minimum_gap_mean_m: 0.0423
+        Metrics/foot_pair_near_fraction: 0.0535
+     Metrics/retained_self_contact_cost: 0.0555
+Metrics/head_roll_instant_abs_error_deg: 9.7961
+         Metrics/head_roll_instant_cost: 0.0000
+       Metrics/sustained_speed_progress: 0.0767
+          Metrics/reward_speed_progress: 0.0870
+Metrics/release_progress_active_fraction: 0.0000
+   Metrics/stable_lateral_progress_gain: 1.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.11s
+                           Time elapsed: 00:00:05
+                                    ETA: 00:00:03
+
+################################################################################
+[1m                             Learning iteration 3/5                             [0m 
+
+                               Run name: velocity
+                            Total steps: 24576 
+                       Steps per second: 5397 
+                        Collection time: 1.070s 
+                          Learning time: 0.068s 
+                        Mean value loss: 0.1246
+                    Mean surrogate loss: -0.0193
+                      Mean entropy loss: 19.7990
+                     Mean symmetry loss: 0.0251
+                            Mean reward: -0.76
+                    Mean episode length: 29.08
+                        Mean action std: 0.99
+   Episode_Reward/track_linear_velocity: 0.0251
+  Episode_Reward/track_angular_velocity: 0.0082
+                 Episode_Reward/upright: 0.0201
+                    Episode_Reward/pose: 0.0043
+            Episode_Reward/body_ang_vel: -0.0419
+        Episode_Reward/angular_momentum: -0.0000
+          Episode_Reward/dof_pos_limits: -0.0012
+          Episode_Reward/action_rate_l2: -0.0796
+                Episode_Reward/air_time: 0.0058
+          Episode_Reward/foot_clearance: -0.0004
+       Episode_Reward/foot_swing_height: -0.0331
+               Episode_Reward/foot_slip: -0.0001
+         Episode_Reward/self_collisions: -0.0015
+      Episode_Reward/head_pose_tracking: 0.0463
+      Episode_Reward/body_pose_tracking: 0.0000
+          Episode_Reward/head_pose_bias: 0.0000
+          Episode_Reward/speed_progress: 0.0050
+            Episode_Reward/feet_heading: 0.0000
+       Episode_Reward/straight_yaw_bias: 0.0000
+        Episode_Metrics/mean_action_acc: 1.9014
+Episode_Metrics/standing_self_collision_samples: 0.0318
+          Curriculum/action_rate_weight: -0.1000
+               Curriculum/standing_envs: 0.0200
+             Curriculum/head_pose_range: 0.0700
+             Curriculum/body_pose_range: 0.0500
+                   Curriculum/com_range: 0.0030
+              Curriculum/head_com_range: 0.0030
+       Curriculum/head_pose_bias_weight: 0.0000
+    Curriculum/straight_yaw_bias_weight: 0.0000
+         Curriculum/feet_heading_weight: 0.0000
+             Metrics/twist/error_vel_xy: 0.0212
+            Metrics/twist/error_vel_yaw: 0.1908
+           Episode_Termination/time_out: 0.0000
+          Episode_Termination/fell_over: 8.5000
+Episode_Termination/out_of_terrain_bounds: 0.0000
+          Episode_Termination/nan_state: 0.0000
+        Metrics/lateral_body_added_cost: 5.7131
+          Metrics/angular_momentum_mean: 0.0153
+      Metrics/target_training_limit_deg: 15.0000
+    Metrics/target_acceptance_limit_deg: 20.0000
+Metrics/target_controls_above_acceptance_fraction: 1.0000
+         Metrics/large_target_step_cost: 0.0000
+   Metrics/onset_target_active_fraction: 0.0000
+        Metrics/onset_target_added_cost: 0.0000
+ Metrics/onset_target_excess_multiplier: 5.0000
+ Metrics/release_target_active_fraction: 0.0000
+      Metrics/release_target_added_cost: 0.0000
+Metrics/release_target_excess_multiplier: 5.0000
+       Metrics/motion_target_added_cost: 0.0000
+Metrics/motion_target_excess_multiplier: 3.0000
+            Metrics/refinement_fraction: 0.0000
+                  Metrics/air_time_mean: 0.0628
+      Metrics/lateral_air_time_discount: 0.0000
+            Metrics/low_edge_added_cost: 0.0000
+           Metrics/sole_tilt_added_cost: 0.0000
+        Metrics/sole_training_minimum_m: 0.0100
+              Metrics/sole_swing_peak_m: 0.0050
+Metrics/sole_swings_below_10mm_fraction: 0.8704
+          Metrics/sole_completed_swings: 55.0435
+    Metrics/sole_height_required_swings: 40.8696
+        Metrics/sole_stop_exempt_swings: 13.1304
+      Metrics/startup_first_swing_count: 0.0000
+     Metrics/startup_first_swing_peak_m: 0.0000
+Metrics/startup_first_swing_below10_fraction: 0.0000
+ Metrics/startup_first_swing_added_cost: 0.0000
+ Metrics/startup_first_swing_multiplier: 3.0000
+  Metrics/motion_swing_lower_added_cost: 0.0000
+  Metrics/motion_swing_lower_multiplier: 2.0000
+             Metrics/slip_velocity_mean: 0.1655
+       Metrics/foot_pair_proximity_cost: 0.0000
+   Metrics/foot_pair_minimum_gap_mean_m: 0.0424
+        Metrics/foot_pair_near_fraction: 0.0453
+     Metrics/retained_self_contact_cost: 0.0494
+Metrics/head_roll_instant_abs_error_deg: 9.8299
+         Metrics/head_roll_instant_cost: 0.0000
+       Metrics/sustained_speed_progress: 0.0715
+          Metrics/reward_speed_progress: 0.0848
+Metrics/release_progress_active_fraction: 0.0000
+   Metrics/stable_lateral_progress_gain: 1.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.14s
+                           Time elapsed: 00:00:06
+                                    ETA: 00:00:01
+
+################################################################################
+[1m                             Learning iteration 4/5                             [0m 
+
+                               Run name: velocity
+                            Total steps: 30720 
+                       Steps per second: 5530 
+                        Collection time: 1.042s 
+                          Learning time: 0.069s 
+                        Mean value loss: 0.1013
+                    Mean surrogate loss: -0.0173
+                      Mean entropy loss: 19.7746
+                     Mean symmetry loss: 0.0265
+                            Mean reward: -0.87
+                    Mean episode length: 31.12
+                        Mean action std: 0.99
+   Episode_Reward/track_linear_velocity: 0.0261
+  Episode_Reward/track_angular_velocity: 0.0083
+                 Episode_Reward/upright: 0.0219
+                    Episode_Reward/pose: 0.0046
+            Episode_Reward/body_ang_vel: -0.0418
+        Episode_Reward/angular_momentum: -0.0000
+          Episode_Reward/dof_pos_limits: -0.0013
+          Episode_Reward/action_rate_l2: -0.0820
+                Episode_Reward/air_time: 0.0075
+          Episode_Reward/foot_clearance: -0.0005
+       Episode_Reward/foot_swing_height: -0.0369
+               Episode_Reward/foot_slip: -0.0001
+         Episode_Reward/self_collisions: -0.0016
+      Episode_Reward/head_pose_tracking: 0.0489
+      Episode_Reward/body_pose_tracking: 0.0000
+          Episode_Reward/head_pose_bias: 0.0000
+          Episode_Reward/speed_progress: 0.0049
+            Episode_Reward/feet_heading: 0.0000
+       Episode_Reward/straight_yaw_bias: 0.0000
+        Episode_Metrics/mean_action_acc: 1.8784
+Episode_Metrics/standing_self_collision_samples: 0.0322
+          Curriculum/action_rate_weight: -0.1000
+               Curriculum/standing_envs: 0.0200
+             Curriculum/head_pose_range: 0.0700
+             Curriculum/body_pose_range: 0.0500
+                   Curriculum/com_range: 0.0030
+              Curriculum/head_com_range: 0.0030
+       Curriculum/head_pose_bias_weight: 0.0000
+    Curriculum/straight_yaw_bias_weight: 0.0000
+         Curriculum/feet_heading_weight: 0.0000
+             Metrics/twist/error_vel_xy: 0.0226
+            Metrics/twist/error_vel_yaw: 0.2015
+           Episode_Termination/time_out: 0.0000
+          Episode_Termination/fell_over: 8.4167
+Episode_Termination/out_of_terrain_bounds: 0.0000
+          Episode_Termination/nan_state: 0.0000
+        Metrics/lateral_body_added_cost: 5.1631
+          Metrics/angular_momentum_mean: 0.0153
+      Metrics/target_training_limit_deg: 15.0000
+    Metrics/target_acceptance_limit_deg: 20.0000
+Metrics/target_controls_above_acceptance_fraction: 1.0000
+         Metrics/large_target_step_cost: 0.0000
+   Metrics/onset_target_active_fraction: 0.0000
+        Metrics/onset_target_added_cost: 0.0000
+ Metrics/onset_target_excess_multiplier: 5.0000
+ Metrics/release_target_active_fraction: 0.0000
+      Metrics/release_target_added_cost: 0.0000
+Metrics/release_target_excess_multiplier: 5.0000
+       Metrics/motion_target_added_cost: 0.0000
+Metrics/motion_target_excess_multiplier: 3.0000
+            Metrics/refinement_fraction: 0.0000
+                  Metrics/air_time_mean: 0.0665
+      Metrics/lateral_air_time_discount: 0.0000
+            Metrics/low_edge_added_cost: 0.0000
+           Metrics/sole_tilt_added_cost: 0.0000
+        Metrics/sole_training_minimum_m: 0.0100
+              Metrics/sole_swing_peak_m: 0.0055
+Metrics/sole_swings_below_10mm_fraction: 0.8356
+          Metrics/sole_completed_swings: 56.0435
+    Metrics/sole_height_required_swings: 39.7826
+        Metrics/sole_stop_exempt_swings: 15.4783
+      Metrics/startup_first_swing_count: 0.0000
+     Metrics/startup_first_swing_peak_m: 0.0000
+Metrics/startup_first_swing_below10_fraction: 0.0000
+ Metrics/startup_first_swing_added_cost: 0.0000
+ Metrics/startup_first_swing_multiplier: 3.0000
+  Metrics/motion_swing_lower_added_cost: 0.0000
+  Metrics/motion_swing_lower_multiplier: 2.0000
+             Metrics/slip_velocity_mean: 0.1718
+       Metrics/foot_pair_proximity_cost: 0.0000
+   Metrics/foot_pair_minimum_gap_mean_m: 0.0450
+        Metrics/foot_pair_near_fraction: 0.0421
+     Metrics/retained_self_contact_cost: 0.0579
+Metrics/head_roll_instant_abs_error_deg: 9.9384
+         Metrics/head_roll_instant_cost: 0.0000
+       Metrics/sustained_speed_progress: 0.0853
+          Metrics/reward_speed_progress: 0.1010
+Metrics/release_progress_active_fraction: 0.0000
+   Metrics/stable_lateral_progress_gain: 1.0000
+--------------------------------------------------------------------------------
+                         Iteration time: 1.11s
+                           Time elapsed: 00:00:07
+                                    ETA: 00:00:00
+

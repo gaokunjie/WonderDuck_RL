@@ -1,0 +1,4 @@
+[mdp] Patches 1-2 active: NaN-safe reward/advantage
+[mdp] Patch 4 active: ONNX export filters passive_* joints
+[mdp] Patch 5 active: MICRODUCK_WARM_START=1 restarts curricula after checkpoint load
+out_abs_max 0.0008601456065662205 out_mean_abs 0.0002922892163041979 last_norm 0.037416573613882065 first_norm 13.082921028137207 std 0.30000004172325134 norm_keys ['obs_normalizer._mean', 'obs_normalizer._var', 'obs_normalizer._std', 'obs_normalizer.count']

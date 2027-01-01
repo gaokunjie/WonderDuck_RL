@@ -1,0 +1,13 @@
+{
+  "gate4_evidence_after": {
+    "gate1_gate2_verify_pass": true,
+    "gate1_manifest_sha256": "2490d029b53af92ce581f95c1a98d914db573cf7b6af2241a7b958b14b5c97d0",
+    "gate2_manifest_sha256": "1285f2f39e1806770eb30e212612e92c85d84f3588c11cfc2ca612598997cbfc",
+    "gate3_manifest_sha256": "ce6819dfef16c6f7848b50f86a7e0621d75908694da13f7d8df893f6b4063f13",
+    "gate3_files_checked": 42,
+    "gate3_files_changed": [],
+    "gate3_unchanged_all": true,
+    "gate4_training_or_sim_launched": false,
+    "gate4_docs_commit": "a7d133c6c2791f7ca306d600f08423a059c163bd"
+  }
+}
